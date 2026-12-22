@@ -1,0 +1,744 @@
+[
+ {
+  "file": "bill_001.jpg",
+  "bill_type": "clinic",
+  "provider_name": "Sri Sai Clinic",
+  "bill_number": "OP-36433",
+  "bill_date": "2027-03-10",
+  "patient_name": "Kavya Iyer",
+  "doctor_name": "Dr. A. Kulkarni",
+  "line_items": [
+   {
+    "description": "Follow-up consultation",
+    "category": "consultation",
+    "qty": 1,
+    "amount": 230
+   },
+   {
+    "description": "ORS sachet",
+    "category": "pharmacy",
+    "qty": 4,
+    "amount": 91
+   },
+   {
+    "description": "Cetirizine 10mg Tab",
+    "category": "pharmacy",
+    "qty": 10,
+    "amount": 30
+   },
+   {
+    "description": "Pantoprazole 40mg Tab",
+    "category": "pharmacy",
+    "qty": 13,
+    "amount": 103
+   }
+  ],
+  "printed_total": 454,
+  "prescription_attached": false,
+  "eligible_amount": 230,
+  "decision": "partial",
+  "reasons": [
+   "medicines need a prescription"
+  ]
+ },
+ {
+  "file": "bill_002.jpg",
+  "bill_type": "pharmacy",
+  "provider_name": "Sri Lakshmi Medicals",
+  "bill_number": "40584",
+  "bill_date": "2027-01-19",
+  "patient_name": "Vikram Sharma",
+  "doctor_name": "Dr. P. George",
+  "line_items": [
+   {
+    "description": "Amoxicillin 500mg Cap",
+    "category": "pharmacy",
+    "qty": 10,
+    "amount": 91
+   },
+   {
+    "description": "Azithromycin 500mg Tab",
+    "category": "pharmacy",
+    "qty": 3,
+    "amount": 71
+   },
+   {
+    "description": "Multivitamin capsules",
+    "category": "excluded",
+    "qty": 30,
+    "amount": 499
+   }
+  ],
+  "printed_total": 661,
+  "prescription_attached": true,
+  "eligible_amount": 162,
+  "decision": "partial",
+  "reasons": [
+   "supplements and cosmetics are not covered"
+  ]
+ },
+ {
+  "file": "bill_003.jpg",
+  "bill_type": "pharmacy",
+  "provider_name": "Green Cross Chemists",
+  "bill_number": "CS/64633",
+  "bill_date": "2026-09-05",
+  "patient_name": "Nisha Khan",
+  "doctor_name": null,
+  "line_items": [
+   {
+    "description": "Amoxicillin 500mg Cap",
+    "category": "pharmacy",
+    "qty": 10,
+    "amount": 132
+   }
+  ],
+  "printed_total": 132,
+  "prescription_attached": false,
+  "eligible_amount": 0,
+  "decision": "reject",
+  "reasons": [
+   "medicines need a prescription"
+  ]
+ },
+ {
+  "file": "bill_004.jpg",
+  "bill_type": "pharmacy",
+  "provider_name": "Riverside Medicals",
+  "bill_number": "CS/40149",
+  "bill_date": "2027-01-02",
+  "patient_name": "Farhan Rao",
+  "doctor_name": "Dr. M. Qureshi",
+  "line_items": [
+   {
+    "description": "Azithromycin 500mg Tab",
+    "category": "pharmacy",
+    "qty": 4,
+    "amount": 86
+   }
+  ],
+  "printed_total": 86,
+  "prescription_attached": true,
+  "eligible_amount": 86,
+  "decision": "approve",
+  "reasons": []
+ },
+ {
+  "file": "bill_005.jpg",
+  "bill_type": "pharmacy",
+  "provider_name": "Town Hall Medicals",
+  "bill_number": "4442",
+  "bill_date": "2027-02-06",
+  "patient_name": "Aarav Nair",
+  "doctor_name": "Dr. S. Raman",
+  "line_items": [
+   {
+    "description": "Cetirizine 10mg Tab",
+    "category": "pharmacy",
+    "qty": 10,
+    "amount": 32
+   },
+   {
+    "description": "Pantoprazole 40mg Tab",
+    "category": "pharmacy",
+    "qty": 12,
+    "amount": 61
+   }
+  ],
+  "printed_total": 93,
+  "prescription_attached": true,
+  "eligible_amount": 93,
+  "decision": "approve",
+  "reasons": []
+ },
+ {
+  "file": "bill_006.jpg",
+  "bill_type": "lab",
+  "provider_name": "Silverline Labs",
+  "bill_number": "INV/26-27/08293",
+  "bill_date": "2026-11-05",
+  "patient_name": "Kavya Reddy",
+  "doctor_name": "Dr. A. Kulkarni",
+  "line_items": [
+   {
+    "description": "Urine routine",
+    "category": "diagnostics",
+    "qty": 1,
+    "amount": 210
+   }
+  ],
+  "printed_total": 210,
+  "prescription_attached": null,
+  "eligible_amount": 210,
+  "decision": "approve",
+  "reasons": []
+ },
+ {
+  "file": "bill_007.jpg",
+  "bill_type": "clinic",
+  "provider_name": "Kaveri Medical Centre",
+  "bill_number": "869",
+  "bill_date": "2026-06-16",
+  "patient_name": "Kavya Fernandes",
+  "doctor_name": "Dr. N. Hegde",
+  "line_items": [
+   {
+    "description": "Specialist consultation",
+    "category": "consultation",
+    "qty": 1,
+    "amount": 1150
+   },
+   {
+    "description": "Urine routine",
+    "category": "diagnostics",
+    "qty": 1,
+    "amount": 210
+   },
+   {
+    "description": "Lipid profile",
+    "category": "diagnostics",
+    "qty": 1,
+    "amount": 640
+   }
+  ],
+  "printed_total": 2500,
+  "prescription_attached": null,
+  "eligible_amount": 0,
+  "decision": "manual_review",
+  "reasons": [
+   "printed total does not match line items"
+  ]
+ },
+ {
+  "file": "bill_008.jpg",
+  "bill_type": "pharmacy",
+  "provider_name": "CarePoint Pharmacy",
+  "bill_number": "B399528",
+  "bill_date": "2026-06-14",
+  "patient_name": "Divya Sharma",
+  "doctor_name": "Dr. M. Qureshi",
+  "line_items": [
+   {
+    "description": "Cetirizine 10mg Tab",
+    "category": "pharmacy",
+    "qty": 10,
+    "amount": 37
+   },
+   {
+    "description": "Metformin 500mg Tab",
+    "category": "pharmacy",
+    "qty": 30,
+    "amount": 40
+   },
+   {
+    "description": "Paracetamol 650mg Tab",
+    "category": "pharmacy",
+    "qty": 13,
+    "amount": 45
+   }
+  ],
+  "printed_total": 122,
+  "prescription_attached": true,
+  "eligible_amount": 122,
+  "decision": "approve",
+  "reasons": []
+ },
+ {
+  "file": "bill_009.jpg",
+  "bill_type": "clinic",
+  "provider_name": "Neem Tree Polyclinic",
+  "bill_number": "4340",
+  "bill_date": "2026-04-22",
+  "patient_name": "Fathima Nair",
+  "doctor_name": "Dr. S. Raman",
+  "line_items": [
+   {
+    "description": "Specialist consultation",
+    "category": "consultation",
+    "qty": 1,
+    "amount": 1060
+   },
+   {
+    "description": "Complete blood count (CBC)",
+    "category": "diagnostics",
+    "qty": 1,
+    "amount": 390
+   },
+   {
+    "description": "X-ray chest PA view",
+    "category": "diagnostics",
+    "qty": 1,
+    "amount": 520
+   },
+   {
+    "description": "ECG",
+    "category": "diagnostics",
+    "qty": 1,
+    "amount": 220
+   }
+  ],
+  "printed_total": 2190,
+  "prescription_attached": null,
+  "eligible_amount": 2130,
+  "decision": "partial",
+  "reasons": [
+   "consultation capped at Rs. 1000"
+  ]
+ },
+ {
+  "file": "bill_010.jpg",
+  "bill_type": "lab",
+  "provider_name": "Pulse Diagnostics",
+  "bill_number": "INV/26-27/05244",
+  "bill_date": "2027-03-25",
+  "patient_name": "Rohan Joshi",
+  "doctor_name": "Dr. R. Bhatt",
+  "line_items": [
+   {
+    "description": "Vitamin D (25-OH)",
+    "category": "diagnostics",
+    "qty": 1,
+    "amount": 1200
+   },
+   {
+    "description": "Lipid profile",
+    "category": "diagnostics",
+    "qty": 1,
+    "amount": 470
+   }
+  ],
+  "printed_total": 1670,
+  "prescription_attached": null,
+  "eligible_amount": 1670,
+  "decision": "approve",
+  "reasons": []
+ },
+ {
+  "file": "bill_011.jpg",
+  "bill_type": "clinic",
+  "provider_name": "Kaveri Medical Centre",
+  "bill_number": "3832",
+  "bill_date": "2026-10-06",
+  "patient_name": "Suresh Rao",
+  "doctor_name": "Dr. A. Kulkarni",
+  "line_items": [
+   {
+    "description": "Consultation fee",
+    "category": "consultation",
+    "qty": 1,
+    "amount": 840
+   }
+  ],
+  "printed_total": 840,
+  "prescription_attached": null,
+  "eligible_amount": 840,
+  "decision": "approve",
+  "reasons": []
+ },
+ {
+  "file": "bill_012.jpg",
+  "bill_type": "lab",
+  "provider_name": "Silverline Labs",
+  "bill_number": "INV/26-27/02377",
+  "bill_date": "2026-04-20",
+  "patient_name": "Aarav Kumar",
+  "doctor_name": "Dr. N. Hegde",
+  "line_items": [
+   {
+    "description": "X-ray chest PA view",
+    "category": "diagnostics",
+    "qty": 1,
+    "amount": 440
+   }
+  ],
+  "printed_total": 440,
+  "prescription_attached": null,
+  "eligible_amount": 440,
+  "decision": "approve",
+  "reasons": []
+ },
+ {
+  "file": "bill_013.jpg",
+  "bill_type": "pharmacy",
+  "provider_name": "Green Cross Chemists",
+  "bill_number": "60863",
+  "bill_date": "2026-09-08",
+  "patient_name": "Imran Iyer",
+  "doctor_name": "Dr. S. Raman",
+  "line_items": [
+   {
+    "description": "Paracetamol 650mg Tab",
+    "category": "pharmacy",
+    "qty": 12,
+    "amount": 44
+   },
+   {
+    "description": "Sunscreen SPF 50, 50g",
+    "category": "excluded",
+    "qty": 1,
+    "amount": 432
+   }
+  ],
+  "printed_total": 476,
+  "prescription_attached": true,
+  "eligible_amount": 44,
+  "decision": "partial",
+  "reasons": [
+   "supplements and cosmetics are not covered"
+  ]
+ },
+ {
+  "file": "bill_014.jpg",
+  "bill_type": "clinic",
+  "provider_name": "Neem Tree Polyclinic",
+  "bill_number": "OP-14196",
+  "bill_date": "2026-11-22",
+  "patient_name": "Farhan Reddy",
+  "doctor_name": "Dr. M. Qureshi",
+  "line_items": [
+   {
+    "description": "Specialist consultation",
+    "category": "consultation",
+    "qty": 1,
+    "amount": 1400
+   },
+   {
+    "description": "Cetirizine 10mg Tab",
+    "category": "pharmacy",
+    "qty": 10,
+    "amount": 33
+   }
+  ],
+  "printed_total": 1433,
+  "prescription_attached": true,
+  "eligible_amount": 1033,
+  "decision": "partial",
+  "reasons": [
+   "consultation capped at Rs. 1000"
+  ]
+ },
+ {
+  "file": "bill_015.jpg",
+  "bill_type": "lab",
+  "provider_name": "GreenLeaf Diagnostics",
+  "bill_number": "INV/26-27/09496",
+  "bill_date": "2026-04-11",
+  "patient_name": "Vikram Menon",
+  "doctor_name": "Dr. M. Qureshi",
+  "line_items": [
+   {
+    "description": "Vitamin D (25-OH)",
+    "category": "diagnostics",
+    "qty": 1,
+    "amount": 1050
+   },
+   {
+    "description": "Urine routine",
+    "category": "diagnostics",
+    "qty": 1,
+    "amount": 220
+   },
+   {
+    "description": "X-ray chest PA view",
+    "category": "diagnostics",
+    "qty": 1,
+    "amount": 460
+   },
+   {
+    "description": "Follow-up consultation",
+    "category": "consultation",
+    "qty": 1,
+    "amount": 320
+   }
+  ],
+  "printed_total": 2050,
+  "prescription_attached": null,
+  "eligible_amount": 2050,
+  "decision": "approve",
+  "reasons": []
+ },
+ {
+  "file": "bill_016.jpg",
+  "bill_type": "pharmacy",
+  "provider_name": "Riverside Medicals",
+  "bill_number": "CS/72468",
+  "bill_date": "2026-12-14",
+  "patient_name": "Lakshmi Sharma",
+  "doctor_name": "Dr. M. Qureshi",
+  "line_items": [
+   {
+    "description": "Cetirizine 10mg Tab",
+    "category": "pharmacy",
+    "qty": 10,
+    "amount": 23
+   },
+   {
+    "description": "ORS sachet",
+    "category": "pharmacy",
+    "qty": 6,
+    "amount": 133
+   },
+   {
+    "description": "Paracetamol 650mg Tab",
+    "category": "pharmacy",
+    "qty": 13,
+    "amount": 40
+   }
+  ],
+  "printed_total": 196,
+  "prescription_attached": true,
+  "eligible_amount": 196,
+  "decision": "approve",
+  "reasons": []
+ },
+ {
+  "file": "bill_017.jpg",
+  "bill_type": "lab",
+  "provider_name": "Silverline Labs",
+  "bill_number": "INV/26-27/04636",
+  "bill_date": "2026-02-04",
+  "patient_name": "Aarav Rao",
+  "doctor_name": "Dr. R. Bhatt",
+  "line_items": [
+   {
+    "description": "Lipid profile",
+    "category": "diagnostics",
+    "qty": 1,
+    "amount": 810
+   }
+  ],
+  "printed_total": 810,
+  "prescription_attached": null,
+  "eligible_amount": 0,
+  "decision": "reject",
+  "reasons": [
+   "bill date outside policy period"
+  ]
+ },
+ {
+  "file": "bill_018.jpg",
+  "bill_type": "lab",
+  "provider_name": "Pulse Diagnostics",
+  "bill_number": "INV/26-27/05049",
+  "bill_date": "2027-02-05",
+  "patient_name": "Priya Das",
+  "doctor_name": "Dr. A. Kulkarni",
+  "line_items": [
+   {
+    "description": "X-ray chest PA view",
+    "category": "diagnostics",
+    "qty": 1,
+    "amount": 400
+   }
+  ],
+  "printed_total": 400,
+  "prescription_attached": null,
+  "eligible_amount": 400,
+  "decision": "approve",
+  "reasons": []
+ },
+ {
+  "file": "bill_019.jpg",
+  "bill_type": "lab",
+  "provider_name": "Silverline Labs",
+  "bill_number": "INV/26-27/09319",
+  "bill_date": "2027-02-21",
+  "patient_name": "Meera Fernandes",
+  "doctor_name": "Dr. N. Hegde",
+  "line_items": [
+   {
+    "description": "Vitamin D (25-OH)",
+    "category": "diagnostics",
+    "qty": 1,
+    "amount": 1120
+   }
+  ],
+  "printed_total": 2120,
+  "prescription_attached": null,
+  "eligible_amount": 0,
+  "decision": "manual_review",
+  "reasons": [
+   "printed total does not match line items"
+  ]
+ },
+ {
+  "file": "bill_020.jpg",
+  "bill_type": "clinic",
+  "provider_name": "Sri Sai Clinic",
+  "bill_number": "4464",
+  "bill_date": "2027-02-14",
+  "patient_name": "Kabir Das",
+  "doctor_name": "Dr. P. George",
+  "line_items": [
+   {
+    "description": "Specialist consultation",
+    "category": "consultation",
+    "qty": 1,
+    "amount": 1130
+   },
+   {
+    "description": "HbA1c",
+    "category": "diagnostics",
+    "qty": 1,
+    "amount": 540
+   }
+  ],
+  "printed_total": 1670,
+  "prescription_attached": null,
+  "eligible_amount": 1540,
+  "decision": "partial",
+  "reasons": [
+   "consultation capped at Rs. 1000"
+  ]
+ },
+ {
+  "file": "bill_021.jpg",
+  "bill_type": "clinic",
+  "provider_name": "Bluebell Multispeciality Clinic",
+  "bill_number": "OP-92728",
+  "bill_date": "2026-06-15",
+  "patient_name": "Joseph Thomas",
+  "doctor_name": "Dr. P. George",
+  "line_items": [
+   {
+    "description": "Follow-up consultation",
+    "category": "consultation",
+    "qty": 1,
+    "amount": 320
+   },
+   {
+    "description": "Cetirizine 10mg Tab",
+    "category": "pharmacy",
+    "qty": 10,
+    "amount": 31
+   },
+   {
+    "description": "Cough syrup 100ml",
+    "category": "pharmacy",
+    "qty": 1,
+    "amount": 109
+   },
+   {
+    "description": "Paracetamol 650mg Tab",
+    "category": "pharmacy",
+    "qty": 15,
+    "amount": 56
+   }
+  ],
+  "printed_total": 516,
+  "prescription_attached": true,
+  "eligible_amount": 516,
+  "decision": "approve",
+  "reasons": []
+ },
+ {
+  "file": "bill_022.jpg",
+  "bill_type": "lab",
+  "provider_name": "Pulse Diagnostics",
+  "bill_number": "INV/26-27/06940",
+  "bill_date": "2027-03-11",
+  "patient_name": "Vikram Patel",
+  "doctor_name": "Dr. R. Bhatt",
+  "line_items": [
+   {
+    "description": "ECG",
+    "category": "diagnostics",
+    "qty": 1,
+    "amount": 230
+   }
+  ],
+  "printed_total": 230,
+  "prescription_attached": null,
+  "eligible_amount": 230,
+  "decision": "approve",
+  "reasons": []
+ },
+ {
+  "file": "bill_023.jpg",
+  "bill_type": "clinic",
+  "provider_name": "Bluebell Multispeciality Clinic",
+  "bill_number": "OP-97897",
+  "bill_date": "2026-09-15",
+  "patient_name": "Aarav Thomas",
+  "doctor_name": "Dr. S. Raman",
+  "line_items": [
+   {
+    "description": "Follow-up consultation",
+    "category": "consultation",
+    "qty": 1,
+    "amount": 370
+   },
+   {
+    "description": "Metformin 500mg Tab",
+    "category": "pharmacy",
+    "qty": 30,
+    "amount": 82
+   }
+  ],
+  "printed_total": 452,
+  "prescription_attached": false,
+  "eligible_amount": 370,
+  "decision": "partial",
+  "reasons": [
+   "medicines need a prescription"
+  ]
+ },
+ {
+  "file": "bill_024.jpg",
+  "bill_type": "pharmacy",
+  "provider_name": "Riverside Medicals",
+  "bill_number": "B920893",
+  "bill_date": "2026-05-25",
+  "patient_name": "Fathima Fernandes",
+  "doctor_name": "Dr. A. Kulkarni",
+  "line_items": [
+   {
+    "description": "Metformin 500mg Tab",
+    "category": "pharmacy",
+    "qty": 30,
+    "amount": 79
+   },
+   {
+    "description": "Azithromycin 500mg Tab",
+    "category": "pharmacy",
+    "qty": 5,
+    "amount": 114
+   },
+   {
+    "description": "Cetirizine 10mg Tab",
+    "category": "pharmacy",
+    "qty": 10,
+    "amount": 26
+   }
+  ],
+  "printed_total": 219,
+  "prescription_attached": true,
+  "eligible_amount": 219,
+  "decision": "approve",
+  "reasons": []
+ },
+ {
+  "file": "bill_025.jpg",
+  "bill_type": "pharmacy",
+  "provider_name": "Sri Lakshmi Medicals",
+  "bill_number": "CS/51965",
+  "bill_date": "2027-03-17",
+  "patient_name": "Joseph Thomas",
+  "doctor_name": "Dr. N. Hegde",
+  "line_items": [
+   {
+    "description": "Multivitamin capsules",
+    "category": "excluded",
+    "qty": 30,
+    "amount": 575
+   }
+  ],
+  "printed_total": 575,
+  "prescription_attached": true,
+  "eligible_amount": 0,
+  "decision": "reject",
+  "reasons": [
+   "supplements and cosmetics are not covered"
+  ]
+ }
+]

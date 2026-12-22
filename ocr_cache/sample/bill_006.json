@@ -1,0 +1,298 @@
+{
+  "text": "silverlineLabs 37,TempleStreet,Kochi\nPathology&Imaging Ph:9449737999\nGSTIN:32BHPHC1079K1Z2\nINVOICE\nInvoice No :INV/26-27/08293\nPatient : Kavya Reddy Invoice Date :05/11/2026\nReferred by : Dr.A.Kulkarni Age/Gender :63/F\nSampleID :S177892\nCode Test/Service\nT984 Urine routine Amount (Rs.)\n210.00\nGross amount 210.00\nDiscount 0.00\nNet payable 210.00\nAmount in words:RupeesTwo Hundred Ten only\nPayment: Card 1 Reports: online within 24 hours\nPAID lyer~\nAuthorised signatory\nThis isa computer-generated invoice.",
+  "confidence": 0.8507,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "silverlineLabs",
+      "x0": 165.0,
+      "y0": 108.0,
+      "x1": 488.0,
+      "y1": 166.0,
+      "confidence": 0.877
+    },
+    {
+      "text": "37,TempleStreet,Kochi",
+      "x0": 868.0,
+      "y0": 135.0,
+      "x1": 1078.0,
+      "y1": 166.0,
+      "confidence": 0.8665
+    },
+    {
+      "text": "Pathology&Imaging",
+      "x0": 161.0,
+      "y0": 156.0,
+      "x1": 370.0,
+      "y1": 197.0,
+      "confidence": 0.9137
+    },
+    {
+      "text": "Ph:9449737999",
+      "x0": 932.0,
+      "y0": 164.0,
+      "x1": 1076.0,
+      "y1": 193.0,
+      "confidence": 0.8682
+    },
+    {
+      "text": "GSTIN:32BHPHC1079K1Z2",
+      "x0": 830.0,
+      "y0": 189.0,
+      "x1": 1073.0,
+      "y1": 218.0,
+      "confidence": 0.9307
+    },
+    {
+      "text": "INVOICE",
+      "x0": 156.0,
+      "y0": 239.0,
+      "x1": 274.0,
+      "y1": 272.0,
+      "confidence": 0.8115
+    },
+    {
+      "text": "Invoice No",
+      "x0": 153.0,
+      "y0": 285.0,
+      "x1": 249.0,
+      "y1": 314.0,
+      "confidence": 0.8747
+    },
+    {
+      "text": ":INV/26-27/08293",
+      "x0": 305.0,
+      "y0": 293.0,
+      "x1": 470.0,
+      "y1": 323.0,
+      "confidence": 0.8433
+    },
+    {
+      "text": "Invoice Date",
+      "x0": 613.0,
+      "y0": 307.0,
+      "x1": 732.0,
+      "y1": 337.0,
+      "confidence": 0.8391
+    },
+    {
+      "text": "Patient",
+      "x0": 150.0,
+      "y0": 321.0,
+      "x1": 219.0,
+      "y1": 349.0,
+      "confidence": 0.8593
+    },
+    {
+      "text": ":05/11/2026",
+      "x0": 770.0,
+      "y0": 315.0,
+      "x1": 890.0,
+      "y1": 343.0,
+      "confidence": 0.7727
+    },
+    {
+      "text": ": Kavya Reddy",
+      "x0": 301.0,
+      "y0": 327.0,
+      "x1": 443.0,
+      "y1": 364.0,
+      "confidence": 0.831
+    },
+    {
+      "text": "Age/Gender",
+      "x0": 613.0,
+      "y0": 345.0,
+      "x1": 738.0,
+      "y1": 373.0,
+      "confidence": 0.8956
+    },
+    {
+      "text": "Referred by",
+      "x0": 148.0,
+      "y0": 354.0,
+      "x1": 256.0,
+      "y1": 390.0,
+      "confidence": 0.866
+    },
+    {
+      "text": ":63/F",
+      "x0": 764.0,
+      "y0": 351.0,
+      "x1": 840.0,
+      "y1": 379.0,
+      "confidence": 0.747
+    },
+    {
+      "text": ": Dr.A.Kulkarni",
+      "x0": 301.0,
+      "y0": 365.0,
+      "x1": 451.0,
+      "y1": 396.0,
+      "confidence": 0.9017
+    },
+    {
+      "text": "SampleID",
+      "x0": 608.0,
+      "y0": 379.0,
+      "x1": 709.0,
+      "y1": 411.0,
+      "confidence": 0.8754
+    },
+    {
+      "text": ":S177892",
+      "x0": 765.0,
+      "y0": 389.0,
+      "x1": 866.0,
+      "y1": 416.0,
+      "confidence": 0.8537
+    },
+    {
+      "text": "Code",
+      "x0": 153.0,
+      "y0": 429.0,
+      "x1": 209.0,
+      "y1": 456.0,
+      "confidence": 0.795
+    },
+    {
+      "text": "Test/Service",
+      "x0": 273.0,
+      "y0": 435.0,
+      "x1": 402.0,
+      "y1": 467.0,
+      "confidence": 0.8817
+    },
+    {
+      "text": "T984",
+      "x0": 149.0,
+      "y0": 469.0,
+      "x1": 202.0,
+      "y1": 500.0,
+      "confidence": 0.7956
+    },
+    {
+      "text": "Amount (Rs.)",
+      "x0": 910.0,
+      "y0": 466.0,
+      "x1": 1044.0,
+      "y1": 503.0,
+      "confidence": 0.8596
+    },
+    {
+      "text": "Urine routine",
+      "x0": 269.0,
+      "y0": 479.0,
+      "x1": 386.0,
+      "y1": 509.0,
+      "confidence": 0.8937
+    },
+    {
+      "text": "210.00",
+      "x0": 973.0,
+      "y0": 516.0,
+      "x1": 1043.0,
+      "y1": 544.0,
+      "confidence": 0.8501
+    },
+    {
+      "text": "Gross amount",
+      "x0": 663.0,
+      "y0": 551.0,
+      "x1": 804.0,
+      "y1": 583.0,
+      "confidence": 0.8866
+    },
+    {
+      "text": "210.00",
+      "x0": 965.0,
+      "y0": 568.0,
+      "x1": 1039.0,
+      "y1": 596.0,
+      "confidence": 0.7262
+    },
+    {
+      "text": "Discount",
+      "x0": 711.0,
+      "y0": 588.0,
+      "x1": 802.0,
+      "y1": 621.0,
+      "confidence": 0.8868
+    },
+    {
+      "text": "0.00",
+      "x0": 984.0,
+      "y0": 605.0,
+      "x1": 1036.0,
+      "y1": 633.0,
+      "confidence": 0.798
+    },
+    {
+      "text": "Net payable",
+      "x0": 671.0,
+      "y0": 623.0,
+      "x1": 798.0,
+      "y1": 659.0,
+      "confidence": 0.886
+    },
+    {
+      "text": "Amount in words:RupeesTwo Hundred Ten only",
+      "x0": 133.0,
+      "y0": 644.0,
+      "x1": 536.0,
+      "y1": 692.0,
+      "confidence": 0.8946
+    },
+    {
+      "text": "210.00",
+      "x0": 958.0,
+      "y0": 638.0,
+      "x1": 1034.0,
+      "y1": 672.0,
+      "confidence": 0.7881
+    },
+    {
+      "text": "Payment: Card 1 Reports: online within 24 hours",
+      "x0": 131.0,
+      "y0": 676.0,
+      "x1": 531.0,
+      "y1": 725.0,
+      "confidence": 0.8721
+    },
+    {
+      "text": "PAID",
+      "x0": 578.0,
+      "y0": 834.0,
+      "x1": 652.0,
+      "y1": 871.0,
+      "confidence": 0.7918
+    },
+    {
+      "text": "lyer~",
+      "x0": 805.0,
+      "y0": 849.0,
+      "x1": 904.0,
+      "y1": 887.0,
+      "confidence": 0.7904
+    },
+    {
+      "text": "Authorised signatory",
+      "x0": 839.0,
+      "y0": 906.0,
+      "x1": 1012.0,
+      "y1": 945.0,
+      "confidence": 0.8844
+    },
+    {
+      "text": "This isa computer-generated invoice.",
+      "x0": 422.0,
+      "y0": 944.0,
+      "x1": 695.0,
+      "y1": 984.0,
+      "confidence": 0.9191
+    }
+  ],
+  "width": 1200.0,
+  "height": 1088.0
+}

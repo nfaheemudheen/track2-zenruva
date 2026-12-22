@@ -1,0 +1,250 @@
+{
+  "text": "GREEN CROSS CHEMISTS\n65,1st Cross,Indiranagar,Bengaluru\nPh:9742826251\nGSTIN:29ZFYRD8612B1Z8\nDL No:KA-BLR-709787\nTAX INVOICE\n23.05.26\nBil1:55607\nTime:21:35\nPatient: Divya Menon\nDr:Dr.R.Bhatt\nRx No:5206\nQty Batch Amount\nItem Rate\nHair serum 100ml 1 G9681803/29 518.00\n517.53\n518.00\nGross Amount （GST included:CGST+SGST) 518.00\nNET AMOUNT\nItems:1 Paid by:CARD Thank you! Visit again",
+  "confidence": 0.9721,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "GREEN CROSS CHEMISTS",
+      "x0": 163.0,
+      "y0": 98.0,
+      "x1": 478.0,
+      "y1": 163.0,
+      "confidence": 0.979
+    },
+    {
+      "text": "65,1st Cross,Indiranagar,Bengaluru",
+      "x0": 110.0,
+      "y0": 125.0,
+      "x1": 538.0,
+      "y1": 203.0,
+      "confidence": 0.9487
+    },
+    {
+      "text": "Ph:9742826251",
+      "x0": 240.0,
+      "y0": 170.0,
+      "x1": 405.0,
+      "y1": 212.0,
+      "confidence": 0.9776
+    },
+    {
+      "text": "GSTIN:29ZFYRD8612B1Z8",
+      "x0": 199.0,
+      "y0": 193.0,
+      "x1": 453.0,
+      "y1": 245.0,
+      "confidence": 0.9882
+    },
+    {
+      "text": "DL No:KA-BLR-709787",
+      "x0": 209.0,
+      "y0": 222.0,
+      "x1": 443.0,
+      "y1": 272.0,
+      "confidence": 0.9514
+    },
+    {
+      "text": "TAX INVOICE",
+      "x0": 263.0,
+      "y0": 285.0,
+      "x1": 396.0,
+      "y1": 322.0,
+      "confidence": 0.9937
+    },
+    {
+      "text": "23.05.26",
+      "x0": 371.0,
+      "y0": 333.0,
+      "x1": 470.0,
+      "y1": 365.0,
+      "confidence": 0.9976
+    },
+    {
+      "text": "Bil1:55607",
+      "x0": 79.0,
+      "y0": 363.0,
+      "x1": 210.0,
+      "y1": 399.0,
+      "confidence": 0.9039
+    },
+    {
+      "text": "Time:21:35",
+      "x0": 81.0,
+      "y0": 391.0,
+      "x1": 212.0,
+      "y1": 428.0,
+      "confidence": 0.9734
+    },
+    {
+      "text": "Patient: Divya Menon",
+      "x0": 83.0,
+      "y0": 408.0,
+      "x1": 317.0,
+      "y1": 456.0,
+      "confidence": 0.9588
+    },
+    {
+      "text": "Dr:Dr.R.Bhatt",
+      "x0": 84.0,
+      "y0": 441.0,
+      "x1": 272.0,
+      "y1": 484.0,
+      "confidence": 0.9655
+    },
+    {
+      "text": "Rx No:5206",
+      "x0": 86.0,
+      "y0": 475.0,
+      "x1": 218.0,
+      "y1": 512.0,
+      "confidence": 0.9476
+    },
+    {
+      "text": "Batch",
+      "x0": 404.0,
+      "y0": 504.0,
+      "x1": 472.0,
+      "y1": 534.0,
+      "confidence": 0.9846
+    },
+    {
+      "text": "Qty",
+      "x0": 326.0,
+      "y0": 518.0,
+      "x1": 368.0,
+      "y1": 543.0,
+      "confidence": 0.872
+    },
+    {
+      "text": "Amount",
+      "x0": 522.0,
+      "y0": 520.0,
+      "x1": 600.0,
+      "y1": 551.0,
+      "confidence": 0.9909
+    },
+    {
+      "text": "Item",
+      "x0": 91.0,
+      "y0": 542.0,
+      "x1": 144.0,
+      "y1": 567.0,
+      "confidence": 0.9941
+    },
+    {
+      "text": "Rate",
+      "x0": 361.0,
+      "y0": 539.0,
+      "x1": 417.0,
+      "y1": 568.0,
+      "confidence": 0.9906
+    },
+    {
+      "text": "1",
+      "x0": 356.0,
+      "y0": 604.0,
+      "x1": 371.0,
+      "y1": 622.0,
+      "confidence": 0.9951
+    },
+    {
+      "text": "G9681803/29",
+      "x0": 400.0,
+      "y0": 583.0,
+      "x1": 544.0,
+      "y1": 620.0,
+      "confidence": 0.9954
+    },
+    {
+      "text": "518.00",
+      "x0": 528.0,
+      "y0": 605.0,
+      "x1": 606.0,
+      "y1": 637.0,
+      "confidence": 0.9982
+    },
+    {
+      "text": "Hair serum 100ml",
+      "x0": 94.0,
+      "y0": 610.0,
+      "x1": 281.0,
+      "y1": 653.0,
+      "confidence": 0.9668
+    },
+    {
+      "text": "517.53",
+      "x0": 344.0,
+      "y0": 625.0,
+      "x1": 420.0,
+      "y1": 655.0,
+      "confidence": 0.9982
+    },
+    {
+      "text": "518.00",
+      "x0": 532.0,
+      "y0": 663.0,
+      "x1": 609.0,
+      "y1": 694.0,
+      "confidence": 0.9983
+    },
+    {
+      "text": "Gross Amount",
+      "x0": 100.0,
+      "y0": 700.0,
+      "x1": 242.0,
+      "y1": 737.0,
+      "confidence": 0.9795
+    },
+    {
+      "text": "518.00",
+      "x0": 535.0,
+      "y0": 721.0,
+      "x1": 612.0,
+      "y1": 751.0,
+      "confidence": 0.9981
+    },
+    {
+      "text": "（GST included:CGST+SGST)",
+      "x0": 102.0,
+      "y0": 712.0,
+      "x1": 390.0,
+      "y1": 766.0,
+      "confidence": 0.9488
+    },
+    {
+      "text": "NET AMOUNT",
+      "x0": 102.0,
+      "y0": 759.0,
+      "x1": 224.0,
+      "y1": 793.0,
+      "confidence": 0.9868
+    },
+    {
+      "text": "Paid by:CARD",
+      "x0": 229.0,
+      "y0": 800.0,
+      "x1": 385.0,
+      "y1": 838.0,
+      "confidence": 0.9717
+    },
+    {
+      "text": "Items:1",
+      "x0": 106.0,
+      "y0": 818.0,
+      "x1": 205.0,
+      "y1": 851.0,
+      "confidence": 0.9756
+    },
+    {
+      "text": "Thank you! Visit again",
+      "x0": 234.0,
+      "y0": 820.0,
+      "x1": 495.0,
+      "y1": 867.0,
+      "confidence": 0.9327
+    }
+  ],
+  "width": 700.0,
+  "height": 1050.0
+}

@@ -1,0 +1,346 @@
+{
+  "text": "RIVERSIDE MEDICALS\n158,Station Road, Pune\nPh:9776875716\nGSTIN:27SVLRD8683C1Z8\nDLNo:MH-PNQ-625495\nTAX INVOICE\nBill:B920893 25-May-2026\nTime:14:11\nPatient:Fathima Fernandes\nDr: Dr. A.Kulkarni\nRx No: 5601\nItem Qty Batch Exp\nRate Amount\nMetformin 500mg Tab 30 M84947 01/28\n2.62 79.00\nAzithromycin 50omg T A42532 08/29\n22.75 114.00\nCetirizine 10mg Tab 10 E3615711/28\n2.59 26.00\nGross Amount\n(GST included:CGST+SGST) 219.00\nNET AMOUNT\n219.00\nItems:3 Paid by: CARD pd\nCheck expiry before use",
+  "confidence": 0.8235,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "RIVERSIDE MEDICALS",
+      "x0": 250.0,
+      "y0": 95.0,
+      "x1": 583.0,
+      "y1": 131.0,
+      "confidence": 0.8479
+    },
+    {
+      "text": "158,Station Road, Pune",
+      "x0": 260.0,
+      "y0": 136.0,
+      "x1": 573.0,
+      "y1": 163.0,
+      "confidence": 0.8824
+    },
+    {
+      "text": "Ph:9776875716",
+      "x0": 317.0,
+      "y0": 168.0,
+      "x1": 509.0,
+      "y1": 196.0,
+      "confidence": 0.8639
+    },
+    {
+      "text": "GSTIN:27SVLRD8683C1Z8",
+      "x0": 264.0,
+      "y0": 201.0,
+      "x1": 562.0,
+      "y1": 227.0,
+      "confidence": 0.8877
+    },
+    {
+      "text": "DLNo:MH-PNQ-625495",
+      "x0": 274.0,
+      "y0": 233.0,
+      "x1": 547.0,
+      "y1": 259.0,
+      "confidence": 0.8979
+    },
+    {
+      "text": "TAX INVOICE",
+      "x0": 333.0,
+      "y0": 300.0,
+      "x1": 485.0,
+      "y1": 324.0,
+      "confidence": 0.8563
+    },
+    {
+      "text": "Bill:B920893",
+      "x0": 110.0,
+      "y0": 362.0,
+      "x1": 285.0,
+      "y1": 388.0,
+      "confidence": 0.876
+    },
+    {
+      "text": "25-May-2026",
+      "x0": 414.0,
+      "y0": 364.0,
+      "x1": 569.0,
+      "y1": 391.0,
+      "confidence": 0.8425
+    },
+    {
+      "text": "Time:14:11",
+      "x0": 109.0,
+      "y0": 395.0,
+      "x1": 256.0,
+      "y1": 420.0,
+      "confidence": 0.8511
+    },
+    {
+      "text": "Patient:Fathima Fernandes",
+      "x0": 107.0,
+      "y0": 427.0,
+      "x1": 453.0,
+      "y1": 453.0,
+      "confidence": 0.8893
+    },
+    {
+      "text": "Dr: Dr. A.Kulkarni",
+      "x0": 105.0,
+      "y0": 459.0,
+      "x1": 359.0,
+      "y1": 484.0,
+      "confidence": 0.8255
+    },
+    {
+      "text": "Rx No: 5601",
+      "x0": 103.0,
+      "y0": 490.0,
+      "x1": 253.0,
+      "y1": 517.0,
+      "confidence": 0.8129
+    },
+    {
+      "text": "Item",
+      "x0": 99.0,
+      "y0": 551.0,
+      "x1": 161.0,
+      "y1": 581.0,
+      "confidence": 0.7976
+    },
+    {
+      "text": "Qty",
+      "x0": 376.0,
+      "y0": 556.0,
+      "x1": 428.0,
+      "y1": 589.0,
+      "confidence": 0.7449
+    },
+    {
+      "text": "Batch",
+      "x0": 474.0,
+      "y0": 561.0,
+      "x1": 548.0,
+      "y1": 586.0,
+      "confidence": 0.7903
+    },
+    {
+      "text": "Exp",
+      "x0": 581.0,
+      "y0": 558.0,
+      "x1": 636.0,
+      "y1": 594.0,
+      "confidence": 0.7439
+    },
+    {
+      "text": "Rate",
+      "x0": 414.0,
+      "y0": 589.0,
+      "x1": 480.0,
+      "y1": 621.0,
+      "confidence": 0.7981
+    },
+    {
+      "text": "Amount",
+      "x0": 609.0,
+      "y0": 594.0,
+      "x1": 701.0,
+      "y1": 625.0,
+      "confidence": 0.8559
+    },
+    {
+      "text": "Metformin 500mg Tab",
+      "x0": 95.0,
+      "y0": 648.0,
+      "x1": 353.0,
+      "y1": 682.0,
+      "confidence": 0.895
+    },
+    {
+      "text": "30",
+      "x0": 387.0,
+      "y0": 655.0,
+      "x1": 423.0,
+      "y1": 683.0,
+      "confidence": 0.666
+    },
+    {
+      "text": "M84947",
+      "x0": 455.0,
+      "y0": 657.0,
+      "x1": 546.0,
+      "y1": 684.0,
+      "confidence": 0.7853
+    },
+    {
+      "text": "01/28",
+      "x0": 551.0,
+      "y0": 660.0,
+      "x1": 629.0,
+      "y1": 687.0,
+      "confidence": 0.7387
+    },
+    {
+      "text": "2.62",
+      "x0": 410.0,
+      "y0": 687.0,
+      "x1": 476.0,
+      "y1": 719.0,
+      "confidence": 0.7029
+    },
+    {
+      "text": "79.00",
+      "x0": 621.0,
+      "y0": 694.0,
+      "x1": 698.0,
+      "y1": 723.0,
+      "confidence": 0.8319
+    },
+    {
+      "text": "Azithromycin 50omg T",
+      "x0": 93.0,
+      "y0": 711.0,
+      "x1": 364.0,
+      "y1": 750.0,
+      "confidence": 0.8516
+    },
+    {
+      "text": "A42532 08/29",
+      "x0": 452.0,
+      "y0": 723.0,
+      "x1": 626.0,
+      "y1": 756.0,
+      "confidence": 0.8571
+    },
+    {
+      "text": "22.75",
+      "x0": 395.0,
+      "y0": 751.0,
+      "x1": 473.0,
+      "y1": 785.0,
+      "confidence": 0.8281
+    },
+    {
+      "text": "114.00",
+      "x0": 605.0,
+      "y0": 760.0,
+      "x1": 696.0,
+      "y1": 791.0,
+      "confidence": 0.8551
+    },
+    {
+      "text": "Cetirizine 10mg Tab",
+      "x0": 91.0,
+      "y0": 776.0,
+      "x1": 347.0,
+      "y1": 812.0,
+      "confidence": 0.8603
+    },
+    {
+      "text": "10",
+      "x0": 383.0,
+      "y0": 787.0,
+      "x1": 418.0,
+      "y1": 815.0,
+      "confidence": 0.6302
+    },
+    {
+      "text": "E3615711/28",
+      "x0": 450.0,
+      "y0": 787.0,
+      "x1": 624.0,
+      "y1": 822.0,
+      "confidence": 0.9006
+    },
+    {
+      "text": "2.59",
+      "x0": 406.0,
+      "y0": 821.0,
+      "x1": 470.0,
+      "y1": 849.0,
+      "confidence": 0.7987
+    },
+    {
+      "text": "26.00",
+      "x0": 615.0,
+      "y0": 828.0,
+      "x1": 694.0,
+      "y1": 859.0,
+      "confidence": 0.792
+    },
+    {
+      "text": "Gross Amount",
+      "x0": 86.0,
+      "y0": 873.0,
+      "x1": 250.0,
+      "y1": 906.0,
+      "confidence": 0.9036
+    },
+    {
+      "text": "219.00",
+      "x0": 599.0,
+      "y0": 893.0,
+      "x1": 691.0,
+      "y1": 926.0,
+      "confidence": 0.8556
+    },
+    {
+      "text": "(GST included:CGST+SGST)",
+      "x0": 87.0,
+      "y0": 904.0,
+      "x1": 419.0,
+      "y1": 946.0,
+      "confidence": 0.8643
+    },
+    {
+      "text": "NET AMOUNT",
+      "x0": 82.0,
+      "y0": 936.0,
+      "x1": 220.0,
+      "y1": 970.0,
+      "confidence": 0.878
+    },
+    {
+      "text": "219.00",
+      "x0": 596.0,
+      "y0": 961.0,
+      "x1": 689.0,
+      "y1": 993.0,
+      "confidence": 0.8068
+    },
+    {
+      "text": "Items:3",
+      "x0": 79.0,
+      "y0": 1001.0,
+      "x1": 194.0,
+      "y1": 1034.0,
+      "confidence": 0.8454
+    },
+    {
+      "text": "Paid by: CARD",
+      "x0": 225.0,
+      "y0": 1009.0,
+      "x1": 406.0,
+      "y1": 1045.0,
+      "confidence": 0.7773
+    },
+    {
+      "text": "pd",
+      "x0": 530.0,
+      "y0": 1003.0,
+      "x1": 579.0,
+      "y1": 1039.0,
+      "confidence": 0.6638
+    },
+    {
+      "text": "Check expiry before use",
+      "x0": 221.0,
+      "y0": 1041.0,
+      "x1": 538.0,
+      "y1": 1087.0,
+      "confidence": 0.9352
+    }
+  ],
+  "width": 800.0,
+  "height": 1291.0
+}

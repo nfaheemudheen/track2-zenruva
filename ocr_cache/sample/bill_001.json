@@ -1,0 +1,242 @@
+{
+  "text": "Dr.A.Kulkarni\nSri Sai Clinic MBBS,DNB (Family Medicine)\nReg.No.TSMC 88873\nDiabetes &Thyroid Care\n22, lst Cross, Indiranagar, Hyderabad-500016 1 Ph: 9814718889\nBILL/RECEIPT\nNo. OP-36433 Date: 10/03/2027\nName: Kavya Iyer Age/sex: 29/ F\nS.No Particulars Amount (Rs.)\nFollow-up consultation 230/-\nORS sachet x 4 911-\nCetirizine 10mg Tab × 10 30/-\nPantoprazole 40mg Tab × 13 103/-\nTOTAL 454/-\nReceived with thanksRupees Four Hundred Fifty Four only\nNo prescription\nkulkarni\nSignature\nTimings: 9am -1 pm,5 pm - 9 pm (sunday holiday)",
+  "confidence": 0.8452,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "Dr.A.Kulkarni",
+      "x0": 886.0,
+      "y0": 127.0,
+      "x1": 1082.0,
+      "y1": 160.0,
+      "confidence": 0.8956
+    },
+    {
+      "text": "Sri Sai Clinic",
+      "x0": 205.0,
+      "y0": 150.0,
+      "x1": 504.0,
+      "y1": 202.0,
+      "confidence": 0.8452
+    },
+    {
+      "text": "MBBS,DNB (Family Medicine)",
+      "x0": 798.0,
+      "y0": 159.0,
+      "x1": 1081.0,
+      "y1": 192.0,
+      "confidence": 0.8946
+    },
+    {
+      "text": "Reg.No.TSMC 88873",
+      "x0": 877.0,
+      "y0": 185.0,
+      "x1": 1083.0,
+      "y1": 218.0,
+      "confidence": 0.9096
+    },
+    {
+      "text": "Diabetes &Thyroid Care",
+      "x0": 207.0,
+      "y0": 205.0,
+      "x1": 476.0,
+      "y1": 240.0,
+      "confidence": 0.9105
+    },
+    {
+      "text": "22, lst Cross, Indiranagar, Hyderabad-500016 1 Ph: 9814718889",
+      "x0": 206.0,
+      "y0": 227.0,
+      "x1": 834.0,
+      "y1": 272.0,
+      "confidence": 0.8925
+    },
+    {
+      "text": "BILL/RECEIPT",
+      "x0": 492.0,
+      "y0": 291.0,
+      "x1": 685.0,
+      "y1": 331.0,
+      "confidence": 0.9173
+    },
+    {
+      "text": "Date: 10/03/2027",
+      "x0": 674.0,
+      "y0": 351.0,
+      "x1": 923.0,
+      "y1": 394.0,
+      "confidence": 0.8763
+    },
+    {
+      "text": "No. OP-36433",
+      "x0": 122.0,
+      "y0": 364.0,
+      "x1": 315.0,
+      "y1": 403.0,
+      "confidence": 0.7006
+    },
+    {
+      "text": "Name: Kavya Iyer",
+      "x0": 122.0,
+      "y0": 422.0,
+      "x1": 353.0,
+      "y1": 458.0,
+      "confidence": 0.8924
+    },
+    {
+      "text": "Age/sex: 29/ F",
+      "x0": 673.0,
+      "y0": 406.0,
+      "x1": 889.0,
+      "y1": 453.0,
+      "confidence": 0.8628
+    },
+    {
+      "text": "Amount (Rs.)",
+      "x0": 880.0,
+      "y0": 492.0,
+      "x1": 1037.0,
+      "y1": 527.0,
+      "confidence": 0.8332
+    },
+    {
+      "text": "S.No",
+      "x0": 129.0,
+      "y0": 510.0,
+      "x1": 184.0,
+      "y1": 536.0,
+      "confidence": 0.735
+    },
+    {
+      "text": "Particulars",
+      "x0": 204.0,
+      "y0": 506.0,
+      "x1": 329.0,
+      "y1": 535.0,
+      "confidence": 0.897
+    },
+    {
+      "text": "230/-",
+      "x0": 982.0,
+      "y0": 537.0,
+      "x1": 1065.0,
+      "y1": 577.0,
+      "confidence": 0.8292
+    },
+    {
+      "text": "Follow-up consultation",
+      "x0": 208.0,
+      "y0": 549.0,
+      "x1": 485.0,
+      "y1": 585.0,
+      "confidence": 0.8956
+    },
+    {
+      "text": "911-",
+      "x0": 998.0,
+      "y0": 587.0,
+      "x1": 1068.0,
+      "y1": 635.0,
+      "confidence": 0.612
+    },
+    {
+      "text": "ORS sachet x 4",
+      "x0": 211.0,
+      "y0": 602.0,
+      "x1": 407.0,
+      "y1": 636.0,
+      "confidence": 0.8518
+    },
+    {
+      "text": "30/-",
+      "x0": 999.0,
+      "y0": 643.0,
+      "x1": 1067.0,
+      "y1": 685.0,
+      "confidence": 0.7967
+    },
+    {
+      "text": "Cetirizine 10mg Tab × 10",
+      "x0": 209.0,
+      "y0": 652.0,
+      "x1": 523.0,
+      "y1": 688.0,
+      "confidence": 0.8862
+    },
+    {
+      "text": "103/-",
+      "x0": 983.0,
+      "y0": 695.0,
+      "x1": 1066.0,
+      "y1": 738.0,
+      "confidence": 0.8301
+    },
+    {
+      "text": "Pantoprazole 40mg Tab × 13",
+      "x0": 207.0,
+      "y0": 703.0,
+      "x1": 568.0,
+      "y1": 741.0,
+      "confidence": 0.8924
+    },
+    {
+      "text": "454/-",
+      "x0": 972.0,
+      "y0": 802.0,
+      "x1": 1070.0,
+      "y1": 849.0,
+      "confidence": 0.8194
+    },
+    {
+      "text": "TOTAL",
+      "x0": 771.0,
+      "y0": 815.0,
+      "x1": 855.0,
+      "y1": 843.0,
+      "confidence": 0.8226
+    },
+    {
+      "text": "Received with thanksRupees Four Hundred Fifty Four only",
+      "x0": 124.0,
+      "y0": 882.0,
+      "x1": 766.0,
+      "y1": 918.0,
+      "confidence": 0.9124
+    },
+    {
+      "text": "No prescription",
+      "x0": 128.0,
+      "y0": 947.0,
+      "x1": 296.0,
+      "y1": 985.0,
+      "confidence": 0.8522
+    },
+    {
+      "text": "kulkarni",
+      "x0": 752.0,
+      "y0": 1046.0,
+      "x1": 919.0,
+      "y1": 1083.0,
+      "confidence": 0.8282
+    },
+    {
+      "text": "Signature",
+      "x0": 820.0,
+      "y0": 1099.0,
+      "x1": 918.0,
+      "y1": 1127.0,
+      "confidence": 0.7465
+    },
+    {
+      "text": "Timings: 9am -1 pm,5 pm - 9 pm (sunday holiday)",
+      "x0": 357.0,
+      "y0": 1227.0,
+      "x1": 828.0,
+      "y1": 1265.0,
+      "confidence": 0.8738
+    }
+  ],
+  "width": 1200.0,
+  "height": 1374.0
+}

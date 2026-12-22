@@ -1,0 +1,226 @@
+{
+  "text": "Dr. N. Hegde\nKaveriMedicalCentre MBBS,MD (Dermatology) Reg.No.RJMC21997\nOPD/Laboratory/Pharmacy 172,1st Cross, Indiranagar, Jaipur-302001 / Ph:044-87853386\nBILL/RECEIPT\nDate: 16-06-2026\nNo. 869 Age/Sex: 55 / F\nName: Kavya Fernandes\nAmount (Rs.)\nS.No Particulars 1,150\nSpecialist consultation 210/-\nUrine routine 640/-\nLipid profile\nTOTAL 2500/-\nReceived with thanks: Rupees Two Thousand Five Hundred only\nPAID Hegde\nSignature\nPleasebringthisbill on yournext visit",
+  "confidence": 0.8413,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "Dr. N. Hegde",
+      "x0": 843.0,
+      "y0": 82.0,
+      "x1": 992.0,
+      "y1": 118.0,
+      "confidence": 0.8485
+    },
+    {
+      "text": "MBBS,MD (Dermatology)",
+      "x0": 782.0,
+      "y0": 112.0,
+      "x1": 993.0,
+      "y1": 145.0,
+      "confidence": 0.908
+    },
+    {
+      "text": "KaveriMedicalCentre",
+      "x0": 173.0,
+      "y0": 108.0,
+      "x1": 648.0,
+      "y1": 173.0,
+      "confidence": 0.8894
+    },
+    {
+      "text": "Reg.No.RJMC21997",
+      "x0": 808.0,
+      "y0": 134.0,
+      "x1": 993.0,
+      "y1": 170.0,
+      "confidence": 0.8551
+    },
+    {
+      "text": "OPD/Laboratory/Pharmacy",
+      "x0": 174.0,
+      "y0": 170.0,
+      "x1": 455.0,
+      "y1": 211.0,
+      "confidence": 0.8435
+    },
+    {
+      "text": "172,1st Cross, Indiranagar, Jaipur-302001 / Ph:044-87853386",
+      "x0": 174.0,
+      "y0": 183.0,
+      "x1": 721.0,
+      "y1": 239.0,
+      "confidence": 0.8736
+    },
+    {
+      "text": "BILL/RECEIPT",
+      "x0": 441.0,
+      "y0": 248.0,
+      "x1": 637.0,
+      "y1": 285.0,
+      "confidence": 0.8968
+    },
+    {
+      "text": "Date: 16-06-2026",
+      "x0": 618.0,
+      "y0": 295.0,
+      "x1": 849.0,
+      "y1": 334.0,
+      "confidence": 0.8652
+    },
+    {
+      "text": "No. 869",
+      "x0": 87.0,
+      "y0": 330.0,
+      "x1": 203.0,
+      "y1": 367.0,
+      "confidence": 0.7435
+    },
+    {
+      "text": "Age/Sex: 55 / F",
+      "x0": 617.0,
+      "y0": 341.0,
+      "x1": 817.0,
+      "y1": 388.0,
+      "confidence": 0.7869
+    },
+    {
+      "text": "Name: Kavya Fernandes",
+      "x0": 89.0,
+      "y0": 369.0,
+      "x1": 387.0,
+      "y1": 420.0,
+      "confidence": 0.8997
+    },
+    {
+      "text": "Amount (Rs.)",
+      "x0": 814.0,
+      "y0": 413.0,
+      "x1": 949.0,
+      "y1": 447.0,
+      "confidence": 0.8289
+    },
+    {
+      "text": "Particulars",
+      "x0": 170.0,
+      "y0": 453.0,
+      "x1": 281.0,
+      "y1": 484.0,
+      "confidence": 0.9123
+    },
+    {
+      "text": "S.No",
+      "x0": 94.0,
+      "y0": 460.0,
+      "x1": 150.0,
+      "y1": 489.0,
+      "confidence": 0.6857
+    },
+    {
+      "text": "1,150",
+      "x0": 908.0,
+      "y0": 454.0,
+      "x1": 990.0,
+      "y1": 494.0,
+      "confidence": 0.7405
+    },
+    {
+      "text": "Specialist consultation",
+      "x0": 174.0,
+      "y0": 485.0,
+      "x1": 448.0,
+      "y1": 536.0,
+      "confidence": 0.8962
+    },
+    {
+      "text": "210/-",
+      "x0": 908.0,
+      "y0": 499.0,
+      "x1": 991.0,
+      "y1": 541.0,
+      "confidence": 0.7743
+    },
+    {
+      "text": "Urine routine",
+      "x0": 173.0,
+      "y0": 543.0,
+      "x1": 337.0,
+      "y1": 583.0,
+      "confidence": 0.9033
+    },
+    {
+      "text": "640/-",
+      "x0": 907.0,
+      "y0": 546.0,
+      "x1": 992.0,
+      "y1": 591.0,
+      "confidence": 0.8288
+    },
+    {
+      "text": "Lipid profile",
+      "x0": 170.0,
+      "y0": 589.0,
+      "x1": 318.0,
+      "y1": 635.0,
+      "confidence": 0.8796
+    },
+    {
+      "text": "2500/-",
+      "x0": 886.0,
+      "y0": 694.0,
+      "x1": 994.0,
+      "y1": 739.0,
+      "confidence": 0.8463
+    },
+    {
+      "text": "TOTAL",
+      "x0": 712.0,
+      "y0": 710.0,
+      "x1": 796.0,
+      "y1": 745.0,
+      "confidence": 0.8296
+    },
+    {
+      "text": "Received with thanks: Rupees Two Thousand Five Hundred only",
+      "x0": 86.0,
+      "y0": 784.0,
+      "x1": 755.0,
+      "y1": 852.0,
+      "confidence": 0.9056
+    },
+    {
+      "text": "Hegde",
+      "x0": 700.0,
+      "y0": 930.0,
+      "x1": 809.0,
+      "y1": 980.0,
+      "confidence": 0.7427
+    },
+    {
+      "text": "PAID",
+      "x0": 489.0,
+      "y0": 937.0,
+      "x1": 569.0,
+      "y1": 994.0,
+      "confidence": 0.7266
+    },
+    {
+      "text": "Signature",
+      "x0": 772.0,
+      "y0": 980.0,
+      "x1": 857.0,
+      "y1": 1011.0,
+      "confidence": 0.8953
+    },
+    {
+      "text": "Pleasebringthisbill on yournext visit",
+      "x0": 400.0,
+      "y0": 1124.0,
+      "x1": 700.0,
+      "y1": 1165.0,
+      "confidence": 0.9096
+    }
+  ],
+  "width": 1100.0,
+  "height": 1255.0
+}

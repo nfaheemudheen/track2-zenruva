@@ -1,0 +1,370 @@
+{
+  "text": "73,StationRoad,Indore\nGreenLeaf Diagnostics Ph:9876348517\nBloodtestsIX-rayIECG GSTIN:23UHRZH6363D1Z2\nINVOICE\nInvoice No :INVI26-27109496 InvoiceDate ：11/04/2026\nPatient : VikramMenon Age/Gender :62/M\nReferred by :Dr.M.Qureshi Sample ID :S717107\nCode Test/Service Amount(Rs.)\nT649 VitaminD (25-OH) 1,050.00\nT577 Urine routine 220.00\nT879 X-ray chest PA view 460.00\nT216 Follow-upconsultation 320.00\nGross amount 2,050.00\nDiscount 0.00\nNet payable 2,050.00\nAmount in words:Rupees Two ThousandFiftyonly\nPayment:UPI|Reports:onlinewithin24hours\nPAID Kumar\nAuthorised signatory\nThisisa computer-generated invoice.",
+  "confidence": 0.8281,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "GreenLeaf Diagnostics",
+      "x0": 91.0,
+      "y0": 79.0,
+      "x1": 611.0,
+      "y1": 133.0,
+      "confidence": 0.8833
+    },
+    {
+      "text": "73,StationRoad,Indore",
+      "x0": 802.0,
+      "y0": 76.0,
+      "x1": 999.0,
+      "y1": 98.0,
+      "confidence": 0.8444
+    },
+    {
+      "text": "Ph:9876348517",
+      "x0": 864.0,
+      "y0": 104.0,
+      "x1": 998.0,
+      "y1": 125.0,
+      "confidence": 0.8507
+    },
+    {
+      "text": "BloodtestsIX-rayIECG",
+      "x0": 92.0,
+      "y0": 131.0,
+      "x1": 338.0,
+      "y1": 160.0,
+      "confidence": 0.8007
+    },
+    {
+      "text": "GSTIN:23UHRZH6363D1Z2",
+      "x0": 767.0,
+      "y0": 131.0,
+      "x1": 998.0,
+      "y1": 151.0,
+      "confidence": 0.8741
+    },
+    {
+      "text": "INVOICE",
+      "x0": 93.0,
+      "y0": 217.0,
+      "x1": 213.0,
+      "y1": 244.0,
+      "confidence": 0.825
+    },
+    {
+      "text": "InvoiceDate",
+      "x0": 565.0,
+      "y0": 260.0,
+      "x1": 679.0,
+      "y1": 284.0,
+      "confidence": 0.8866
+    },
+    {
+      "text": "Invoice No",
+      "x0": 92.0,
+      "y0": 264.0,
+      "x1": 192.0,
+      "y1": 289.0,
+      "confidence": 0.8699
+    },
+    {
+      "text": ":INVI26-27109496",
+      "x0": 250.0,
+      "y0": 261.0,
+      "x1": 419.0,
+      "y1": 288.0,
+      "confidence": 0.8281
+    },
+    {
+      "text": "：11/04/2026",
+      "x0": 719.0,
+      "y0": 258.0,
+      "x1": 834.0,
+      "y1": 285.0,
+      "confidence": 0.8145
+    },
+    {
+      "text": "Age/Gender",
+      "x0": 567.0,
+      "y0": 299.0,
+      "x1": 689.0,
+      "y1": 323.0,
+      "confidence": 0.8801
+    },
+    {
+      "text": "Patient",
+      "x0": 92.0,
+      "y0": 302.0,
+      "x1": 162.0,
+      "y1": 327.0,
+      "confidence": 0.856
+    },
+    {
+      "text": ": VikramMenon",
+      "x0": 252.0,
+      "y0": 302.0,
+      "x1": 405.0,
+      "y1": 325.0,
+      "confidence": 0.8621
+    },
+    {
+      "text": ":62/M",
+      "x0": 717.0,
+      "y0": 295.0,
+      "x1": 794.0,
+      "y1": 321.0,
+      "confidence": 0.7349
+    },
+    {
+      "text": "Sample ID",
+      "x0": 566.0,
+      "y0": 334.0,
+      "x1": 665.0,
+      "y1": 362.0,
+      "confidence": 0.8402
+    },
+    {
+      "text": ":Dr.M.Qureshi",
+      "x0": 251.0,
+      "y0": 337.0,
+      "x1": 405.0,
+      "y1": 364.0,
+      "confidence": 0.9012
+    },
+    {
+      "text": "Referred by",
+      "x0": 93.0,
+      "y0": 340.0,
+      "x1": 201.0,
+      "y1": 365.0,
+      "confidence": 0.8695
+    },
+    {
+      "text": ":S717107",
+      "x0": 720.0,
+      "y0": 332.0,
+      "x1": 816.0,
+      "y1": 359.0,
+      "confidence": 0.8531
+    },
+    {
+      "text": "Test/Service",
+      "x0": 230.0,
+      "y0": 413.0,
+      "x1": 361.0,
+      "y1": 437.0,
+      "confidence": 0.8341
+    },
+    {
+      "text": "Code",
+      "x0": 104.0,
+      "y0": 415.0,
+      "x1": 159.0,
+      "y1": 438.0,
+      "confidence": 0.7347
+    },
+    {
+      "text": "Amount(Rs.)",
+      "x0": 870.0,
+      "y0": 406.0,
+      "x1": 995.0,
+      "y1": 430.0,
+      "confidence": 0.8768
+    },
+    {
+      "text": "VitaminD (25-OH)",
+      "x0": 228.0,
+      "y0": 456.0,
+      "x1": 397.0,
+      "y1": 483.0,
+      "confidence": 0.8411
+    },
+    {
+      "text": "T649",
+      "x0": 102.0,
+      "y0": 459.0,
+      "x1": 155.0,
+      "y1": 484.0,
+      "confidence": 0.7937
+    },
+    {
+      "text": "1,050.00",
+      "x0": 915.0,
+      "y0": 448.0,
+      "x1": 997.0,
+      "y1": 474.0,
+      "confidence": 0.803
+    },
+    {
+      "text": "220.00",
+      "x0": 931.0,
+      "y0": 490.0,
+      "x1": 1000.0,
+      "y1": 521.0,
+      "confidence": 0.8016
+    },
+    {
+      "text": "T577",
+      "x0": 103.0,
+      "y0": 504.0,
+      "x1": 155.0,
+      "y1": 531.0,
+      "confidence": 0.7923
+    },
+    {
+      "text": "Urine routine",
+      "x0": 230.0,
+      "y0": 503.0,
+      "x1": 348.0,
+      "y1": 528.0,
+      "confidence": 0.8386
+    },
+    {
+      "text": "460.00",
+      "x0": 934.0,
+      "y0": 539.0,
+      "x1": 999.0,
+      "y1": 564.0,
+      "confidence": 0.7011
+    },
+    {
+      "text": "T879",
+      "x0": 103.0,
+      "y0": 551.0,
+      "x1": 155.0,
+      "y1": 576.0,
+      "confidence": 0.7869
+    },
+    {
+      "text": "X-ray chest PA view",
+      "x0": 230.0,
+      "y0": 549.0,
+      "x1": 411.0,
+      "y1": 575.0,
+      "confidence": 0.8561
+    },
+    {
+      "text": "320.00",
+      "x0": 935.0,
+      "y0": 585.0,
+      "x1": 1000.0,
+      "y1": 610.0,
+      "confidence": 0.7828
+    },
+    {
+      "text": "T216",
+      "x0": 103.0,
+      "y0": 595.0,
+      "x1": 157.0,
+      "y1": 624.0,
+      "confidence": 0.6979
+    },
+    {
+      "text": "Follow-upconsultation",
+      "x0": 230.0,
+      "y0": 595.0,
+      "x1": 433.0,
+      "y1": 621.0,
+      "confidence": 0.8971
+    },
+    {
+      "text": "Gross amount",
+      "x0": 634.0,
+      "y0": 639.0,
+      "x1": 774.0,
+      "y1": 667.0,
+      "confidence": 0.8269
+    },
+    {
+      "text": "2,050.00",
+      "x0": 912.0,
+      "y0": 635.0,
+      "x1": 1000.0,
+      "y1": 662.0,
+      "confidence": 0.7263
+    },
+    {
+      "text": "Discount",
+      "x0": 686.0,
+      "y0": 678.0,
+      "x1": 774.0,
+      "y1": 702.0,
+      "confidence": 0.8187
+    },
+    {
+      "text": "0.00",
+      "x0": 953.0,
+      "y0": 672.0,
+      "x1": 1001.0,
+      "y1": 698.0,
+      "confidence": 0.7955
+    },
+    {
+      "text": "Net payable",
+      "x0": 647.0,
+      "y0": 712.0,
+      "x1": 774.0,
+      "y1": 743.0,
+      "confidence": 0.8146
+    },
+    {
+      "text": "2,050.00",
+      "x0": 912.0,
+      "y0": 708.0,
+      "x1": 1002.0,
+      "y1": 738.0,
+      "confidence": 0.7905
+    },
+    {
+      "text": "Amount in words:Rupees Two ThousandFiftyonly",
+      "x0": 99.0,
+      "y0": 772.0,
+      "x1": 532.0,
+      "y1": 803.0,
+      "confidence": 0.9098
+    },
+    {
+      "text": "Payment:UPI|Reports:onlinewithin24hours",
+      "x0": 99.0,
+      "y0": 805.0,
+      "x1": 503.0,
+      "y1": 838.0,
+      "confidence": 0.8646
+    },
+    {
+      "text": "PAID",
+      "x0": 571.0,
+      "y0": 933.0,
+      "x1": 649.0,
+      "y1": 984.0,
+      "confidence": 0.7932
+    },
+    {
+      "text": "Kumar",
+      "x0": 801.0,
+      "y0": 931.0,
+      "x1": 921.0,
+      "y1": 978.0,
+      "confidence": 0.8224
+    },
+    {
+      "text": "Authorised signatory",
+      "x0": 837.0,
+      "y0": 990.0,
+      "x1": 1004.0,
+      "y1": 1017.0,
+      "confidence": 0.8777
+    },
+    {
+      "text": "Thisisa computer-generated invoice.",
+      "x0": 423.0,
+      "y0": 1066.0,
+      "x1": 700.0,
+      "y1": 1092.0,
+      "confidence": 0.9122
+    }
+  ],
+  "width": 1100.0,
+  "height": 1167.0
+}

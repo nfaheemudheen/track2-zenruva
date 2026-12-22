@@ -1,0 +1,314 @@
+{
+  "text": "171,MGRoad,Kochi\nPulseDiagnostics Ph:9030113181\nGSTIN:32BRMCA2067A1Z4\nHealthcheck-ups&labtests\nINVOICE\nInvoice No :INVI26-27/05244 Invoice Date :25/3/2027\nPatient : Rohan Joshi Age/Gender :32/M\nReferredby : Dr.R. Bhatt Sample ID :S900926\nCode Test/Service Amount(Rs.)\nT781 Vitamin D (25-OH) 1,200.00\n470.00\nT878 Lipid profile\nGrossamount 1,670.00\nDiscount 0.00\nNet payable 1,670.00\nAmount in words:Rupees OneThousand Six Hundred Seventy only\nPayment:UPI 1 Reports:onlinewithin 24hours\nMenon\nAuthorised signatory\nThis is a computer-generated invoice,",
+  "confidence": 0.8526,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "171,MGRoad,Kochi",
+      "x0": 861.0,
+      "y0": 85.0,
+      "x1": 1048.0,
+      "y1": 111.0,
+      "confidence": 0.8676
+    },
+    {
+      "text": "PulseDiagnostics",
+      "x0": 97.0,
+      "y0": 97.0,
+      "x1": 524.0,
+      "y1": 157.0,
+      "confidence": 0.9061
+    },
+    {
+      "text": "Ph:9030113181",
+      "x0": 905.0,
+      "y0": 112.0,
+      "x1": 1046.0,
+      "y1": 137.0,
+      "confidence": 0.8966
+    },
+    {
+      "text": "GSTIN:32BRMCA2067A1Z4",
+      "x0": 799.0,
+      "y0": 140.0,
+      "x1": 1048.0,
+      "y1": 165.0,
+      "confidence": 0.8735
+    },
+    {
+      "text": "Healthcheck-ups&labtests",
+      "x0": 102.0,
+      "y0": 152.0,
+      "x1": 404.0,
+      "y1": 184.0,
+      "confidence": 0.9176
+    },
+    {
+      "text": "INVOICE",
+      "x0": 102.0,
+      "y0": 236.0,
+      "x1": 226.0,
+      "y1": 267.0,
+      "confidence": 0.8673
+    },
+    {
+      "text": "Invoice Date",
+      "x0": 593.0,
+      "y0": 275.0,
+      "x1": 714.0,
+      "y1": 301.0,
+      "confidence": 0.8376
+    },
+    {
+      "text": ":25/3/2027",
+      "x0": 756.0,
+      "y0": 272.0,
+      "x1": 866.0,
+      "y1": 298.0,
+      "confidence": 0.8448
+    },
+    {
+      "text": "Invoice No",
+      "x0": 101.0,
+      "y0": 285.0,
+      "x1": 204.0,
+      "y1": 311.0,
+      "confidence": 0.8262
+    },
+    {
+      "text": ":INVI26-27/05244",
+      "x0": 265.0,
+      "y0": 280.0,
+      "x1": 439.0,
+      "y1": 308.0,
+      "confidence": 0.8461
+    },
+    {
+      "text": "Age/Gender",
+      "x0": 594.0,
+      "y0": 311.0,
+      "x1": 723.0,
+      "y1": 339.0,
+      "confidence": 0.8554
+    },
+    {
+      "text": ": Rohan Joshi",
+      "x0": 265.0,
+      "y0": 317.0,
+      "x1": 408.0,
+      "y1": 344.0,
+      "confidence": 0.85
+    },
+    {
+      "text": ":32/M",
+      "x0": 756.0,
+      "y0": 308.0,
+      "x1": 834.0,
+      "y1": 337.0,
+      "confidence": 0.8229
+    },
+    {
+      "text": "Patient",
+      "x0": 103.0,
+      "y0": 323.0,
+      "x1": 175.0,
+      "y1": 347.0,
+      "confidence": 0.7756
+    },
+    {
+      "text": "Sample ID",
+      "x0": 595.0,
+      "y0": 349.0,
+      "x1": 698.0,
+      "y1": 377.0,
+      "confidence": 0.859
+    },
+    {
+      "text": ":S900926",
+      "x0": 757.0,
+      "y0": 345.0,
+      "x1": 861.0,
+      "y1": 372.0,
+      "confidence": 0.8013
+    },
+    {
+      "text": "Referredby",
+      "x0": 105.0,
+      "y0": 361.0,
+      "x1": 215.0,
+      "y1": 384.0,
+      "confidence": 0.8568
+    },
+    {
+      "text": ": Dr.R. Bhatt",
+      "x0": 265.0,
+      "y0": 355.0,
+      "x1": 399.0,
+      "y1": 382.0,
+      "confidence": 0.8441
+    },
+    {
+      "text": "Amount(Rs.)",
+      "x0": 922.0,
+      "y0": 419.0,
+      "x1": 1054.0,
+      "y1": 442.0,
+      "confidence": 0.896
+    },
+    {
+      "text": "Code",
+      "x0": 114.0,
+      "y0": 433.0,
+      "x1": 171.0,
+      "y1": 458.0,
+      "confidence": 0.7852
+    },
+    {
+      "text": "Test/Service",
+      "x0": 244.0,
+      "y0": 430.0,
+      "x1": 380.0,
+      "y1": 455.0,
+      "confidence": 0.8371
+    },
+    {
+      "text": "1,200.00",
+      "x0": 972.0,
+      "y0": 461.0,
+      "x1": 1058.0,
+      "y1": 487.0,
+      "confidence": 0.8334
+    },
+    {
+      "text": "T781",
+      "x0": 112.0,
+      "y0": 479.0,
+      "x1": 167.0,
+      "y1": 504.0,
+      "confidence": 0.7755
+    },
+    {
+      "text": "Vitamin D (25-OH)",
+      "x0": 243.0,
+      "y0": 473.0,
+      "x1": 419.0,
+      "y1": 502.0,
+      "confidence": 0.8896
+    },
+    {
+      "text": "470.00",
+      "x0": 992.0,
+      "y0": 508.0,
+      "x1": 1062.0,
+      "y1": 533.0,
+      "confidence": 0.8089
+    },
+    {
+      "text": "T878",
+      "x0": 112.0,
+      "y0": 525.0,
+      "x1": 168.0,
+      "y1": 550.0,
+      "confidence": 0.7964
+    },
+    {
+      "text": "Lipid profile",
+      "x0": 244.0,
+      "y0": 520.0,
+      "x1": 356.0,
+      "y1": 551.0,
+      "confidence": 0.8702
+    },
+    {
+      "text": "Grossamount",
+      "x0": 672.0,
+      "y0": 567.0,
+      "x1": 818.0,
+      "y1": 591.0,
+      "confidence": 0.9065
+    },
+    {
+      "text": "1,670.00",
+      "x0": 968.0,
+      "y0": 559.0,
+      "x1": 1065.0,
+      "y1": 588.0,
+      "confidence": 0.8645
+    },
+    {
+      "text": "Discount",
+      "x0": 726.0,
+      "y0": 603.0,
+      "x1": 823.0,
+      "y1": 630.0,
+      "confidence": 0.8837
+    },
+    {
+      "text": "0.00",
+      "x0": 1013.0,
+      "y0": 596.0,
+      "x1": 1067.0,
+      "y1": 626.0,
+      "confidence": 0.7989
+    },
+    {
+      "text": "Net payable",
+      "x0": 688.0,
+      "y0": 641.0,
+      "x1": 820.0,
+      "y1": 671.0,
+      "confidence": 0.8335
+    },
+    {
+      "text": "1,670.00",
+      "x0": 972.0,
+      "y0": 635.0,
+      "x1": 1068.0,
+      "y1": 666.0,
+      "confidence": 0.8353
+    },
+    {
+      "text": "Amount in words:Rupees OneThousand Six Hundred Seventy only",
+      "x0": 107.0,
+      "y0": 697.0,
+      "x1": 718.0,
+      "y1": 733.0,
+      "confidence": 0.9022
+    },
+    {
+      "text": "Payment:UPI 1 Reports:onlinewithin 24hours",
+      "x0": 107.0,
+      "y0": 735.0,
+      "x1": 535.0,
+      "y1": 770.0,
+      "confidence": 0.8908
+    },
+    {
+      "text": "Menon",
+      "x0": 852.0,
+      "y0": 867.0,
+      "x1": 985.0,
+      "y1": 903.0,
+      "confidence": 0.8285
+    },
+    {
+      "text": "Authorised signatory",
+      "x0": 900.0,
+      "y0": 931.0,
+      "x1": 1083.0,
+      "y1": 954.0,
+      "confidence": 0.9268
+    },
+    {
+      "text": "This is a computer-generated invoice,",
+      "x0": 452.0,
+      "y0": 1004.0,
+      "x1": 751.0,
+      "y1": 1031.0,
+      "confidence": 0.8886
+    }
+  ],
+  "width": 1200.0,
+  "height": 1111.0
+}

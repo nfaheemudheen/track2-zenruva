@@ -1,0 +1,301 @@
+[
+  {
+    "file": "bill_001.jpg",
+    "bill_date": "2027-03-10",
+    "bill_number": "OP-36433",
+    "patient_name": "Kavya Iyer",
+    "provider_name": "Sri Sai Clinic",
+    "printed_total": 454,
+    "eligible_amount": 230,
+    "decision": "partial",
+    "reasons": [
+      "medicines need a prescription"
+    ]
+  },
+  {
+    "file": "bill_002.jpg",
+    "bill_date": "2027-01-19",
+    "bill_number": "40584",
+    "patient_name": "Vikram Sharma",
+    "provider_name": "Sri Lakshmi Medicals",
+    "printed_total": 661,
+    "eligible_amount": 162,
+    "decision": "partial",
+    "reasons": [
+      "supplements and cosmetics are not covered"
+    ]
+  },
+  {
+    "file": "bill_003.jpg",
+    "bill_date": "2026-09-05",
+    "bill_number": "CS/64633",
+    "patient_name": "Nisha Khan",
+    "provider_name": "Green Cross Chemists",
+    "printed_total": 132,
+    "eligible_amount": 0,
+    "decision": "reject",
+    "reasons": [
+      "medicines need a prescription"
+    ]
+  },
+  {
+    "file": "bill_004.jpg",
+    "bill_date": "2027-01-02",
+    "bill_number": "CS/40149",
+    "patient_name": "Farhan Rao",
+    "provider_name": "Riverside Medicals",
+    "printed_total": 86,
+    "eligible_amount": 86,
+    "decision": "approve",
+    "reasons": []
+  },
+  {
+    "file": "bill_005.jpg",
+    "bill_date": "2027-02-06",
+    "bill_number": "4442",
+    "patient_name": "Aarav Nair",
+    "provider_name": "Town Hall Medicals",
+    "printed_total": 93,
+    "eligible_amount": 93,
+    "decision": "approve",
+    "reasons": []
+  },
+  {
+    "file": "bill_006.jpg",
+    "bill_date": "2026-11-05",
+    "bill_number": "INV/26-27/08293",
+    "patient_name": "Kavya Reddy",
+    "provider_name": "Silverline Labs",
+    "printed_total": 210,
+    "eligible_amount": 210,
+    "decision": "approve",
+    "reasons": []
+  },
+  {
+    "file": "bill_007.jpg",
+    "bill_date": "2026-06-16",
+    "bill_number": "869",
+    "patient_name": "Kavya Fernandes",
+    "provider_name": "Kaveri Medical Centre",
+    "printed_total": 2500,
+    "eligible_amount": 0,
+    "decision": "manual_review",
+    "reasons": [
+      "printed total does not match line items"
+    ]
+  },
+  {
+    "file": "bill_008.jpg",
+    "bill_date": "2026-06-14",
+    "bill_number": "B399528",
+    "patient_name": "Divya Sharma",
+    "provider_name": "CarePoint Pharmacy",
+    "printed_total": 122,
+    "eligible_amount": 122,
+    "decision": "approve",
+    "reasons": []
+  },
+  {
+    "file": "bill_009.jpg",
+    "bill_date": "2026-04-22",
+    "bill_number": "4340",
+    "patient_name": "Fathima Nair",
+    "provider_name": "Neem Tree Polyclinic",
+    "printed_total": 2190,
+    "eligible_amount": 2130,
+    "decision": "partial",
+    "reasons": [
+      "consultation capped at Rs. 1000"
+    ]
+  },
+  {
+    "file": "bill_010.jpg",
+    "bill_date": "2027-03-25",
+    "bill_number": "INV/26-27/05244",
+    "patient_name": "Rohan Joshi",
+    "provider_name": "Pulse Diagnostics",
+    "printed_total": 1670,
+    "eligible_amount": 1670,
+    "decision": "approve",
+    "reasons": []
+  },
+  {
+    "file": "bill_011.jpg",
+    "bill_date": "2026-10-06",
+    "bill_number": "3832",
+    "patient_name": "Suresh Rao",
+    "provider_name": "Kaveri Medical Centre",
+    "printed_total": 840,
+    "eligible_amount": 840,
+    "decision": "approve",
+    "reasons": []
+  },
+  {
+    "file": "bill_012.jpg",
+    "bill_date": "2026-04-20",
+    "bill_number": "INV/26-27/02377",
+    "patient_name": "Aarav Kumar",
+    "provider_name": "Silverline Labs",
+    "printed_total": 440,
+    "eligible_amount": 440,
+    "decision": "approve",
+    "reasons": []
+  },
+  {
+    "file": "bill_013.jpg",
+    "bill_date": "2026-09-08",
+    "bill_number": "60863",
+    "patient_name": "Imran Iyer",
+    "provider_name": "Green Cross Chemists",
+    "printed_total": 476,
+    "eligible_amount": 44,
+    "decision": "partial",
+    "reasons": [
+      "supplements and cosmetics are not covered"
+    ]
+  },
+  {
+    "file": "bill_014.jpg",
+    "bill_date": "2026-11-22",
+    "bill_number": "OP-14196",
+    "patient_name": "Farhan Reddy",
+    "provider_name": "Neem Tree Polyclinic",
+    "printed_total": 1433,
+    "eligible_amount": 1033,
+    "decision": "partial",
+    "reasons": [
+      "consultation capped at Rs. 1000"
+    ]
+  },
+  {
+    "file": "bill_015.jpg",
+    "bill_date": "2026-04-11",
+    "bill_number": "INV/26-27/09496",
+    "patient_name": "Vikram Menon",
+    "provider_name": "GreenLeaf Diagnostics",
+    "printed_total": 2050,
+    "eligible_amount": 2050,
+    "decision": "approve",
+    "reasons": []
+  },
+  {
+    "file": "bill_016.jpg",
+    "bill_date": "2026-12-14",
+    "bill_number": "CS/72468",
+    "patient_name": "Lakshmi Sharma",
+    "provider_name": "Riverside Medicals",
+    "printed_total": 196,
+    "eligible_amount": 196,
+    "decision": "approve",
+    "reasons": []
+  },
+  {
+    "file": "bill_017.jpg",
+    "bill_date": "2026-02-04",
+    "bill_number": "INV/26-27/04636",
+    "patient_name": "Aarav Rao",
+    "provider_name": "Silverline Labs",
+    "printed_total": 810,
+    "eligible_amount": 0,
+    "decision": "reject",
+    "reasons": [
+      "bill date outside policy period"
+    ]
+  },
+  {
+    "file": "bill_018.jpg",
+    "bill_date": "2027-02-05",
+    "bill_number": "INV/26-27/05049",
+    "patient_name": "Priya Das",
+    "provider_name": "Pulse Diagnostics",
+    "printed_total": 400,
+    "eligible_amount": 400,
+    "decision": "approve",
+    "reasons": []
+  },
+  {
+    "file": "bill_019.jpg",
+    "bill_date": "2027-02-21",
+    "bill_number": "INV/26-27/09319",
+    "patient_name": "Meera Fernandes",
+    "provider_name": "Silverline Labs",
+    "printed_total": 2120,
+    "eligible_amount": 0,
+    "decision": "manual_review",
+    "reasons": [
+      "printed total does not match line items"
+    ]
+  },
+  {
+    "file": "bill_020.jpg",
+    "bill_date": "2027-02-14",
+    "bill_number": "4464",
+    "patient_name": "Kabir Das",
+    "provider_name": "Sri Sai Clinic",
+    "printed_total": 1670,
+    "eligible_amount": 1540,
+    "decision": "partial",
+    "reasons": [
+      "consultation capped at Rs. 1000"
+    ]
+  },
+  {
+    "file": "bill_021.jpg",
+    "bill_date": "2026-06-15",
+    "bill_number": "OP-92728",
+    "patient_name": "Joseph Thomas",
+    "provider_name": "Bluebell Multispeciality Clinic",
+    "printed_total": 516,
+    "eligible_amount": 516,
+    "decision": "approve",
+    "reasons": []
+  },
+  {
+    "file": "bill_022.jpg",
+    "bill_date": "2027-03-11",
+    "bill_number": "INV/26-27/06940",
+    "patient_name": "Vikram Patel",
+    "provider_name": "Pulse Diagnostics",
+    "printed_total": 230,
+    "eligible_amount": 230,
+    "decision": "approve",
+    "reasons": []
+  },
+  {
+    "file": "bill_023.jpg",
+    "bill_date": "2026-09-15",
+    "bill_number": "OP-97897",
+    "patient_name": "Aarav Thomas",
+    "provider_name": "Bluebell Multispeciality Clinic",
+    "printed_total": 452,
+    "eligible_amount": 370,
+    "decision": "partial",
+    "reasons": [
+      "medicines need a prescription"
+    ]
+  },
+  {
+    "file": "bill_024.jpg",
+    "bill_date": "2026-05-25",
+    "bill_number": "B920893",
+    "patient_name": "Fathima Fernandes",
+    "provider_name": "Riverside Medicals",
+    "printed_total": 219,
+    "eligible_amount": 219,
+    "decision": "approve",
+    "reasons": []
+  },
+  {
+    "file": "bill_025.jpg",
+    "bill_date": "2027-03-17",
+    "bill_number": "CS/51965",
+    "patient_name": "Joseph Thomas",
+    "provider_name": "Sri Lakshmi Medicals",
+    "printed_total": 575,
+    "eligible_amount": 0,
+    "decision": "reject",
+    "reasons": [
+      "supplements and cosmetics are not covered"
+    ]
+  }
+]

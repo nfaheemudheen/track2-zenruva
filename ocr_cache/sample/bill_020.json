@@ -1,0 +1,194 @@
+{
+  "text": "Dr.P.George\nSri Sai Clinic MBBS,MD(Paediatrics)\nReg.No.TSMC 28096\nDiabetes&Thyroid Care\n151,AnnaSalai,Hyderabad-500016/Ph:044-91734223\nCASHBILL\nNo. 4464 Date:14/02/2027\nName: Kabir Das Age/Sex:58/F\nS.No Particulars Amount(Rs.)\nSpecialistconsultation 1130.00\nHbA1c 540.00\nTOTAL 1670.00\nGeor~\nSignature\nValid for 7 days for follow-up",
+  "confidence": 0.8405,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "Dr.P.George",
+      "x0": 915.0,
+      "y0": 111.0,
+      "x1": 1088.0,
+      "y1": 137.0,
+      "confidence": 0.8743
+    },
+    {
+      "text": "Sri Sai Clinic",
+      "x0": 191.0,
+      "y0": 126.0,
+      "x1": 487.0,
+      "y1": 179.0,
+      "confidence": 0.8544
+    },
+    {
+      "text": "MBBS,MD(Paediatrics)",
+      "x0": 866.0,
+      "y0": 139.0,
+      "x1": 1088.0,
+      "y1": 169.0,
+      "confidence": 0.9157
+    },
+    {
+      "text": "Reg.No.TSMC 28096",
+      "x0": 881.0,
+      "y0": 165.0,
+      "x1": 1090.0,
+      "y1": 197.0,
+      "confidence": 0.8986
+    },
+    {
+      "text": "Diabetes&Thyroid Care",
+      "x0": 193.0,
+      "y0": 187.0,
+      "x1": 441.0,
+      "y1": 218.0,
+      "confidence": 0.908
+    },
+    {
+      "text": "151,AnnaSalai,Hyderabad-500016/Ph:044-91734223",
+      "x0": 194.0,
+      "y0": 212.0,
+      "x1": 724.0,
+      "y1": 248.0,
+      "confidence": 0.8779
+    },
+    {
+      "text": "CASHBILL",
+      "x0": 506.0,
+      "y0": 280.0,
+      "x1": 659.0,
+      "y1": 311.0,
+      "confidence": 0.8465
+    },
+    {
+      "text": "Date:14/02/2027",
+      "x0": 671.0,
+      "y0": 342.0,
+      "x1": 861.0,
+      "y1": 370.0,
+      "confidence": 0.8792
+    },
+    {
+      "text": "No. 4464",
+      "x0": 109.0,
+      "y0": 354.0,
+      "x1": 212.0,
+      "y1": 380.0,
+      "confidence": 0.8438
+    },
+    {
+      "text": "Name: Kabir Das",
+      "x0": 110.0,
+      "y0": 407.0,
+      "x1": 291.0,
+      "y1": 435.0,
+      "confidence": 0.8446
+    },
+    {
+      "text": "Age/Sex:58/F",
+      "x0": 672.0,
+      "y0": 396.0,
+      "x1": 846.0,
+      "y1": 429.0,
+      "confidence": 0.8511
+    },
+    {
+      "text": "Particulars",
+      "x0": 196.0,
+      "y0": 488.0,
+      "x1": 310.0,
+      "y1": 512.0,
+      "confidence": 0.8877
+    },
+    {
+      "text": "S.No",
+      "x0": 119.0,
+      "y0": 489.0,
+      "x1": 173.0,
+      "y1": 514.0,
+      "confidence": 0.7546
+    },
+    {
+      "text": "Amount(Rs.)",
+      "x0": 888.0,
+      "y0": 481.0,
+      "x1": 1031.0,
+      "y1": 505.0,
+      "confidence": 0.8436
+    },
+    {
+      "text": "Specialistconsultation",
+      "x0": 197.0,
+      "y0": 534.0,
+      "x1": 421.0,
+      "y1": 563.0,
+      "confidence": 0.9335
+    },
+    {
+      "text": "1130.00",
+      "x0": 983.0,
+      "y0": 528.0,
+      "x1": 1072.0,
+      "y1": 555.0,
+      "confidence": 0.732
+    },
+    {
+      "text": "HbA1c",
+      "x0": 197.0,
+      "y0": 588.0,
+      "x1": 269.0,
+      "y1": 613.0,
+      "confidence": 0.788
+    },
+    {
+      "text": "540.00",
+      "x0": 995.0,
+      "y0": 583.0,
+      "x1": 1072.0,
+      "y1": 607.0,
+      "confidence": 0.7907
+    },
+    {
+      "text": "TOTAL",
+      "x0": 773.0,
+      "y0": 796.0,
+      "x1": 861.0,
+      "y1": 823.0,
+      "confidence": 0.8019
+    },
+    {
+      "text": "1670.00",
+      "x0": 977.0,
+      "y0": 798.0,
+      "x1": 1074.0,
+      "y1": 822.0,
+      "confidence": 0.8354
+    },
+    {
+      "text": "Geor~",
+      "x0": 766.0,
+      "y0": 1032.0,
+      "x1": 873.0,
+      "y1": 1071.0,
+      "confidence": 0.7563
+    },
+    {
+      "text": "Signature",
+      "x0": 835.0,
+      "y0": 1081.0,
+      "x1": 925.0,
+      "y1": 1108.0,
+      "confidence": 0.7431
+    },
+    {
+      "text": "Valid for 7 days for follow-up",
+      "x0": 481.0,
+      "y0": 1211.0,
+      "x1": 717.0,
+      "y1": 1243.0,
+      "confidence": 0.8709
+    }
+  ],
+  "width": 1200.0,
+  "height": 1339.0
+}

@@ -1,0 +1,266 @@
+{
+  "text": "RIVERSIDE MEDICALS\n196,Station Road,Hyderabad\nPh:9023855207\nGSTIN:36LJYAT1760J1Z5\nDL No:TS-HYD-574909\nTAX INVOICE\nBill:97651 18/09/2026\nTime:20:45\nPatient:Rahul Joshi\nDr:Dr.S.Raman\nRxNo:5659\nItem Qty Batch Exp\nRate Amount\nORS sachet 4 H82615 10/28\n24.38 98.00\nGross Amount 98.00\n(GST included:CGST+SGST)\nNET AMOUNT 98.00\nRxseen\nItems:1 Paid by:CARD\nGoods once sold will not be taken back",
+  "confidence": 0.9779,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "RIVERSIDE MEDICALS",
+      "x0": 220.0,
+      "y0": 90.0,
+      "x1": 575.0,
+      "y1": 124.0,
+      "confidence": 0.9602
+    },
+    {
+      "text": "196,Station Road,Hyderabad",
+      "x0": 194.0,
+      "y0": 131.0,
+      "x1": 602.0,
+      "y1": 164.0,
+      "confidence": 0.9644
+    },
+    {
+      "text": "Ph:9023855207",
+      "x0": 297.0,
+      "y0": 166.0,
+      "x1": 503.0,
+      "y1": 197.0,
+      "confidence": 0.97
+    },
+    {
+      "text": "GSTIN:36LJYAT1760J1Z5",
+      "x0": 242.0,
+      "y0": 203.0,
+      "x1": 560.0,
+      "y1": 229.0,
+      "confidence": 0.9922
+    },
+    {
+      "text": "DL No:TS-HYD-574909",
+      "x0": 256.0,
+      "y0": 237.0,
+      "x1": 547.0,
+      "y1": 263.0,
+      "confidence": 0.9581
+    },
+    {
+      "text": "TAX INVOICE",
+      "x0": 321.0,
+      "y0": 304.0,
+      "x1": 486.0,
+      "y1": 333.0,
+      "confidence": 0.969
+    },
+    {
+      "text": "Bill:97651",
+      "x0": 79.0,
+      "y0": 375.0,
+      "x1": 246.0,
+      "y1": 402.0,
+      "confidence": 0.9708
+    },
+    {
+      "text": "18/09/2026",
+      "x0": 430.0,
+      "y0": 375.0,
+      "x1": 576.0,
+      "y1": 402.0,
+      "confidence": 0.9973
+    },
+    {
+      "text": "Time:20:45",
+      "x0": 79.0,
+      "y0": 410.0,
+      "x1": 246.0,
+      "y1": 437.0,
+      "confidence": 0.9771
+    },
+    {
+      "text": "Patient:Rahul Joshi",
+      "x0": 80.0,
+      "y0": 443.0,
+      "x1": 376.0,
+      "y1": 473.0,
+      "confidence": 0.9842
+    },
+    {
+      "text": "Dr:Dr.S.Raman",
+      "x0": 81.0,
+      "y0": 479.0,
+      "x1": 321.0,
+      "y1": 507.0,
+      "confidence": 0.9785
+    },
+    {
+      "text": "RxNo:5659",
+      "x0": 80.0,
+      "y0": 511.0,
+      "x1": 250.0,
+      "y1": 544.0,
+      "confidence": 0.9753
+    },
+    {
+      "text": "Qty",
+      "x0": 386.0,
+      "y0": 578.0,
+      "x1": 443.0,
+      "y1": 612.0,
+      "confidence": 0.991
+    },
+    {
+      "text": "Batch",
+      "x0": 488.0,
+      "y0": 576.0,
+      "x1": 567.0,
+      "y1": 608.0,
+      "confidence": 0.9921
+    },
+    {
+      "text": "Exp",
+      "x0": 600.0,
+      "y0": 575.0,
+      "x1": 655.0,
+      "y1": 609.0,
+      "confidence": 0.9506
+    },
+    {
+      "text": "Item",
+      "x0": 83.0,
+      "y0": 585.0,
+      "x1": 150.0,
+      "y1": 612.0,
+      "confidence": 0.994
+    },
+    {
+      "text": "Rate",
+      "x0": 433.0,
+      "y0": 615.0,
+      "x1": 497.0,
+      "y1": 640.0,
+      "confidence": 0.9919
+    },
+    {
+      "text": "Amount",
+      "x0": 632.0,
+      "y0": 611.0,
+      "x1": 723.0,
+      "y1": 638.0,
+      "confidence": 0.9939
+    },
+    {
+      "text": "ORS sachet",
+      "x0": 86.0,
+      "y0": 684.0,
+      "x1": 237.0,
+      "y1": 716.0,
+      "confidence": 0.9821
+    },
+    {
+      "text": "4",
+      "x0": 420.0,
+      "y0": 683.0,
+      "x1": 442.0,
+      "y1": 707.0,
+      "confidence": 0.9987
+    },
+    {
+      "text": "H82615 10/28",
+      "x0": 477.0,
+      "y0": 678.0,
+      "x1": 653.0,
+      "y1": 708.0,
+      "confidence": 0.9582
+    },
+    {
+      "text": "24.38",
+      "x0": 420.0,
+      "y0": 714.0,
+      "x1": 499.0,
+      "y1": 744.0,
+      "confidence": 0.9987
+    },
+    {
+      "text": "98.00",
+      "x0": 649.0,
+      "y0": 711.0,
+      "x1": 724.0,
+      "y1": 739.0,
+      "confidence": 0.9986
+    },
+    {
+      "text": "98.00",
+      "x0": 649.0,
+      "y0": 777.0,
+      "x1": 725.0,
+      "y1": 807.0,
+      "confidence": 0.9987
+    },
+    {
+      "text": "Gross Amount",
+      "x0": 89.0,
+      "y0": 789.0,
+      "x1": 269.0,
+      "y1": 819.0,
+      "confidence": 0.9761
+    },
+    {
+      "text": "(GST included:CGST+SGST)",
+      "x0": 91.0,
+      "y0": 816.0,
+      "x1": 452.0,
+      "y1": 854.0,
+      "confidence": 0.9194
+    },
+    {
+      "text": "98.00",
+      "x0": 651.0,
+      "y0": 847.0,
+      "x1": 725.0,
+      "y1": 872.0,
+      "confidence": 0.9986
+    },
+    {
+      "text": "NET AMOUNT",
+      "x0": 89.0,
+      "y0": 857.0,
+      "x1": 241.0,
+      "y1": 887.0,
+      "confidence": 0.9757
+    },
+    {
+      "text": "Rxseen",
+      "x0": 574.0,
+      "y0": 888.0,
+      "x1": 720.0,
+      "y1": 923.0,
+      "confidence": 0.9733
+    },
+    {
+      "text": "Items:1",
+      "x0": 91.0,
+      "y0": 924.0,
+      "x1": 215.0,
+      "y1": 958.0,
+      "confidence": 0.98
+    },
+    {
+      "text": "Paid by:CARD",
+      "x0": 253.0,
+      "y0": 918.0,
+      "x1": 444.0,
+      "y1": 952.0,
+      "confidence": 0.9654
+    },
+    {
+      "text": "Goods once sold will not be taken back",
+      "x0": 138.0,
+      "y0": 945.0,
+      "x1": 688.0,
+      "y1": 990.0,
+      "confidence": 0.9597
+    }
+  ],
+  "width": 800.0,
+  "height": 1181.0
+}

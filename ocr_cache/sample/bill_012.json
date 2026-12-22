@@ -1,0 +1,298 @@
+{
+  "text": "silverline Labs\nPathology&Imaging 36,nnaSalai,Pune\nPh:9094782111\nGSTIN:27HALWR9789G1Z7\nINVOICE\nInvoice No ：INV/26-27/02377\nPatient : Aarav Kumar Invoice Date :20/04/2026\nReferred by : Dr. N. Hegde Age/Gender : 42/F\nSample ID : S842256\nCode Test/Service\nT121 X-ray chest PA view Amount(Rs.)\n440.00\nGross amount 440.00\nDiscount 0.00\nNet payable 440.00\nAmount in words:Rupees Four Hundred Forty only\nPayment:Card 1 Reports:online within 24 hours\nPAID Sing~\nAuthorised signatory\nThis is a computer-generated invoice.",
+  "confidence": 0.8543,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "silverline Labs",
+      "x0": 110.0,
+      "y0": 71.0,
+      "x1": 443.0,
+      "y1": 137.0,
+      "confidence": 0.8556
+    },
+    {
+      "text": "Pathology&Imaging",
+      "x0": 110.0,
+      "y0": 119.0,
+      "x1": 323.0,
+      "y1": 162.0,
+      "confidence": 0.894
+    },
+    {
+      "text": "36,nnaSalai,Pune",
+      "x0": 844.0,
+      "y0": 118.0,
+      "x1": 1017.0,
+      "y1": 152.0,
+      "confidence": 0.788
+    },
+    {
+      "text": "Ph:9094782111",
+      "x0": 881.0,
+      "y0": 145.0,
+      "x1": 1017.0,
+      "y1": 178.0,
+      "confidence": 0.8709
+    },
+    {
+      "text": "GSTIN:27HALWR9789G1Z7",
+      "x0": 777.0,
+      "y0": 164.0,
+      "x1": 1016.0,
+      "y1": 204.0,
+      "confidence": 0.8998
+    },
+    {
+      "text": "INVOICE",
+      "x0": 105.0,
+      "y0": 198.0,
+      "x1": 229.0,
+      "y1": 236.0,
+      "confidence": 0.8102
+    },
+    {
+      "text": "Invoice No",
+      "x0": 105.0,
+      "y0": 245.0,
+      "x1": 205.0,
+      "y1": 277.0,
+      "confidence": 0.8846
+    },
+    {
+      "text": "：INV/26-27/02377",
+      "x0": 262.0,
+      "y0": 257.0,
+      "x1": 430.0,
+      "y1": 290.0,
+      "confidence": 0.8384
+    },
+    {
+      "text": "Patient",
+      "x0": 102.0,
+      "y0": 281.0,
+      "x1": 173.0,
+      "y1": 311.0,
+      "confidence": 0.8694
+    },
+    {
+      "text": "Invoice Date",
+      "x0": 576.0,
+      "y0": 276.0,
+      "x1": 694.0,
+      "y1": 309.0,
+      "confidence": 0.8697
+    },
+    {
+      "text": ": Aarav Kumar",
+      "x0": 260.0,
+      "y0": 292.0,
+      "x1": 403.0,
+      "y1": 326.0,
+      "confidence": 0.8972
+    },
+    {
+      "text": ":20/04/2026",
+      "x0": 730.0,
+      "y0": 286.0,
+      "x1": 849.0,
+      "y1": 318.0,
+      "confidence": 0.8665
+    },
+    {
+      "text": "Referred by",
+      "x0": 101.0,
+      "y0": 317.0,
+      "x1": 214.0,
+      "y1": 352.0,
+      "confidence": 0.8808
+    },
+    {
+      "text": "Age/Gender",
+      "x0": 575.0,
+      "y0": 312.0,
+      "x1": 702.0,
+      "y1": 347.0,
+      "confidence": 0.8773
+    },
+    {
+      "text": ": Dr. N. Hegde",
+      "x0": 258.0,
+      "y0": 328.0,
+      "x1": 397.0,
+      "y1": 363.0,
+      "confidence": 0.9264
+    },
+    {
+      "text": ": 42/F",
+      "x0": 729.0,
+      "y0": 323.0,
+      "x1": 802.0,
+      "y1": 351.0,
+      "confidence": 0.7868
+    },
+    {
+      "text": "Sample ID",
+      "x0": 574.0,
+      "y0": 348.0,
+      "x1": 675.0,
+      "y1": 381.0,
+      "confidence": 0.8431
+    },
+    {
+      "text": ": S842256",
+      "x0": 731.0,
+      "y0": 359.0,
+      "x1": 829.0,
+      "y1": 388.0,
+      "confidence": 0.8362
+    },
+    {
+      "text": "Code",
+      "x0": 108.0,
+      "y0": 390.0,
+      "x1": 167.0,
+      "y1": 418.0,
+      "confidence": 0.7937
+    },
+    {
+      "text": "Test/Service",
+      "x0": 234.0,
+      "y0": 399.0,
+      "x1": 369.0,
+      "y1": 432.0,
+      "confidence": 0.9094
+    },
+    {
+      "text": "T121",
+      "x0": 106.0,
+      "y0": 433.0,
+      "x1": 159.0,
+      "y1": 463.0,
+      "confidence": 0.7607
+    },
+    {
+      "text": "X-ray chest PA view",
+      "x0": 231.0,
+      "y0": 442.0,
+      "x1": 416.0,
+      "y1": 481.0,
+      "confidence": 0.8575
+    },
+    {
+      "text": "Amount(Rs.)",
+      "x0": 879.0,
+      "y0": 439.0,
+      "x1": 1009.0,
+      "y1": 474.0,
+      "confidence": 0.8427
+    },
+    {
+      "text": "440.00",
+      "x0": 943.0,
+      "y0": 486.0,
+      "x1": 1012.0,
+      "y1": 516.0,
+      "confidence": 0.8529
+    },
+    {
+      "text": "Gross amount",
+      "x0": 638.0,
+      "y0": 520.0,
+      "x1": 780.0,
+      "y1": 552.0,
+      "confidence": 0.8956
+    },
+    {
+      "text": "440.00",
+      "x0": 938.0,
+      "y0": 537.0,
+      "x1": 1011.0,
+      "y1": 567.0,
+      "confidence": 0.8515
+    },
+    {
+      "text": "Discount",
+      "x0": 687.0,
+      "y0": 558.0,
+      "x1": 781.0,
+      "y1": 590.0,
+      "confidence": 0.8876
+    },
+    {
+      "text": "0.00",
+      "x0": 961.0,
+      "y0": 574.0,
+      "x1": 1011.0,
+      "y1": 604.0,
+      "confidence": 0.7978
+    },
+    {
+      "text": "Net payable",
+      "x0": 649.0,
+      "y0": 592.0,
+      "x1": 778.0,
+      "y1": 629.0,
+      "confidence": 0.8747
+    },
+    {
+      "text": "Amount in words:Rupees Four Hundred Forty only",
+      "x0": 92.0,
+      "y0": 610.0,
+      "x1": 534.0,
+      "y1": 664.0,
+      "confidence": 0.9135
+    },
+    {
+      "text": "440.00",
+      "x0": 938.0,
+      "y0": 609.0,
+      "x1": 1012.0,
+      "y1": 641.0,
+      "confidence": 0.8192
+    },
+    {
+      "text": "Payment:Card 1 Reports:online within 24 hours",
+      "x0": 91.0,
+      "y0": 644.0,
+      "x1": 512.0,
+      "y1": 695.0,
+      "confidence": 0.8906
+    },
+    {
+      "text": "PAID",
+      "x0": 571.0,
+      "y0": 813.0,
+      "x1": 642.0,
+      "y1": 842.0,
+      "confidence": 0.7413
+    },
+    {
+      "text": "Sing~",
+      "x0": 790.0,
+      "y0": 813.0,
+      "x1": 916.0,
+      "y1": 876.0,
+      "confidence": 0.7635
+    },
+    {
+      "text": "Authorised signatory",
+      "x0": 838.0,
+      "y0": 882.0,
+      "x1": 1012.0,
+      "y1": 918.0,
+      "confidence": 0.9099
+    },
+    {
+      "text": "This is a computer-generated invoice.",
+      "x0": 411.0,
+      "y0": 926.0,
+      "x1": 696.0,
+      "y1": 964.0,
+      "confidence": 0.8983
+    }
+  ],
+  "width": 1100.0,
+  "height": 1041.0
+}

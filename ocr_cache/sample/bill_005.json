@@ -1,0 +1,306 @@
+{
+  "text": "TOWN HALL MEDICALS\n176,Lake View Street,Bengaluru\nPh:9086180342\nGSTIN:29ZGGKC7409D1Z1\nDL No:KA-BLR-437656\nTAX INVOICE\nBill:4442\nTime:16:35 06/02/2027\nPatient: Aarav Nair\nDr:Dr.S.Raman\nRx No:5504\nItem Qty Batch Exp\nRate Amount\nCetirizine 1omg Tab 10 C82909 07/29\n3.24 32.00\nPantoprazole 4omg Ta 12 G8990508/29\n5.05 61.00\nGross Amount 93.00\n(GST included: CGST+SGST)\nNET AMOUNT 93.00\nItems:2 Paid by: UPI\nThank you! Visit again",
+  "confidence": 0.8236,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "TOWN HALL MEDICALS",
+      "x0": 190.0,
+      "y0": 70.0,
+      "x1": 516.0,
+      "y1": 123.0,
+      "confidence": 0.8652
+    },
+    {
+      "text": "176,Lake View Street,Bengaluru",
+      "x0": 140.0,
+      "y0": 103.0,
+      "x1": 566.0,
+      "y1": 159.0,
+      "confidence": 0.9255
+    },
+    {
+      "text": "Ph:9086180342",
+      "x0": 260.0,
+      "y0": 143.0,
+      "x1": 449.0,
+      "y1": 179.0,
+      "confidence": 0.8137
+    },
+    {
+      "text": "GSTIN:29ZGGKC7409D1Z1",
+      "x0": 207.0,
+      "y0": 170.0,
+      "x1": 500.0,
+      "y1": 212.0,
+      "confidence": 0.8776
+    },
+    {
+      "text": "DL No:KA-BLR-437656",
+      "x0": 218.0,
+      "y0": 199.0,
+      "x1": 489.0,
+      "y1": 243.0,
+      "confidence": 0.8655
+    },
+    {
+      "text": "TAX INVOICE",
+      "x0": 279.0,
+      "y0": 265.0,
+      "x1": 432.0,
+      "y1": 298.0,
+      "confidence": 0.8831
+    },
+    {
+      "text": "Bill:4442",
+      "x0": 51.0,
+      "y0": 312.0,
+      "x1": 195.0,
+      "y1": 346.0,
+      "confidence": 0.825
+    },
+    {
+      "text": "06/02/2027",
+      "x0": 377.0,
+      "y0": 330.0,
+      "x1": 514.0,
+      "y1": 365.0,
+      "confidence": 0.9066
+    },
+    {
+      "text": "Time:16:35",
+      "x0": 51.0,
+      "y0": 344.0,
+      "x1": 209.0,
+      "y1": 378.0,
+      "confidence": 0.8716
+    },
+    {
+      "text": "Patient: Aarav Nair",
+      "x0": 51.0,
+      "y0": 376.0,
+      "x1": 316.0,
+      "y1": 415.0,
+      "confidence": 0.8794
+    },
+    {
+      "text": "Dr:Dr.S.Raman",
+      "x0": 52.0,
+      "y0": 408.0,
+      "x1": 275.0,
+      "y1": 442.0,
+      "confidence": 0.8606
+    },
+    {
+      "text": "Rx No:5504",
+      "x0": 50.0,
+      "y0": 439.0,
+      "x1": 210.0,
+      "y1": 471.0,
+      "confidence": 0.8223
+    },
+    {
+      "text": "Item",
+      "x0": 48.0,
+      "y0": 500.0,
+      "x1": 115.0,
+      "y1": 533.0,
+      "confidence": 0.7971
+    },
+    {
+      "text": "Qty",
+      "x0": 335.0,
+      "y0": 511.0,
+      "x1": 387.0,
+      "y1": 547.0,
+      "confidence": 0.7428
+    },
+    {
+      "text": "Batch",
+      "x0": 429.0,
+      "y0": 517.0,
+      "x1": 504.0,
+      "y1": 547.0,
+      "confidence": 0.8312
+    },
+    {
+      "text": "Exp",
+      "x0": 534.0,
+      "y0": 520.0,
+      "x1": 585.0,
+      "y1": 553.0,
+      "confidence": 0.6475
+    },
+    {
+      "text": "Rate",
+      "x0": 376.0,
+      "y0": 544.0,
+      "x1": 439.0,
+      "y1": 576.0,
+      "confidence": 0.7238
+    },
+    {
+      "text": "Amount",
+      "x0": 563.0,
+      "y0": 553.0,
+      "x1": 647.0,
+      "y1": 583.0,
+      "confidence": 0.7988
+    },
+    {
+      "text": "Cetirizine 1omg Tab",
+      "x0": 49.0,
+      "y0": 596.0,
+      "x1": 318.0,
+      "y1": 634.0,
+      "confidence": 0.8597
+    },
+    {
+      "text": "10",
+      "x0": 352.0,
+      "y0": 607.0,
+      "x1": 387.0,
+      "y1": 634.0,
+      "confidence": 0.6617
+    },
+    {
+      "text": "C82909",
+      "x0": 419.0,
+      "y0": 610.0,
+      "x1": 505.0,
+      "y1": 637.0,
+      "confidence": 0.8537
+    },
+    {
+      "text": "07/29",
+      "x0": 510.0,
+      "y0": 614.0,
+      "x1": 582.0,
+      "y1": 640.0,
+      "confidence": 0.8198
+    },
+    {
+      "text": "3.24",
+      "x0": 376.0,
+      "y0": 638.0,
+      "x1": 440.0,
+      "y1": 668.0,
+      "confidence": 0.7995
+    },
+    {
+      "text": "32.00",
+      "x0": 578.0,
+      "y0": 648.0,
+      "x1": 647.0,
+      "y1": 672.0,
+      "confidence": 0.7501
+    },
+    {
+      "text": "Pantoprazole 4omg Ta",
+      "x0": 50.0,
+      "y0": 662.0,
+      "x1": 331.0,
+      "y1": 696.0,
+      "confidence": 0.8449
+    },
+    {
+      "text": "12",
+      "x0": 354.0,
+      "y0": 672.0,
+      "x1": 385.0,
+      "y1": 696.0,
+      "confidence": 0.6658
+    },
+    {
+      "text": "G8990508/29",
+      "x0": 419.0,
+      "y0": 670.0,
+      "x1": 584.0,
+      "y1": 703.0,
+      "confidence": 0.9121
+    },
+    {
+      "text": "5.05",
+      "x0": 376.0,
+      "y0": 700.0,
+      "x1": 440.0,
+      "y1": 731.0,
+      "confidence": 0.7967
+    },
+    {
+      "text": "61.00",
+      "x0": 579.0,
+      "y0": 709.0,
+      "x1": 648.0,
+      "y1": 733.0,
+      "confidence": 0.8229
+    },
+    {
+      "text": "Gross Amount",
+      "x0": 48.0,
+      "y0": 758.0,
+      "x1": 220.0,
+      "y1": 786.0,
+      "confidence": 0.8479
+    },
+    {
+      "text": "93.00",
+      "x0": 577.0,
+      "y0": 768.0,
+      "x1": 651.0,
+      "y1": 798.0,
+      "confidence": 0.8188
+    },
+    {
+      "text": "(GST included: CGST+SGST)",
+      "x0": 51.0,
+      "y0": 789.0,
+      "x1": 394.0,
+      "y1": 823.0,
+      "confidence": 0.8667
+    },
+    {
+      "text": "NET AMOUNT",
+      "x0": 46.0,
+      "y0": 822.0,
+      "x1": 192.0,
+      "y1": 851.0,
+      "confidence": 0.8854
+    },
+    {
+      "text": "93.00",
+      "x0": 578.0,
+      "y0": 830.0,
+      "x1": 652.0,
+      "y1": 859.0,
+      "confidence": 0.8203
+    },
+    {
+      "text": "Items:2",
+      "x0": 46.0,
+      "y0": 887.0,
+      "x1": 167.0,
+      "y1": 916.0,
+      "confidence": 0.8443
+    },
+    {
+      "text": "Paid by: UPI",
+      "x0": 201.0,
+      "y0": 889.0,
+      "x1": 372.0,
+      "y1": 920.0,
+      "confidence": 0.8259
+    },
+    {
+      "text": "Thank you! Visit again",
+      "x0": 204.0,
+      "y0": 922.0,
+      "x1": 506.0,
+      "y1": 952.0,
+      "confidence": 0.8382
+    }
+  ],
+  "width": 700.0,
+  "height": 1107.0
+}

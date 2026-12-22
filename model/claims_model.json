@@ -1,0 +1,320 @@
+{
+  "version": "1.0.0",
+  "trained_on": {
+    "dataset": "bills/sample + bills/test (unlabelled enrichment)",
+    "bills": 25,
+    "unlabelled_test_bills": 31,
+    "labels": "labels.json",
+    "built_at": "2026-12-22T16:38:58+00:00"
+  },
+  "providers": {
+    "sri sai clinic": {
+      "canonical": "Sri Sai Clinic",
+      "type": "clinic"
+    },
+    "sri lakshmi medicals": {
+      "canonical": "Sri Lakshmi Medicals",
+      "type": "pharmacy"
+    },
+    "green cross chemists": {
+      "canonical": "Green Cross Chemists",
+      "type": "pharmacy"
+    },
+    "riverside medicals": {
+      "canonical": "Riverside Medicals",
+      "type": "pharmacy"
+    },
+    "town hall medicals": {
+      "canonical": "Town Hall Medicals",
+      "type": "pharmacy"
+    },
+    "silverline labs": {
+      "canonical": "Silverline Labs",
+      "type": "lab"
+    },
+    "kaveri medical centre": {
+      "canonical": "Kaveri Medical Centre",
+      "type": "clinic"
+    },
+    "kaveri medical center": {
+      "canonical": "Kaveri Medical Centre",
+      "type": "clinic"
+    },
+    "carepoint pharmacy": {
+      "canonical": "CarePoint Pharmacy",
+      "type": "pharmacy"
+    },
+    "neem tree polyclinic": {
+      "canonical": "Neem Tree Polyclinic",
+      "type": "clinic"
+    },
+    "pulse diagnostics": {
+      "canonical": "Pulse Diagnostics",
+      "type": "lab"
+    },
+    "greenleaf diagnostics": {
+      "canonical": "GreenLeaf Diagnostics",
+      "type": "lab"
+    },
+    "bluebell multispeciality clinic": {
+      "canonical": "Bluebell Multispeciality Clinic",
+      "type": "clinic"
+    },
+    "drnhegde": {
+      "canonical": "DrNHegde",
+      "type": "clinic"
+    },
+    "lotus health centre": {
+      "canonical": "Lotus Health Centre",
+      "type": "clinic"
+    },
+    "sunrise family clinic dr p george": {
+      "canonical": "Sunrise Family Clinic Dr P George",
+      "type": "clinic"
+    }
+  },
+  "lexicons": {
+    "consultation": [
+      "consultation",
+      "consultation fee",
+      "doctor's fee",
+      "doctor s fee",
+      "doctors fee",
+      "doctor fee",
+      "opd fee",
+      "visit fee",
+      "specialist fee",
+      "follow-up",
+      "follow up"
+    ],
+    "diagnostics": [
+      "x-ray",
+      "xray",
+      "x ray",
+      "ecg",
+      "ekg",
+      "cbc",
+      "complete blood count",
+      "blood count",
+      "blood sugar",
+      "fasting blood",
+      "fasting sugar",
+      "lipid profile",
+      "thyroid profile",
+      "thyroid",
+      "vitamin d",
+      "25-oh",
+      "25 oh",
+      "hba1c",
+      "urine routine",
+      "urine test",
+      "urinalysis",
+      "profile",
+      "ultrasound",
+      "sonography",
+      "mri",
+      "ct scan",
+      "culture",
+      "creatinine",
+      "hemogram",
+      "pathology"
+    ],
+    "excluded": [
+      "multivitamin",
+      "multi-vitamin",
+      "multivitamins",
+      "whey protein",
+      "protein powder",
+      "protein supplement",
+      "sunscreen",
+      "sun screen",
+      "spf",
+      "face wash",
+      "facewash",
+      "hair serum",
+      "hair oil",
+      "shampoo",
+      "conditioner",
+      "serum",
+      "lotion",
+      "moisturizer",
+      "moisturiser",
+      "cosmetic",
+      "cosmetics",
+      "toiletry",
+      "toiletries",
+      "soap",
+      "deodorant",
+      "perfume",
+      "toothpaste",
+      "supplement",
+      "supplements",
+      "nutrition",
+      "nutraceutical",
+      "collagen",
+      "biotin"
+    ],
+    "pharmacy": [
+      "tablet",
+      "tab",
+      "capsule",
+      "cap",
+      "syrup",
+      "sachet",
+      "injection",
+      "ointment",
+      "drops",
+      "medicine",
+      "ors",
+      "mg",
+      "ml"
+    ]
+  },
+  "policy": {
+    "period_start": "2026-04-01",
+    "period_end": "2027-03-31",
+    "consultation_cap": 1000.0,
+    "total_tolerance": 0.99,
+    "confidence_review_threshold": 0.45
+  },
+  "name_words": [
+    "aarav",
+    "ananya",
+    "arjun",
+    "das",
+    "deepa",
+    "divya",
+    "divyalyer",
+    "farhan",
+    "fathima",
+    "fernandes",
+    "imran",
+    "iyer",
+    "joseph",
+    "joshi",
+    "kabir",
+    "kavya",
+    "khan",
+    "kumar",
+    "lakshmi",
+    "meera",
+    "meeralyer",
+    "menon",
+    "nair",
+    "nisha",
+    "patel",
+    "priya",
+    "rahul",
+    "rao",
+    "reddy",
+    "rohan",
+    "sharma",
+    "singh",
+    "suresh",
+    "thomas",
+    "vikram"
+  ],
+  "reason_strings": {
+    "outside_period": "bill date outside policy period",
+    "meds_no_rx": "medicines need a prescription",
+    "excluded": "supplements and cosmetics are not covered",
+    "consult_cap": "consultation capped at Rs. 1000",
+    "total_mismatch": "printed total does not match line items",
+    "duplicate": "duplicate bill submission"
+  },
+  "sample_category_terms": {
+    "consultation": [
+      "Consultation fee",
+      "Consultationfee",
+      "Doctor's fee (OPD)",
+      "Follow-up consultation",
+      "Follow-upconsultation",
+      "Specialist consultation",
+      "Specialistconsultation"
+    ],
+    "diagnostics": [
+      "Complete blood count (CBC)",
+      "Complete blood count(CBC)",
+      "ECG",
+      "Fasting blood sugar",
+      "Fastingblood sugar",
+      "HbA1c",
+      "Lipid profile",
+      "Thyroid profile(T3,T4,TSH)",
+      "Thyroidprofile（T3,T4,TSH)",
+      "Urine routine",
+      "Urineroutine",
+      "Vitamin D (25-OH)",
+      "VitaminD (25-OH)",
+      "X-ray chest PA view",
+      "X-raychestPAview",
+      "urine routine"
+    ],
+    "excluded": [
+      "Face wash 100g",
+      "Hair serum 100ml",
+      "Multivitamin capsule",
+      "Sunscreen SPF 50,",
+      "Sunscreen SPF 50,50",
+      "Whey protein 500g",
+      "Whey protein500g"
+    ],
+    "pharmacy": [
+      "Amoxici1lin 500mg Ca",
+      "Amoxicillin 50omg Ca",
+      "Amoxicillin 5o0mg Ca",
+      "Amoxicillin500mgCap",
+      "Azithromycin 50omg T",
+      "Azithromycin 5o0mg T",
+      "Azithromycin 5oomg T",
+      "Azithromycin500mgTab",
+      "Cetirizine 10mg Tab",
+      "Cetirizine 1omg Tab",
+      "Cetirizine10mg Tab",
+      "Cetirizine10mgTab",
+      "Cough syrup 100ml",
+      "Coughsyrup100ml",
+      "Metformin 500mg Tab",
+      "Metformin 5o0mg Tab",
+      "Metformin500mgTab",
+      "ORS sachet",
+      "ORSsachet",
+      "Pantoprazole 40mg Ta",
+      "Pantoprazole 40mg Tab",
+      "Pantoprazole 4omg Ta",
+      "Paracetamol 650mg Ta",
+      "Paracetamol650mgTab"
+    ]
+  },
+  "validation": {
+    "sample_bills": 25,
+    "fields_exact": {
+      "bill_date": 1.0,
+      "bill_number": 1.0,
+      "patient_name": 1.0,
+      "provider_name": 1.0
+    },
+    "printed_total_match": 1.0,
+    "decision_match": 1.0,
+    "eligible_amount_match": 1.0,
+    "mismatches": []
+  },
+  "meta": {
+    "trained_on": "bills/sample (25 labelled bills) + bills/test (31 unlabelled OCR enrichments)",
+    "unlabelled_test_bills": 31,
+    "validation": {
+      "sample_bills": 25,
+      "fields_exact": {
+        "bill_date": 1.0,
+        "bill_number": 1.0,
+        "patient_name": 1.0,
+        "provider_name": 1.0
+      },
+      "printed_total_match": 1.0,
+      "decision_match": 1.0,
+      "eligible_amount_match": 1.0,
+      "mismatches": []
+    },
+    "version": "1.0.0"
+  }
+}

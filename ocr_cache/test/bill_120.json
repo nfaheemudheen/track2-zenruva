@@ -1,0 +1,266 @@
+{
+  "text": "GREEN CROSS CHEMISTS\n33,Gandhi Bazaar,Chennai\nPh:9852303927\nGSTIN:33TMMVY9691B1Z3\nDL No:TN-CHN-969501\nTAX INVOICE\nBi11:B151919 02.09.26\nTime:10:46\nPatient: Deepa Joshi\nDr: Dr.A. Kulkarni\nRx No: 1057\nItem Qty Batch Exp\nRate Amount\nSunscreen SPF 50, 50 1 B26616 05/29\n519.14 519.00\nGross Amount 519.00\n（GST included:CGST+SGST）\nNET AMOUNT 519.00\nItems:1 Paid by: CARD\nThank you! Visit again",
+  "confidence": 0.9734,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "GREEN CROSS CHEMISTS",
+      "x0": 211.0,
+      "y0": 98.0,
+      "x1": 586.0,
+      "y1": 139.0,
+      "confidence": 0.9855
+    },
+    {
+      "text": "33,Gandhi Bazaar,Chennai",
+      "x0": 219.0,
+      "y0": 136.0,
+      "x1": 579.0,
+      "y1": 174.0,
+      "confidence": 0.9653
+    },
+    {
+      "text": "Ph:9852303927",
+      "x0": 302.0,
+      "y0": 170.0,
+      "x1": 497.0,
+      "y1": 201.0,
+      "confidence": 0.98
+    },
+    {
+      "text": "GSTIN:33TMMVY9691B1Z3",
+      "x0": 248.0,
+      "y0": 202.0,
+      "x1": 552.0,
+      "y1": 234.0,
+      "confidence": 0.9943
+    },
+    {
+      "text": "DL No:TN-CHN-969501",
+      "x0": 259.0,
+      "y0": 233.0,
+      "x1": 540.0,
+      "y1": 267.0,
+      "confidence": 0.9617
+    },
+    {
+      "text": "TAX INVOICE",
+      "x0": 321.0,
+      "y0": 300.0,
+      "x1": 480.0,
+      "y1": 328.0,
+      "confidence": 0.9887
+    },
+    {
+      "text": "Bi11:B151919",
+      "x0": 85.0,
+      "y0": 358.0,
+      "x1": 274.0,
+      "y1": 387.0,
+      "confidence": 0.9509
+    },
+    {
+      "text": "02.09.26",
+      "x0": 451.0,
+      "y0": 366.0,
+      "x1": 565.0,
+      "y1": 393.0,
+      "confidence": 0.9916
+    },
+    {
+      "text": "Time:10:46",
+      "x0": 84.0,
+      "y0": 391.0,
+      "x1": 248.0,
+      "y1": 420.0,
+      "confidence": 0.9848
+    },
+    {
+      "text": "Patient: Deepa Joshi",
+      "x0": 84.0,
+      "y0": 425.0,
+      "x1": 373.0,
+      "y1": 455.0,
+      "confidence": 0.9677
+    },
+    {
+      "text": "Dr: Dr.A. Kulkarni",
+      "x0": 84.0,
+      "y0": 457.0,
+      "x1": 357.0,
+      "y1": 487.0,
+      "confidence": 0.9218
+    },
+    {
+      "text": "Rx No: 1057",
+      "x0": 85.0,
+      "y0": 493.0,
+      "x1": 246.0,
+      "y1": 517.0,
+      "confidence": 0.9222
+    },
+    {
+      "text": "Item",
+      "x0": 84.0,
+      "y0": 556.0,
+      "x1": 150.0,
+      "y1": 585.0,
+      "confidence": 0.9929
+    },
+    {
+      "text": "Qty",
+      "x0": 382.0,
+      "y0": 560.0,
+      "x1": 433.0,
+      "y1": 590.0,
+      "confidence": 0.9725
+    },
+    {
+      "text": "Batch",
+      "x0": 480.0,
+      "y0": 561.0,
+      "x1": 555.0,
+      "y1": 587.0,
+      "confidence": 0.9873
+    },
+    {
+      "text": "Exp",
+      "x0": 589.0,
+      "y0": 561.0,
+      "x1": 640.0,
+      "y1": 591.0,
+      "confidence": 0.9457
+    },
+    {
+      "text": "Rate",
+      "x0": 425.0,
+      "y0": 595.0,
+      "x1": 487.0,
+      "y1": 620.0,
+      "confidence": 0.9932
+    },
+    {
+      "text": "Amount",
+      "x0": 619.0,
+      "y0": 596.0,
+      "x1": 705.0,
+      "y1": 620.0,
+      "confidence": 0.9917
+    },
+    {
+      "text": "Sunscreen SPF 50,",
+      "x0": 84.0,
+      "y0": 658.0,
+      "x1": 336.0,
+      "y1": 683.0,
+      "confidence": 0.9053
+    },
+    {
+      "text": "50",
+      "x0": 339.0,
+      "y0": 660.0,
+      "x1": 375.0,
+      "y1": 682.0,
+      "confidence": 0.9987
+    },
+    {
+      "text": "1",
+      "x0": 412.0,
+      "y0": 660.0,
+      "x1": 432.0,
+      "y1": 683.0,
+      "confidence": 0.9954
+    },
+    {
+      "text": "B26616 05/29",
+      "x0": 467.0,
+      "y0": 659.0,
+      "x1": 637.0,
+      "y1": 686.0,
+      "confidence": 0.9578
+    },
+    {
+      "text": "519.14",
+      "x0": 398.0,
+      "y0": 691.0,
+      "x1": 487.0,
+      "y1": 719.0,
+      "confidence": 0.9981
+    },
+    {
+      "text": "519.00",
+      "x0": 621.0,
+      "y0": 694.0,
+      "x1": 707.0,
+      "y1": 718.0,
+      "confidence": 0.9988
+    },
+    {
+      "text": "Gross Amount",
+      "x0": 83.0,
+      "y0": 758.0,
+      "x1": 259.0,
+      "y1": 787.0,
+      "confidence": 0.9932
+    },
+    {
+      "text": "519.00",
+      "x0": 623.0,
+      "y0": 760.0,
+      "x1": 707.0,
+      "y1": 781.0,
+      "confidence": 0.9985
+    },
+    {
+      "text": "（GST included:CGST+SGST）",
+      "x0": 83.0,
+      "y0": 790.0,
+      "x1": 443.0,
+      "y1": 820.0,
+      "confidence": 0.943
+    },
+    {
+      "text": "NET AMOUNT",
+      "x0": 81.0,
+      "y0": 829.0,
+      "x1": 232.0,
+      "y1": 852.0,
+      "confidence": 0.9902
+    },
+    {
+      "text": "519.00",
+      "x0": 622.0,
+      "y0": 825.0,
+      "x1": 709.0,
+      "y1": 849.0,
+      "confidence": 0.9985
+    },
+    {
+      "text": "Items:1",
+      "x0": 80.0,
+      "y0": 894.0,
+      "x1": 204.0,
+      "y1": 925.0,
+      "confidence": 0.9794
+    },
+    {
+      "text": "Paid by: CARD",
+      "x0": 242.0,
+      "y0": 892.0,
+      "x1": 433.0,
+      "y1": 922.0,
+      "confidence": 0.9433
+    },
+    {
+      "text": "Thank you! Visit again",
+      "x0": 246.0,
+      "y0": 925.0,
+      "x1": 565.0,
+      "y1": 956.0,
+      "confidence": 0.9526
+    }
+  ],
+  "width": 800.0,
+  "height": 1163.0
+}

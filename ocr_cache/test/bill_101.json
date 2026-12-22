@@ -1,0 +1,290 @@
+{
+  "text": "59,LakeViewStreet,Chennai\nSilverline Labs Ph:9710705192\nPathology&Imaging GSTIN:33AJYMS8825F1Z8\nINVOICE\nInvoiceNo ：INV/26-27/08204 InvoiceDate ：6/8/2026\nPatient :AaravMenon Age/ Gender :31/M\nReferredby ：Dr.R.Bhatt SampleID :S219442\nCode Test/Service Amount(Rs.)\nT603 ECG 380.00\nGrossamount 380.00\nDiscount 0.00\nNetpayable 380.00\nAmount inwords:RupeesThreeHundred Eightyonly\nPayment:Card|Reports:onlinewithin24hours\nPAID\nAuthorised signatory\nThisisacomputer-generated invoice.",
+  "confidence": 0.9733,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "59,LakeViewStreet,Chennai",
+      "x0": 735.0,
+      "y0": 73.0,
+      "x1": 990.0,
+      "y1": 99.0,
+      "confidence": 0.8869
+    },
+    {
+      "text": "Silverline Labs",
+      "x0": 86.0,
+      "y0": 85.0,
+      "x1": 405.0,
+      "y1": 128.0,
+      "confidence": 0.9448
+    },
+    {
+      "text": "Ph:9710705192",
+      "x0": 849.0,
+      "y0": 102.0,
+      "x1": 990.0,
+      "y1": 125.0,
+      "confidence": 0.9749
+    },
+    {
+      "text": "Pathology&Imaging",
+      "x0": 83.0,
+      "y0": 133.0,
+      "x1": 292.0,
+      "y1": 166.0,
+      "confidence": 0.9681
+    },
+    {
+      "text": "GSTIN:33AJYMS8825F1Z8",
+      "x0": 753.0,
+      "y0": 129.0,
+      "x1": 991.0,
+      "y1": 154.0,
+      "confidence": 0.984
+    },
+    {
+      "text": "INVOICE",
+      "x0": 85.0,
+      "y0": 219.0,
+      "x1": 203.0,
+      "y1": 249.0,
+      "confidence": 0.9953
+    },
+    {
+      "text": "InvoiceNo",
+      "x0": 86.0,
+      "y0": 269.0,
+      "x1": 184.0,
+      "y1": 293.0,
+      "confidence": 0.9839
+    },
+    {
+      "text": "：INV/26-27/08204",
+      "x0": 240.0,
+      "y0": 267.0,
+      "x1": 403.0,
+      "y1": 290.0,
+      "confidence": 0.954
+    },
+    {
+      "text": "InvoiceDate",
+      "x0": 548.0,
+      "y0": 267.0,
+      "x1": 664.0,
+      "y1": 291.0,
+      "confidence": 0.9847
+    },
+    {
+      "text": "：6/8/2026",
+      "x0": 703.0,
+      "y0": 266.0,
+      "x1": 802.0,
+      "y1": 290.0,
+      "confidence": 0.9624
+    },
+    {
+      "text": "Patient",
+      "x0": 86.0,
+      "y0": 304.0,
+      "x1": 155.0,
+      "y1": 331.0,
+      "confidence": 0.9924
+    },
+    {
+      "text": ":AaravMenon",
+      "x0": 240.0,
+      "y0": 306.0,
+      "x1": 378.0,
+      "y1": 329.0,
+      "confidence": 0.9456
+    },
+    {
+      "text": "Age/ Gender",
+      "x0": 548.0,
+      "y0": 302.0,
+      "x1": 674.0,
+      "y1": 332.0,
+      "confidence": 0.9528
+    },
+    {
+      "text": ":31/M",
+      "x0": 704.0,
+      "y0": 304.0,
+      "x1": 780.0,
+      "y1": 328.0,
+      "confidence": 0.8848
+    },
+    {
+      "text": "Referredby",
+      "x0": 89.0,
+      "y0": 342.0,
+      "x1": 194.0,
+      "y1": 369.0,
+      "confidence": 0.9952
+    },
+    {
+      "text": "：Dr.R.Bhatt",
+      "x0": 240.0,
+      "y0": 343.0,
+      "x1": 365.0,
+      "y1": 367.0,
+      "confidence": 0.9432
+    },
+    {
+      "text": "SampleID",
+      "x0": 551.0,
+      "y0": 341.0,
+      "x1": 649.0,
+      "y1": 369.0,
+      "confidence": 0.9799
+    },
+    {
+      "text": ":S219442",
+      "x0": 706.0,
+      "y0": 342.0,
+      "x1": 805.0,
+      "y1": 367.0,
+      "confidence": 0.9461
+    },
+    {
+      "text": "Code",
+      "x0": 100.0,
+      "y0": 417.0,
+      "x1": 155.0,
+      "y1": 442.0,
+      "confidence": 0.994
+    },
+    {
+      "text": "Test/Service",
+      "x0": 219.0,
+      "y0": 416.0,
+      "x1": 349.0,
+      "y1": 442.0,
+      "confidence": 0.9918
+    },
+    {
+      "text": "Amount(Rs.)",
+      "x0": 858.0,
+      "y0": 415.0,
+      "x1": 991.0,
+      "y1": 444.0,
+      "confidence": 0.9401
+    },
+    {
+      "text": "T603",
+      "x0": 99.0,
+      "y0": 461.0,
+      "x1": 151.0,
+      "y1": 487.0,
+      "confidence": 0.9972
+    },
+    {
+      "text": "ECG",
+      "x0": 219.0,
+      "y0": 461.0,
+      "x1": 268.0,
+      "y1": 488.0,
+      "confidence": 0.9976
+    },
+    {
+      "text": "380.00",
+      "x0": 925.0,
+      "y0": 463.0,
+      "x1": 994.0,
+      "y1": 489.0,
+      "confidence": 0.9985
+    },
+    {
+      "text": "Grossamount",
+      "x0": 619.0,
+      "y0": 516.0,
+      "x1": 759.0,
+      "y1": 542.0,
+      "confidence": 0.9964
+    },
+    {
+      "text": "380.00",
+      "x0": 922.0,
+      "y0": 518.0,
+      "x1": 996.0,
+      "y1": 543.0,
+      "confidence": 0.9922
+    },
+    {
+      "text": "Discount",
+      "x0": 670.0,
+      "y0": 553.0,
+      "x1": 762.0,
+      "y1": 581.0,
+      "confidence": 0.9945
+    },
+    {
+      "text": "0.00",
+      "x0": 945.0,
+      "y0": 555.0,
+      "x1": 997.0,
+      "y1": 582.0,
+      "confidence": 0.9988
+    },
+    {
+      "text": "Netpayable",
+      "x0": 634.0,
+      "y0": 592.0,
+      "x1": 760.0,
+      "y1": 619.0,
+      "confidence": 0.9939
+    },
+    {
+      "text": "380.00",
+      "x0": 924.0,
+      "y0": 595.0,
+      "x1": 997.0,
+      "y1": 620.0,
+      "confidence": 0.9984
+    },
+    {
+      "text": "Amount inwords:RupeesThreeHundred Eightyonly",
+      "x0": 98.0,
+      "y0": 640.0,
+      "x1": 540.0,
+      "y1": 672.0,
+      "confidence": 0.978
+    },
+    {
+      "text": "Payment:Card|Reports:onlinewithin24hours",
+      "x0": 98.0,
+      "y0": 674.0,
+      "x1": 502.0,
+      "y1": 704.0,
+      "confidence": 0.9709
+    },
+    {
+      "text": "PAID",
+      "x0": 560.0,
+      "y0": 813.0,
+      "x1": 638.0,
+      "y1": 855.0,
+      "confidence": 0.9912
+    },
+    {
+      "text": "Authorised signatory",
+      "x0": 829.0,
+      "y0": 876.0,
+      "x1": 1005.0,
+      "y1": 910.0,
+      "confidence": 0.9683
+    },
+    {
+      "text": "Thisisacomputer-generated invoice.",
+      "x0": 413.0,
+      "y0": 940.0,
+      "x1": 692.0,
+      "y1": 969.0,
+      "confidence": 0.9839
+    }
+  ],
+  "width": 1100.0,
+  "height": 1034.0
+}

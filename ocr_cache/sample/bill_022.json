@@ -1,0 +1,290 @@
+{
+  "text": "PulseDiagnostics\nHealthcheck-ups&labtests 81,Nehru Nagar Main Road,Hyderabad\nPh:9796054640\nGSTIN:36GSJNU7359D1Z3\nINVOICE\nInvoice No :INVI26-27/06940\nPatient : Vikram Patel Invoice Date : 11.03.27\nReferred by :Dr.R.Bhatt Age/Gender :31/M\nSample ID : S260791\nCode Test/Service\nT409 ECG\nAmount(Rs.)\n230.00\nGrossamount\nDiscount 230.00\nNet payable 0.00\nAmount in words: Rupees Two Hundred Thirty only 230.00\nPayment:Card 1Reports:online within 24 hours\nK.Khan\nAuthorisedsignatory\nThis isa computer-generated invoice.",
+  "confidence": 0.8498,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "PulseDiagnostics",
+      "x0": 150.0,
+      "y0": 80.0,
+      "x1": 577.0,
+      "y1": 162.0,
+      "confidence": 0.8925
+    },
+    {
+      "text": "81,Nehru Nagar Main Road,Hyderabad",
+      "x0": 755.0,
+      "y0": 124.0,
+      "x1": 1108.0,
+      "y1": 173.0,
+      "confidence": 0.8615
+    },
+    {
+      "text": "Healthcheck-ups&labtests",
+      "x0": 151.0,
+      "y0": 134.0,
+      "x1": 452.0,
+      "y1": 180.0,
+      "confidence": 0.9431
+    },
+    {
+      "text": "Ph:9796054640",
+      "x0": 958.0,
+      "y0": 167.0,
+      "x1": 1105.0,
+      "y1": 198.0,
+      "confidence": 0.8472
+    },
+    {
+      "text": "GSTIN:36GSJNU7359D1Z3",
+      "x0": 852.0,
+      "y0": 186.0,
+      "x1": 1103.0,
+      "y1": 226.0,
+      "confidence": 0.8902
+    },
+    {
+      "text": "INVOICE",
+      "x0": 142.0,
+      "y0": 215.0,
+      "x1": 268.0,
+      "y1": 254.0,
+      "confidence": 0.8669
+    },
+    {
+      "text": "Invoice No",
+      "x0": 140.0,
+      "y0": 263.0,
+      "x1": 241.0,
+      "y1": 295.0,
+      "confidence": 0.8703
+    },
+    {
+      "text": ":INVI26-27/06940",
+      "x0": 301.0,
+      "y0": 276.0,
+      "x1": 474.0,
+      "y1": 312.0,
+      "confidence": 0.8449
+    },
+    {
+      "text": "Patient",
+      "x0": 137.0,
+      "y0": 300.0,
+      "x1": 209.0,
+      "y1": 331.0,
+      "confidence": 0.857
+    },
+    {
+      "text": "Invoice Date",
+      "x0": 625.0,
+      "y0": 302.0,
+      "x1": 748.0,
+      "y1": 335.0,
+      "confidence": 0.8823
+    },
+    {
+      "text": ": Vikram Patel",
+      "x0": 297.0,
+      "y0": 313.0,
+      "x1": 440.0,
+      "y1": 349.0,
+      "confidence": 0.8876
+    },
+    {
+      "text": ": 11.03.27",
+      "x0": 789.0,
+      "y0": 313.0,
+      "x1": 889.0,
+      "y1": 346.0,
+      "confidence": 0.8034
+    },
+    {
+      "text": "Referred by",
+      "x0": 133.0,
+      "y0": 336.0,
+      "x1": 246.0,
+      "y1": 372.0,
+      "confidence": 0.8595
+    },
+    {
+      "text": "Age/Gender",
+      "x0": 623.0,
+      "y0": 340.0,
+      "x1": 752.0,
+      "y1": 373.0,
+      "confidence": 0.8385
+    },
+    {
+      "text": ":Dr.R.Bhatt",
+      "x0": 293.0,
+      "y0": 350.0,
+      "x1": 425.0,
+      "y1": 385.0,
+      "confidence": 0.903
+    },
+    {
+      "text": ":31/M",
+      "x0": 786.0,
+      "y0": 351.0,
+      "x1": 865.0,
+      "y1": 382.0,
+      "confidence": 0.8204
+    },
+    {
+      "text": "Sample ID",
+      "x0": 618.0,
+      "y0": 374.0,
+      "x1": 725.0,
+      "y1": 412.0,
+      "confidence": 0.8836
+    },
+    {
+      "text": ": S260791",
+      "x0": 783.0,
+      "y0": 390.0,
+      "x1": 887.0,
+      "y1": 421.0,
+      "confidence": 0.8133
+    },
+    {
+      "text": "Code",
+      "x0": 137.0,
+      "y0": 412.0,
+      "x1": 197.0,
+      "y1": 441.0,
+      "confidence": 0.6577
+    },
+    {
+      "text": "Test/Service",
+      "x0": 265.0,
+      "y0": 423.0,
+      "x1": 402.0,
+      "y1": 458.0,
+      "confidence": 0.8804
+    },
+    {
+      "text": "T409",
+      "x0": 132.0,
+      "y0": 455.0,
+      "x1": 187.0,
+      "y1": 486.0,
+      "confidence": 0.7983
+    },
+    {
+      "text": "ECG",
+      "x0": 260.0,
+      "y0": 466.0,
+      "x1": 312.0,
+      "y1": 496.0,
+      "confidence": 0.7476
+    },
+    {
+      "text": "Amount(Rs.)",
+      "x0": 935.0,
+      "y0": 476.0,
+      "x1": 1073.0,
+      "y1": 515.0,
+      "confidence": 0.8266
+    },
+    {
+      "text": "230.00",
+      "x0": 999.0,
+      "y0": 527.0,
+      "x1": 1072.0,
+      "y1": 558.0,
+      "confidence": 0.8565
+    },
+    {
+      "text": "Grossamount",
+      "x0": 675.0,
+      "y0": 555.0,
+      "x1": 824.0,
+      "y1": 592.0,
+      "confidence": 0.9131
+    },
+    {
+      "text": "230.00",
+      "x0": 991.0,
+      "y0": 581.0,
+      "x1": 1067.0,
+      "y1": 610.0,
+      "confidence": 0.7932
+    },
+    {
+      "text": "Discount",
+      "x0": 725.0,
+      "y0": 595.0,
+      "x1": 823.0,
+      "y1": 630.0,
+      "confidence": 0.8552
+    },
+    {
+      "text": "0.00",
+      "x0": 1013.0,
+      "y0": 620.0,
+      "x1": 1065.0,
+      "y1": 649.0,
+      "confidence": 0.7996
+    },
+    {
+      "text": "Amount in words: Rupees Two Hundred Thirty only",
+      "x0": 112.0,
+      "y0": 635.0,
+      "x1": 560.0,
+      "y1": 700.0,
+      "confidence": 0.8964
+    },
+    {
+      "text": "Net payable",
+      "x0": 683.0,
+      "y0": 630.0,
+      "x1": 817.0,
+      "y1": 669.0,
+      "confidence": 0.8801
+    },
+    {
+      "text": "230.00",
+      "x0": 984.0,
+      "y0": 655.0,
+      "x1": 1064.0,
+      "y1": 689.0,
+      "confidence": 0.7632
+    },
+    {
+      "text": "Payment:Card 1Reports:online within 24 hours",
+      "x0": 110.0,
+      "y0": 669.0,
+      "x1": 536.0,
+      "y1": 731.0,
+      "confidence": 0.9065
+    },
+    {
+      "text": "K.Khan",
+      "x0": 821.0,
+      "y0": 862.0,
+      "x1": 976.0,
+      "y1": 922.0,
+      "confidence": 0.8399
+    },
+    {
+      "text": "Authorisedsignatory",
+      "x0": 860.0,
+      "y0": 931.0,
+      "x1": 1041.0,
+      "y1": 971.0,
+      "confidence": 0.8766
+    },
+    {
+      "text": "This isa computer-generated invoice.",
+      "x0": 419.0,
+      "y0": 958.0,
+      "x1": 708.0,
+      "y1": 1008.0,
+      "confidence": 0.8868
+    }
+  ],
+  "width": 1200.0,
+  "height": 1107.0
+}

@@ -1,0 +1,330 @@
+{
+  "text": "SRI LAKSHMI MEDICALS\n51,MG Road,Bengaluru\nPh:9010904418\nGSTIN：29SHWLT9334D1Z4\nDL No:KA-BLR-502137\nTAX INVOICE\nBill:40584 19-01-2027\nTime:15:37\nPatient: Vikram Sharma\nDr:Dr.P.George\nRx No: 9056\nItem Qty Batch Exp\nRate Amount\nAmoxicillin 50omg Ca 10 K9153008/27\n9.06 91.00\nAzithromycin 5oomg T H8688803/27\n23.56 71.00\nMultivitamin capsule 30 F8338507/28\n16.62 499.00\nGross Amount 661.00\n(GST included: CGST+SGST)\nNET AMOUNT 661.00\nItems: 3 Paid by:CARD\nThank you! Visit again",
+  "confidence": 0.832,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "SRI LAKSHMI MEDICALS",
+      "x0": 234.0,
+      "y0": 95.0,
+      "x1": 608.0,
+      "y1": 133.0,
+      "confidence": 0.9248
+    },
+    {
+      "text": "51,MG Road,Bengaluru",
+      "x0": 269.0,
+      "y0": 134.0,
+      "x1": 573.0,
+      "y1": 170.0,
+      "confidence": 0.8826
+    },
+    {
+      "text": "Ph:9010904418",
+      "x0": 321.0,
+      "y0": 169.0,
+      "x1": 517.0,
+      "y1": 197.0,
+      "confidence": 0.8576
+    },
+    {
+      "text": "GSTIN：29SHWLT9334D1Z4",
+      "x0": 267.0,
+      "y0": 199.0,
+      "x1": 568.0,
+      "y1": 230.0,
+      "confidence": 0.8941
+    },
+    {
+      "text": "DL No:KA-BLR-502137",
+      "x0": 277.0,
+      "y0": 230.0,
+      "x1": 554.0,
+      "y1": 264.0,
+      "confidence": 0.9108
+    },
+    {
+      "text": "TAX INVOICE",
+      "x0": 336.0,
+      "y0": 295.0,
+      "x1": 492.0,
+      "y1": 327.0,
+      "confidence": 0.8691
+    },
+    {
+      "text": "Bill:40584",
+      "x0": 105.0,
+      "y0": 354.0,
+      "x1": 262.0,
+      "y1": 385.0,
+      "confidence": 0.8898
+    },
+    {
+      "text": "19-01-2027",
+      "x0": 432.0,
+      "y0": 361.0,
+      "x1": 574.0,
+      "y1": 393.0,
+      "confidence": 0.906
+    },
+    {
+      "text": "Time:15:37",
+      "x0": 104.0,
+      "y0": 387.0,
+      "x1": 259.0,
+      "y1": 417.0,
+      "confidence": 0.8574
+    },
+    {
+      "text": "Patient: Vikram Sharma",
+      "x0": 104.0,
+      "y0": 420.0,
+      "x1": 406.0,
+      "y1": 451.0,
+      "confidence": 0.8946
+    },
+    {
+      "text": "Dr:Dr.P.George",
+      "x0": 101.0,
+      "y0": 450.0,
+      "x1": 338.0,
+      "y1": 486.0,
+      "confidence": 0.9182
+    },
+    {
+      "text": "Rx No: 9056",
+      "x0": 100.0,
+      "y0": 483.0,
+      "x1": 257.0,
+      "y1": 513.0,
+      "confidence": 0.8311
+    },
+    {
+      "text": "Item",
+      "x0": 96.0,
+      "y0": 546.0,
+      "x1": 161.0,
+      "y1": 576.0,
+      "confidence": 0.7987
+    },
+    {
+      "text": "Qty",
+      "x0": 380.0,
+      "y0": 551.0,
+      "x1": 433.0,
+      "y1": 586.0,
+      "confidence": 0.7437
+    },
+    {
+      "text": "Batch",
+      "x0": 477.0,
+      "y0": 555.0,
+      "x1": 553.0,
+      "y1": 585.0,
+      "confidence": 0.8298
+    },
+    {
+      "text": "Exp",
+      "x0": 584.0,
+      "y0": 556.0,
+      "x1": 637.0,
+      "y1": 591.0,
+      "confidence": 0.711
+    },
+    {
+      "text": "Rate",
+      "x0": 420.0,
+      "y0": 585.0,
+      "x1": 486.0,
+      "y1": 617.0,
+      "confidence": 0.798
+    },
+    {
+      "text": "Amount",
+      "x0": 612.0,
+      "y0": 592.0,
+      "x1": 699.0,
+      "y1": 619.0,
+      "confidence": 0.8214
+    },
+    {
+      "text": "Amoxicillin 50omg Ca",
+      "x0": 93.0,
+      "y0": 642.0,
+      "x1": 375.0,
+      "y1": 677.0,
+      "confidence": 0.8624
+    },
+    {
+      "text": "10",
+      "x0": 392.0,
+      "y0": 649.0,
+      "x1": 428.0,
+      "y1": 677.0,
+      "confidence": 0.6576
+    },
+    {
+      "text": "K9153008/27",
+      "x0": 459.0,
+      "y0": 650.0,
+      "x1": 630.0,
+      "y1": 681.0,
+      "confidence": 0.9066
+    },
+    {
+      "text": "9.06",
+      "x0": 416.0,
+      "y0": 679.0,
+      "x1": 481.0,
+      "y1": 710.0,
+      "confidence": 0.6966
+    },
+    {
+      "text": "91.00",
+      "x0": 621.0,
+      "y0": 685.0,
+      "x1": 697.0,
+      "y1": 715.0,
+      "confidence": 0.7525
+    },
+    {
+      "text": "Azithromycin 5oomg T",
+      "x0": 92.0,
+      "y0": 707.0,
+      "x1": 370.0,
+      "y1": 739.0,
+      "confidence": 0.8987
+    },
+    {
+      "text": "H8688803/27",
+      "x0": 456.0,
+      "y0": 714.0,
+      "x1": 628.0,
+      "y1": 745.0,
+      "confidence": 0.9013
+    },
+    {
+      "text": "23.56",
+      "x0": 400.0,
+      "y0": 743.0,
+      "x1": 477.0,
+      "y1": 773.0,
+      "confidence": 0.8329
+    },
+    {
+      "text": "71.00",
+      "x0": 620.0,
+      "y0": 751.0,
+      "x1": 693.0,
+      "y1": 776.0,
+      "confidence": 0.7595
+    },
+    {
+      "text": "Multivitamin capsule",
+      "x0": 89.0,
+      "y0": 770.0,
+      "x1": 369.0,
+      "y1": 802.0,
+      "confidence": 0.8854
+    },
+    {
+      "text": "30",
+      "x0": 387.0,
+      "y0": 778.0,
+      "x1": 421.0,
+      "y1": 802.0,
+      "confidence": 0.5751
+    },
+    {
+      "text": "F8338507/28",
+      "x0": 455.0,
+      "y0": 777.0,
+      "x1": 625.0,
+      "y1": 808.0,
+      "confidence": 0.9092
+    },
+    {
+      "text": "16.62",
+      "x0": 398.0,
+      "y0": 805.0,
+      "x1": 474.0,
+      "y1": 837.0,
+      "confidence": 0.81
+    },
+    {
+      "text": "499.00",
+      "x0": 602.0,
+      "y0": 811.0,
+      "x1": 690.0,
+      "y1": 841.0,
+      "confidence": 0.8535
+    },
+    {
+      "text": "Gross Amount",
+      "x0": 85.0,
+      "y0": 863.0,
+      "x1": 254.0,
+      "y1": 895.0,
+      "confidence": 0.9119
+    },
+    {
+      "text": "661.00",
+      "x0": 600.0,
+      "y0": 877.0,
+      "x1": 688.0,
+      "y1": 904.0,
+      "confidence": 0.8525
+    },
+    {
+      "text": "(GST included: CGST+SGST)",
+      "x0": 87.0,
+      "y0": 895.0,
+      "x1": 424.0,
+      "y1": 930.0,
+      "confidence": 0.9062
+    },
+    {
+      "text": "NET AMOUNT",
+      "x0": 82.0,
+      "y0": 927.0,
+      "x1": 224.0,
+      "y1": 957.0,
+      "confidence": 0.8258
+    },
+    {
+      "text": "661.00",
+      "x0": 598.0,
+      "y0": 939.0,
+      "x1": 685.0,
+      "y1": 966.0,
+      "confidence": 0.6469
+    },
+    {
+      "text": "Items: 3",
+      "x0": 80.0,
+      "y0": 990.0,
+      "x1": 197.0,
+      "y1": 1021.0,
+      "confidence": 0.77
+    },
+    {
+      "text": "Paid by:CARD",
+      "x0": 230.0,
+      "y0": 994.0,
+      "x1": 410.0,
+      "y1": 1026.0,
+      "confidence": 0.8238
+    },
+    {
+      "text": "Thank you! Visit again",
+      "x0": 229.0,
+      "y0": 1024.0,
+      "x1": 533.0,
+      "y1": 1062.0,
+      "confidence": 0.9022
+    }
+  ],
+  "width": 800.0,
+  "height": 1246.0
+}

@@ -1,0 +1,274 @@
+{
+  "text": "Bluebell Multispeciality Clinic Dr.s.Raman\nConsultationI Minor Procedures MBBS,MD（Gen.Medicine)\n78,Gandhi Bazaar,Hyderabad-500016|Ph:080-85066268 Reg.No.TSMC23902\nCASH BILL\nNo.OP-63282 Date:11/3/2027\nName:AnanyaFernandes Age/Sex:35/M\nS.No Particulars Amount(Rs.)\nDoctor's fee (OPD) 340\n2 Amoxicillin500mgCapx10 101\n3 Azithromycin500mgTabx5 118\n4 Cetirizine10mg Tabx10 36\nTOTAL 695\nReceived with thanksRupeesSix HundredNinetyFive only\nMedicines as per prescription(attached)\nPAID Ramar\nsignature\nTimings:9 am-1pm,5pm-9pm(Sundayholiday)",
+  "confidence": 0.9647,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "Bluebell Multispeciality Clinic",
+      "x0": 205.0,
+      "y0": 133.0,
+      "x1": 704.0,
+      "y1": 189.0,
+      "confidence": 0.9558
+    },
+    {
+      "text": "Dr.s.Raman",
+      "x0": 808.0,
+      "y0": 150.0,
+      "x1": 955.0,
+      "y1": 181.0,
+      "confidence": 0.9426
+    },
+    {
+      "text": "ConsultationI Minor Procedures",
+      "x0": 208.0,
+      "y0": 177.0,
+      "x1": 525.0,
+      "y1": 215.0,
+      "confidence": 0.9645
+    },
+    {
+      "text": "MBBS,MD（Gen.Medicine)",
+      "x0": 744.0,
+      "y0": 173.0,
+      "x1": 955.0,
+      "y1": 205.0,
+      "confidence": 0.837
+    },
+    {
+      "text": "78,Gandhi Bazaar,Hyderabad-500016|Ph:080-85066268",
+      "x0": 206.0,
+      "y0": 205.0,
+      "x1": 731.0,
+      "y1": 249.0,
+      "confidence": 0.9215
+    },
+    {
+      "text": "Reg.No.TSMC23902",
+      "x0": 787.0,
+      "y0": 198.0,
+      "x1": 957.0,
+      "y1": 226.0,
+      "confidence": 0.9864
+    },
+    {
+      "text": "CASH BILL",
+      "x0": 487.0,
+      "y0": 269.0,
+      "x1": 612.0,
+      "y1": 300.0,
+      "confidence": 0.9325
+    },
+    {
+      "text": "No.OP-63282",
+      "x0": 132.0,
+      "y0": 314.0,
+      "x1": 281.0,
+      "y1": 345.0,
+      "confidence": 0.9832
+    },
+    {
+      "text": "Date:11/3/2027",
+      "x0": 621.0,
+      "y0": 327.0,
+      "x1": 776.0,
+      "y1": 361.0,
+      "confidence": 0.9814
+    },
+    {
+      "text": "Name:AnanyaFernandes",
+      "x0": 134.0,
+      "y0": 363.0,
+      "x1": 405.0,
+      "y1": 397.0,
+      "confidence": 0.9862
+    },
+    {
+      "text": "Age/Sex:35/M",
+      "x0": 625.0,
+      "y0": 375.0,
+      "x1": 784.0,
+      "y1": 408.0,
+      "confidence": 0.9613
+    },
+    {
+      "text": "S.No",
+      "x0": 144.0,
+      "y0": 434.0,
+      "x1": 195.0,
+      "y1": 459.0,
+      "confidence": 0.9426
+    },
+    {
+      "text": "Particulars",
+      "x0": 212.0,
+      "y0": 434.0,
+      "x1": 328.0,
+      "y1": 462.0,
+      "confidence": 0.9832
+    },
+    {
+      "text": "Amount(Rs.)",
+      "x0": 799.0,
+      "y0": 448.0,
+      "x1": 928.0,
+      "y1": 478.0,
+      "confidence": 0.9808
+    },
+    {
+      "text": "Doctor's fee (OPD)",
+      "x0": 213.0,
+      "y0": 474.0,
+      "x1": 399.0,
+      "y1": 508.0,
+      "confidence": 0.9712
+    },
+    {
+      "text": "340",
+      "x0": 908.0,
+      "y0": 491.0,
+      "x1": 951.0,
+      "y1": 519.0,
+      "confidence": 0.9985
+    },
+    {
+      "text": "2",
+      "x0": 157.0,
+      "y0": 523.0,
+      "x1": 174.0,
+      "y1": 543.0,
+      "confidence": 0.9991
+    },
+    {
+      "text": "Amoxicillin500mgCapx10",
+      "x0": 215.0,
+      "y0": 520.0,
+      "x1": 486.0,
+      "y1": 553.0,
+      "confidence": 0.9614
+    },
+    {
+      "text": "101",
+      "x0": 919.0,
+      "y0": 535.0,
+      "x1": 953.0,
+      "y1": 563.0,
+      "confidence": 0.9937
+    },
+    {
+      "text": "3",
+      "x0": 159.0,
+      "y0": 567.0,
+      "x1": 175.0,
+      "y1": 587.0,
+      "confidence": 0.9984
+    },
+    {
+      "text": "Azithromycin500mgTabx5",
+      "x0": 218.0,
+      "y0": 565.0,
+      "x1": 500.0,
+      "y1": 597.0,
+      "confidence": 0.9763
+    },
+    {
+      "text": "118",
+      "x0": 922.0,
+      "y0": 579.0,
+      "x1": 954.0,
+      "y1": 603.0,
+      "confidence": 0.9902
+    },
+    {
+      "text": "4",
+      "x0": 162.0,
+      "y0": 611.0,
+      "x1": 178.0,
+      "y1": 630.0,
+      "confidence": 0.9994
+    },
+    {
+      "text": "Cetirizine10mg Tabx10",
+      "x0": 219.0,
+      "y0": 609.0,
+      "x1": 454.0,
+      "y1": 640.0,
+      "confidence": 0.9652
+    },
+    {
+      "text": "36",
+      "x0": 925.0,
+      "y0": 622.0,
+      "x1": 955.0,
+      "y1": 647.0,
+      "confidence": 0.9971
+    },
+    {
+      "text": "TOTAL",
+      "x0": 716.0,
+      "y0": 707.0,
+      "x1": 790.0,
+      "y1": 735.0,
+      "confidence": 0.9906
+    },
+    {
+      "text": "695",
+      "x0": 915.0,
+      "y0": 712.0,
+      "x1": 957.0,
+      "y1": 735.0,
+      "confidence": 0.9993
+    },
+    {
+      "text": "Received with thanksRupeesSix HundredNinetyFive only",
+      "x0": 150.0,
+      "y0": 761.0,
+      "x1": 682.0,
+      "y1": 794.0,
+      "confidence": 0.964
+    },
+    {
+      "text": "Medicines as per prescription(attached)",
+      "x0": 152.0,
+      "y0": 813.0,
+      "x1": 526.0,
+      "y1": 841.0,
+      "confidence": 0.9607
+    },
+    {
+      "text": "PAID",
+      "x0": 532.0,
+      "y0": 905.0,
+      "x1": 604.0,
+      "y1": 953.0,
+      "confidence": 0.9856
+    },
+    {
+      "text": "Ramar",
+      "x0": 708.0,
+      "y0": 899.0,
+      "x1": 822.0,
+      "y1": 934.0,
+      "confidence": 0.8807
+    },
+    {
+      "text": "signature",
+      "x0": 764.0,
+      "y0": 944.0,
+      "x1": 851.0,
+      "y1": 971.0,
+      "confidence": 0.9371
+    },
+    {
+      "text": "Timings:9 am-1pm,5pm-9pm(Sundayholiday)",
+      "x0": 371.0,
+      "y0": 1057.0,
+      "x1": 779.0,
+      "y1": 1087.0,
+      "confidence": 0.9093
+    }
+  ],
+  "width": 1100.0,
+  "height": 1190.0
+}

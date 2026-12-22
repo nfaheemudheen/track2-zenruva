@@ -1,0 +1,322 @@
+{
+  "text": "Silverline Labs 69,TempleStreet,Kochi\nPh:044-99548109\nPathology&Imaging GSTIN:32WNXKX4080F1Z2\nINVOICE\nInvoiceNo :INV/26-27/01692 Invoice Date :21.11.26\nPatient :FarhanSingh Age/Gender ：27/M\nReferredby :Dr.P.George SampleID ：S993026\nCode Test/Service Amount(Rs.)\nT137 Fastingblood sugar 120.00\nT708 Thyroid profile(T3,T4,TSH) 410.00\nGrossamount 530.00\nDiscount 0.00\nNetpayable 530.00\nAmount inwords:RupeesFiveHundred Thirty only\nPayment:Card|Reports:online within24hours\nPAID Menon\nAuthorised signatory\nThisisacomputer-generatedinvoice.",
+  "confidence": 0.972,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "Silverline Labs",
+      "x0": 152.0,
+      "y0": 108.0,
+      "x1": 451.0,
+      "y1": 151.0,
+      "confidence": 0.9467
+    },
+    {
+      "text": "69,TempleStreet,Kochi",
+      "x0": 794.0,
+      "y0": 111.0,
+      "x1": 979.0,
+      "y1": 131.0,
+      "confidence": 0.9129
+    },
+    {
+      "text": "Ph:044-99548109",
+      "x0": 836.0,
+      "y0": 134.0,
+      "x1": 979.0,
+      "y1": 154.0,
+      "confidence": 0.9881
+    },
+    {
+      "text": "Pathology&Imaging",
+      "x0": 151.0,
+      "y0": 148.0,
+      "x1": 345.0,
+      "y1": 180.0,
+      "confidence": 0.9636
+    },
+    {
+      "text": "GSTIN:32WNXKX4080F1Z2",
+      "x0": 757.0,
+      "y0": 155.0,
+      "x1": 978.0,
+      "y1": 178.0,
+      "confidence": 0.9871
+    },
+    {
+      "text": "INVOICE",
+      "x0": 149.0,
+      "y0": 223.0,
+      "x1": 257.0,
+      "y1": 247.0,
+      "confidence": 0.9953
+    },
+    {
+      "text": "InvoiceNo",
+      "x0": 148.0,
+      "y0": 263.0,
+      "x1": 237.0,
+      "y1": 285.0,
+      "confidence": 0.9859
+    },
+    {
+      "text": ":INV/26-27/01692",
+      "x0": 285.0,
+      "y0": 263.0,
+      "x1": 439.0,
+      "y1": 287.0,
+      "confidence": 0.9624
+    },
+    {
+      "text": "Invoice Date",
+      "x0": 569.0,
+      "y0": 265.0,
+      "x1": 676.0,
+      "y1": 289.0,
+      "confidence": 0.9566
+    },
+    {
+      "text": ":21.11.26",
+      "x0": 712.0,
+      "y0": 267.0,
+      "x1": 798.0,
+      "y1": 289.0,
+      "confidence": 0.9405
+    },
+    {
+      "text": "Patient",
+      "x0": 143.0,
+      "y0": 293.0,
+      "x1": 208.0,
+      "y1": 317.0,
+      "confidence": 0.9672
+    },
+    {
+      "text": ":FarhanSingh",
+      "x0": 283.0,
+      "y0": 294.0,
+      "x1": 416.0,
+      "y1": 321.0,
+      "confidence": 0.9612
+    },
+    {
+      "text": "Age/Gender",
+      "x0": 569.0,
+      "y0": 298.0,
+      "x1": 682.0,
+      "y1": 321.0,
+      "confidence": 0.9917
+    },
+    {
+      "text": "：27/M",
+      "x0": 708.0,
+      "y0": 300.0,
+      "x1": 778.0,
+      "y1": 321.0,
+      "confidence": 0.846
+    },
+    {
+      "text": "Referredby",
+      "x0": 142.0,
+      "y0": 322.0,
+      "x1": 243.0,
+      "y1": 350.0,
+      "confidence": 0.9947
+    },
+    {
+      "text": ":Dr.P.George",
+      "x0": 282.0,
+      "y0": 325.0,
+      "x1": 412.0,
+      "y1": 352.0,
+      "confidence": 0.9408
+    },
+    {
+      "text": "SampleID",
+      "x0": 568.0,
+      "y0": 329.0,
+      "x1": 658.0,
+      "y1": 353.0,
+      "confidence": 0.9731
+    },
+    {
+      "text": "：S993026",
+      "x0": 710.0,
+      "y0": 331.0,
+      "x1": 799.0,
+      "y1": 352.0,
+      "confidence": 0.9355
+    },
+    {
+      "text": "Code",
+      "x0": 148.0,
+      "y0": 385.0,
+      "x1": 202.0,
+      "y1": 413.0,
+      "confidence": 0.9939
+    },
+    {
+      "text": "Test/Service",
+      "x0": 259.0,
+      "y0": 386.0,
+      "x1": 381.0,
+      "y1": 413.0,
+      "confidence": 0.9936
+    },
+    {
+      "text": "Amount(Rs.)",
+      "x0": 843.0,
+      "y0": 393.0,
+      "x1": 963.0,
+      "y1": 420.0,
+      "confidence": 0.9773
+    },
+    {
+      "text": "T137",
+      "x0": 148.0,
+      "y0": 426.0,
+      "x1": 193.0,
+      "y1": 448.0,
+      "confidence": 0.9975
+    },
+    {
+      "text": "Fastingblood sugar",
+      "x0": 258.0,
+      "y0": 426.0,
+      "x1": 422.0,
+      "y1": 453.0,
+      "confidence": 0.9582
+    },
+    {
+      "text": "120.00",
+      "x0": 901.0,
+      "y0": 433.0,
+      "x1": 965.0,
+      "y1": 457.0,
+      "confidence": 0.9988
+    },
+    {
+      "text": "T708",
+      "x0": 146.0,
+      "y0": 465.0,
+      "x1": 192.0,
+      "y1": 487.0,
+      "confidence": 0.9961
+    },
+    {
+      "text": "Thyroid profile(T3,T4,TSH)",
+      "x0": 257.0,
+      "y0": 463.0,
+      "x1": 490.0,
+      "y1": 494.0,
+      "confidence": 0.9073
+    },
+    {
+      "text": "410.00",
+      "x0": 900.0,
+      "y0": 472.0,
+      "x1": 964.0,
+      "y1": 496.0,
+      "confidence": 0.9989
+    },
+    {
+      "text": "Grossamount",
+      "x0": 618.0,
+      "y0": 512.0,
+      "x1": 749.0,
+      "y1": 541.0,
+      "confidence": 0.9952
+    },
+    {
+      "text": "530.00",
+      "x0": 894.0,
+      "y0": 517.0,
+      "x1": 961.0,
+      "y1": 541.0,
+      "confidence": 0.999
+    },
+    {
+      "text": "Discount",
+      "x0": 665.0,
+      "y0": 546.0,
+      "x1": 749.0,
+      "y1": 570.0,
+      "confidence": 0.9931
+    },
+    {
+      "text": "0.00",
+      "x0": 914.0,
+      "y0": 549.0,
+      "x1": 960.0,
+      "y1": 574.0,
+      "confidence": 0.9988
+    },
+    {
+      "text": "Netpayable",
+      "x0": 628.0,
+      "y0": 575.0,
+      "x1": 747.0,
+      "y1": 605.0,
+      "confidence": 0.9921
+    },
+    {
+      "text": "530.00",
+      "x0": 892.0,
+      "y0": 581.0,
+      "x1": 960.0,
+      "y1": 605.0,
+      "confidence": 0.9988
+    },
+    {
+      "text": "Amount inwords:RupeesFiveHundred Thirty only",
+      "x0": 132.0,
+      "y0": 615.0,
+      "x1": 524.0,
+      "y1": 646.0,
+      "confidence": 0.9645
+    },
+    {
+      "text": "Payment:Card|Reports:online within24hours",
+      "x0": 131.0,
+      "y0": 645.0,
+      "x1": 505.0,
+      "y1": 673.0,
+      "confidence": 0.9446
+    },
+    {
+      "text": "PAID",
+      "x0": 551.0,
+      "y0": 766.0,
+      "x1": 620.0,
+      "y1": 801.0,
+      "confidence": 0.9922
+    },
+    {
+      "text": "Menon",
+      "x0": 757.0,
+      "y0": 769.0,
+      "x1": 874.0,
+      "y1": 803.0,
+      "confidence": 0.9858
+    },
+    {
+      "text": "Authorised signatory",
+      "x0": 793.0,
+      "y0": 820.0,
+      "x1": 952.0,
+      "y1": 849.0,
+      "confidence": 0.9804
+    },
+    {
+      "text": "Thisisacomputer-generatedinvoice.",
+      "x0": 409.0,
+      "y0": 873.0,
+      "x1": 664.0,
+      "y1": 899.0,
+      "confidence": 0.9934
+    }
+  ],
+  "width": 1100.0,
+  "height": 1001.0
+}

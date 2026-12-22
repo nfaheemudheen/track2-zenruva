@@ -1,0 +1,26 @@
+file,bill_date,bill_number,patient_name,provider_name,printed_total,eligible_amount,decision,reasons
+bill_001.jpg,2027-03-10,OP-36433,Kavya Iyer,Sri Sai Clinic,454,230,partial,medicines need a prescription
+bill_002.jpg,2027-01-19,40584,Vikram Sharma,Sri Lakshmi Medicals,661,162,partial,supplements and cosmetics are not covered
+bill_003.jpg,2026-09-05,CS/64633,Nisha Khan,Green Cross Chemists,132,0,reject,medicines need a prescription
+bill_004.jpg,2027-01-02,CS/40149,Farhan Rao,Riverside Medicals,86,86,approve,
+bill_005.jpg,2027-02-06,4442,Aarav Nair,Town Hall Medicals,93,93,approve,
+bill_006.jpg,2026-11-05,INV/26-27/08293,Kavya Reddy,Silverline Labs,210,210,approve,
+bill_007.jpg,2026-06-16,869,Kavya Fernandes,Kaveri Medical Centre,2500,0,manual_review,printed total does not match line items
+bill_008.jpg,2026-06-14,B399528,Divya Sharma,CarePoint Pharmacy,122,122,approve,
+bill_009.jpg,2026-04-22,4340,Fathima Nair,Neem Tree Polyclinic,2190,2130,partial,consultation capped at Rs. 1000
+bill_010.jpg,2027-03-25,INV/26-27/05244,Rohan Joshi,Pulse Diagnostics,1670,1670,approve,
+bill_011.jpg,2026-10-06,3832,Suresh Rao,Kaveri Medical Centre,840,840,approve,
+bill_012.jpg,2026-04-20,INV/26-27/02377,Aarav Kumar,Silverline Labs,440,440,approve,
+bill_013.jpg,2026-09-08,60863,Imran Iyer,Green Cross Chemists,476,44,partial,supplements and cosmetics are not covered
+bill_014.jpg,2026-11-22,OP-14196,Farhan Reddy,Neem Tree Polyclinic,1433,1033,partial,consultation capped at Rs. 1000
+bill_015.jpg,2026-04-11,INV/26-27/09496,Vikram Menon,GreenLeaf Diagnostics,2050,2050,approve,
+bill_016.jpg,2026-12-14,CS/72468,Lakshmi Sharma,Riverside Medicals,196,196,approve,
+bill_017.jpg,2026-02-04,INV/26-27/04636,Aarav Rao,Silverline Labs,810,0,reject,bill date outside policy period
+bill_018.jpg,2027-02-05,INV/26-27/05049,Priya Das,Pulse Diagnostics,400,400,approve,
+bill_019.jpg,2027-02-21,INV/26-27/09319,Meera Fernandes,Silverline Labs,2120,0,manual_review,printed total does not match line items
+bill_020.jpg,2027-02-14,4464,Kabir Das,Sri Sai Clinic,1670,1540,partial,consultation capped at Rs. 1000
+bill_021.jpg,2026-06-15,OP-92728,Joseph Thomas,Bluebell Multispeciality Clinic,516,516,approve,
+bill_022.jpg,2027-03-11,INV/26-27/06940,Vikram Patel,Pulse Diagnostics,230,230,approve,
+bill_023.jpg,2026-09-15,OP-97897,Aarav Thomas,Bluebell Multispeciality Clinic,452,370,partial,medicines need a prescription
+bill_024.jpg,2026-05-25,B920893,Fathima Fernandes,Riverside Medicals,219,219,approve,
+bill_025.jpg,2027-03-17,CS/51965,Joseph Thomas,Sri Lakshmi Medicals,575,0,reject,supplements and cosmetics are not covered

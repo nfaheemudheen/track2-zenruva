@@ -1,0 +1,306 @@
+{
+  "text": "CAREPOINT PHARMACY\n162,Gandhi Bazaar,Jaipur\nPh:9756063636\nGSTIN:08WVXPB9266G1Z8\nDL No:RJ-JPR-476114\nTAX INVOICE\nBill:B420081 06.03.27\nTime:09:32\nPatient:Nisha Iyer\nDr:Dr.A.Kulkarni\nRx No:8688\nItem Qty Batch Exp\nRate Amount\nFace wash 100g 1 T94876 09/28\n298.34 298.00\nMultivitamin capsule 30 P8056807/29\n16.30 489.00\nGross Amount 787.00\n（GST incLuded:CGST+SGST)\nNET AMOUNT 787.00\nItems:2 Paid by:CASH pd\nGoods once sold will not be taken back",
+  "confidence": 0.9774,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "CAREPOINT PHARMACY",
+      "x0": 188.0,
+      "y0": 79.0,
+      "x1": 518.0,
+      "y1": 125.0,
+      "confidence": 0.9739
+    },
+    {
+      "text": "162,Gandhi Bazaar,Jaipur",
+      "x0": 177.0,
+      "y0": 118.0,
+      "x1": 527.0,
+      "y1": 163.0,
+      "confidence": 0.9637
+    },
+    {
+      "text": "Ph:9756063636",
+      "x0": 257.0,
+      "y0": 156.0,
+      "x1": 448.0,
+      "y1": 191.0,
+      "confidence": 0.9842
+    },
+    {
+      "text": "GSTIN:08WVXPB9266G1Z8",
+      "x0": 206.0,
+      "y0": 187.0,
+      "x1": 500.0,
+      "y1": 225.0,
+      "confidence": 0.991
+    },
+    {
+      "text": "DL No:RJ-JPR-476114",
+      "x0": 217.0,
+      "y0": 221.0,
+      "x1": 487.0,
+      "y1": 258.0,
+      "confidence": 0.9633
+    },
+    {
+      "text": "TAX INVOICE",
+      "x0": 277.0,
+      "y0": 289.0,
+      "x1": 429.0,
+      "y1": 321.0,
+      "confidence": 0.99
+    },
+    {
+      "text": "Bill:B420081",
+      "x0": 57.0,
+      "y0": 344.0,
+      "x1": 234.0,
+      "y1": 378.0,
+      "confidence": 0.9312
+    },
+    {
+      "text": "06.03.27",
+      "x0": 401.0,
+      "y0": 357.0,
+      "x1": 510.0,
+      "y1": 389.0,
+      "confidence": 0.9969
+    },
+    {
+      "text": "Time:09:32",
+      "x0": 57.0,
+      "y0": 377.0,
+      "x1": 210.0,
+      "y1": 410.0,
+      "confidence": 0.9864
+    },
+    {
+      "text": "Patient:Nisha Iyer",
+      "x0": 58.0,
+      "y0": 410.0,
+      "x1": 314.0,
+      "y1": 447.0,
+      "confidence": 0.9869
+    },
+    {
+      "text": "Dr:Dr.A.Kulkarni",
+      "x0": 59.0,
+      "y0": 443.0,
+      "x1": 313.0,
+      "y1": 477.0,
+      "confidence": 0.961
+    },
+    {
+      "text": "Rx No:8688",
+      "x0": 59.0,
+      "y0": 475.0,
+      "x1": 212.0,
+      "y1": 506.0,
+      "confidence": 0.9385
+    },
+    {
+      "text": "Item",
+      "x0": 58.0,
+      "y0": 538.0,
+      "x1": 122.0,
+      "y1": 568.0,
+      "confidence": 0.9926
+    },
+    {
+      "text": "Qty",
+      "x0": 332.0,
+      "y0": 546.0,
+      "x1": 383.0,
+      "y1": 579.0,
+      "confidence": 0.9887
+    },
+    {
+      "text": "Batch",
+      "x0": 426.0,
+      "y0": 549.0,
+      "x1": 499.0,
+      "y1": 579.0,
+      "confidence": 0.9945
+    },
+    {
+      "text": "Exp",
+      "x0": 526.0,
+      "y0": 552.0,
+      "x1": 578.0,
+      "y1": 586.0,
+      "confidence": 0.9195
+    },
+    {
+      "text": "Rate",
+      "x0": 371.0,
+      "y0": 579.0,
+      "x1": 434.0,
+      "y1": 611.0,
+      "confidence": 0.9948
+    },
+    {
+      "text": "Amount",
+      "x0": 553.0,
+      "y0": 586.0,
+      "x1": 638.0,
+      "y1": 616.0,
+      "confidence": 0.9942
+    },
+    {
+      "text": "Face wash 100g",
+      "x0": 61.0,
+      "y0": 632.0,
+      "x1": 250.0,
+      "y1": 668.0,
+      "confidence": 0.9533
+    },
+    {
+      "text": "1",
+      "x0": 362.0,
+      "y0": 644.0,
+      "x1": 382.0,
+      "y1": 668.0,
+      "confidence": 0.9906
+    },
+    {
+      "text": "T94876 09/28",
+      "x0": 412.0,
+      "y0": 643.0,
+      "x1": 573.0,
+      "y1": 675.0,
+      "confidence": 0.9545
+    },
+    {
+      "text": "298.34",
+      "x0": 349.0,
+      "y0": 672.0,
+      "x1": 433.0,
+      "y1": 702.0,
+      "confidence": 0.9984
+    },
+    {
+      "text": "298.00",
+      "x0": 552.0,
+      "y0": 679.0,
+      "x1": 637.0,
+      "y1": 707.0,
+      "confidence": 0.9987
+    },
+    {
+      "text": "Multivitamin capsule",
+      "x0": 63.0,
+      "y0": 697.0,
+      "x1": 329.0,
+      "y1": 730.0,
+      "confidence": 0.9789
+    },
+    {
+      "text": "30",
+      "x0": 349.0,
+      "y0": 707.0,
+      "x1": 380.0,
+      "y1": 730.0,
+      "confidence": 0.9985
+    },
+    {
+      "text": "P8056807/29",
+      "x0": 412.0,
+      "y0": 706.0,
+      "x1": 572.0,
+      "y1": 737.0,
+      "confidence": 0.9931
+    },
+    {
+      "text": "16.30",
+      "x0": 360.0,
+      "y0": 734.0,
+      "x1": 432.0,
+      "y1": 765.0,
+      "confidence": 0.9974
+    },
+    {
+      "text": "489.00",
+      "x0": 552.0,
+      "y0": 740.0,
+      "x1": 636.0,
+      "y1": 769.0,
+      "confidence": 0.9982
+    },
+    {
+      "text": "Gross Amount",
+      "x0": 65.0,
+      "y0": 790.0,
+      "x1": 227.0,
+      "y1": 820.0,
+      "confidence": 0.9877
+    },
+    {
+      "text": "787.00",
+      "x0": 551.0,
+      "y0": 801.0,
+      "x1": 635.0,
+      "y1": 830.0,
+      "confidence": 0.998
+    },
+    {
+      "text": "（GST incLuded:CGST+SGST)",
+      "x0": 68.0,
+      "y0": 821.0,
+      "x1": 388.0,
+      "y1": 854.0,
+      "confidence": 0.9271
+    },
+    {
+      "text": "NET AMOUNT",
+      "x0": 65.0,
+      "y0": 850.0,
+      "x1": 201.0,
+      "y1": 880.0,
+      "confidence": 0.9599
+    },
+    {
+      "text": "787.00",
+      "x0": 550.0,
+      "y0": 862.0,
+      "x1": 634.0,
+      "y1": 892.0,
+      "confidence": 0.9967
+    },
+    {
+      "text": "Items:2",
+      "x0": 67.0,
+      "y0": 913.0,
+      "x1": 178.0,
+      "y1": 942.0,
+      "confidence": 0.9797
+    },
+    {
+      "text": "pd",
+      "x0": 496.0,
+      "y0": 905.0,
+      "x1": 532.0,
+      "y1": 928.0,
+      "confidence": 0.9759
+    },
+    {
+      "text": "Paid by:CASH",
+      "x0": 208.0,
+      "y0": 915.0,
+      "x1": 381.0,
+      "y1": 946.0,
+      "confidence": 0.9747
+    },
+    {
+      "text": "Goods once sold will not be taken back",
+      "x0": 110.0,
+      "y0": 945.0,
+      "x1": 595.0,
+      "y1": 979.0,
+      "confidence": 0.9519
+    }
+  ],
+  "width": 700.0,
+  "height": 1134.0
+}

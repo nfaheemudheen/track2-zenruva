@@ -1,0 +1,242 @@
+{
+  "text": "Lotus Health Centre\nMultispeciality Clinic Dr.P. George\n37,Anna Salai,Kochi-682016|Ph:080-54851662 MBBS,MD(Paediatric) Reg.No.KLMC54537\nCASH BILL\nNo. OP-99487\nName: Joseph Nair Date:1611/2026\nAge/Sex:31/M\nS.No Particulars\nSpecialist consultation Amount (Rs.)\n2 urine routine 1360/-\n200/-\nTOTAL 15601-\nReceivedwith thanks: Rupees one Thousand Five Hundred Sixty only\nPAID G.George\nSignature\nTimings:9am-1pm,5pm-9pm(Sunday holiday)",
+  "confidence": 0.9609,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "Lotus Health Centre",
+      "x0": 239.0,
+      "y0": 138.0,
+      "x1": 666.0,
+      "y1": 216.0,
+      "confidence": 0.9579
+    },
+    {
+      "text": "Multispeciality Clinic",
+      "x0": 239.0,
+      "y0": 195.0,
+      "x1": 446.0,
+      "y1": 241.0,
+      "confidence": 0.968
+    },
+    {
+      "text": "Dr.P. George",
+      "x0": 937.0,
+      "y0": 188.0,
+      "x1": 1082.0,
+      "y1": 233.0,
+      "confidence": 0.9502
+    },
+    {
+      "text": "MBBS,MD(Paediatric)",
+      "x0": 895.0,
+      "y0": 219.0,
+      "x1": 1077.0,
+      "y1": 259.0,
+      "confidence": 0.864
+    },
+    {
+      "text": "37,Anna Salai,Kochi-682016|Ph:080-54851662",
+      "x0": 238.0,
+      "y0": 229.0,
+      "x1": 661.0,
+      "y1": 287.0,
+      "confidence": 0.8881
+    },
+    {
+      "text": "Reg.No.KLMC54537",
+      "x0": 906.0,
+      "y0": 246.0,
+      "x1": 1077.0,
+      "y1": 283.0,
+      "confidence": 0.9813
+    },
+    {
+      "text": "CASH BILL",
+      "x0": 546.0,
+      "y0": 319.0,
+      "x1": 695.0,
+      "y1": 359.0,
+      "confidence": 0.9552
+    },
+    {
+      "text": "No.",
+      "x0": 148.0,
+      "y0": 357.0,
+      "x1": 211.0,
+      "y1": 385.0,
+      "confidence": 0.9927
+    },
+    {
+      "text": "OP-99487",
+      "x0": 194.0,
+      "y0": 351.0,
+      "x1": 343.0,
+      "y1": 398.0,
+      "confidence": 0.9585
+    },
+    {
+      "text": "Date:1611/2026",
+      "x0": 694.0,
+      "y0": 387.0,
+      "x1": 888.0,
+      "y1": 430.0,
+      "confidence": 0.9532
+    },
+    {
+      "text": "Name:",
+      "x0": 146.0,
+      "y0": 413.0,
+      "x1": 220.0,
+      "y1": 445.0,
+      "confidence": 0.9865
+    },
+    {
+      "text": "Joseph Nair",
+      "x0": 224.0,
+      "y0": 412.0,
+      "x1": 401.0,
+      "y1": 456.0,
+      "confidence": 0.9529
+    },
+    {
+      "text": "Age/Sex:31/M",
+      "x0": 693.0,
+      "y0": 443.0,
+      "x1": 878.0,
+      "y1": 486.0,
+      "confidence": 0.9651
+    },
+    {
+      "text": "S.No",
+      "x0": 151.0,
+      "y0": 496.0,
+      "x1": 204.0,
+      "y1": 525.0,
+      "confidence": 0.987
+    },
+    {
+      "text": "Particulars",
+      "x0": 229.0,
+      "y0": 500.0,
+      "x1": 341.0,
+      "y1": 533.0,
+      "confidence": 0.947
+    },
+    {
+      "text": "Specialist consultation",
+      "x0": 230.0,
+      "y0": 544.0,
+      "x1": 571.0,
+      "y1": 595.0,
+      "confidence": 0.9741
+    },
+    {
+      "text": "Amount (Rs.)",
+      "x0": 879.0,
+      "y0": 535.0,
+      "x1": 1000.0,
+      "y1": 572.0,
+      "confidence": 0.9526
+    },
+    {
+      "text": "1360/-",
+      "x0": 957.0,
+      "y0": 577.0,
+      "x1": 1041.0,
+      "y1": 623.0,
+      "confidence": 0.9418
+    },
+    {
+      "text": "2",
+      "x0": 161.0,
+      "y0": 596.0,
+      "x1": 183.0,
+      "y1": 620.0,
+      "confidence": 0.9967
+    },
+    {
+      "text": "urine routine",
+      "x0": 228.0,
+      "y0": 597.0,
+      "x1": 433.0,
+      "y1": 638.0,
+      "confidence": 0.9626
+    },
+    {
+      "text": "200/-",
+      "x0": 956.0,
+      "y0": 629.0,
+      "x1": 1036.0,
+      "y1": 670.0,
+      "confidence": 0.9597
+    },
+    {
+      "text": "TOTAL",
+      "x0": 759.0,
+      "y0": 825.0,
+      "x1": 843.0,
+      "y1": 857.0,
+      "confidence": 0.9961
+    },
+    {
+      "text": "15601-",
+      "x0": 933.0,
+      "y0": 819.0,
+      "x1": 1026.0,
+      "y1": 867.0,
+      "confidence": 0.9196
+    },
+    {
+      "text": "Receivedwith thanks:",
+      "x0": 139.0,
+      "y0": 877.0,
+      "x1": 348.0,
+      "y1": 907.0,
+      "confidence": 0.9749
+    },
+    {
+      "text": "Rupees one Thousand Five Hundred Sixty only",
+      "x0": 357.0,
+      "y0": 874.0,
+      "x1": 940.0,
+      "y1": 931.0,
+      "confidence": 0.9626
+    },
+    {
+      "text": "PAID",
+      "x0": 505.0,
+      "y0": 1040.0,
+      "x1": 579.0,
+      "y1": 1093.0,
+      "confidence": 0.984
+    },
+    {
+      "text": "G.George",
+      "x0": 739.0,
+      "y0": 1037.0,
+      "x1": 898.0,
+      "y1": 1096.0,
+      "confidence": 0.9908
+    },
+    {
+      "text": "Signature",
+      "x0": 804.0,
+      "y0": 1092.0,
+      "x1": 878.0,
+      "y1": 1119.0,
+      "confidence": 0.9927
+    },
+    {
+      "text": "Timings:9am-1pm,5pm-9pm(Sunday holiday)",
+      "x0": 405.0,
+      "y0": 1218.0,
+      "x1": 761.0,
+      "y1": 1241.0,
+      "confidence": 0.9495
+    }
+  ],
+  "width": 1200.0,
+  "height": 1349.0
+}

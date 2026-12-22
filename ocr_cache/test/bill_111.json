@@ -1,0 +1,186 @@
+{
+  "text": "Kaveri Medical Centre Dr.S.Raman\nOPD|Laboratory|Pharmacy MBBS,MD（Gen.Medicine) Reg.No.MHMC95335\n74,MGRoad,Pune-411004|Ph:9440474318\nRECEIPT\nNo.1297 Date:06/03/2027\nName:Ananya Rao Age/Sex:58/M\nS.No Particulars Amount(Rs.)\nFollow-up consultation 440\nTOTAL 440\nReceivedwith thanksRupeesFour HundredForty only\nama~\nSignature\nPleasebring thisbill onyournextvisit",
+  "confidence": 0.9681,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "Kaveri Medical Centre",
+      "x0": 186.0,
+      "y0": 86.0,
+      "x1": 649.0,
+      "y1": 133.0,
+      "confidence": 0.9715
+    },
+    {
+      "text": "Dr.S.Raman",
+      "x0": 778.0,
+      "y0": 92.0,
+      "x1": 927.0,
+      "y1": 120.0,
+      "confidence": 0.9632
+    },
+    {
+      "text": "MBBS,MD（Gen.Medicine)",
+      "x0": 710.0,
+      "y0": 116.0,
+      "x1": 925.0,
+      "y1": 143.0,
+      "confidence": 0.8759
+    },
+    {
+      "text": "OPD|Laboratory|Pharmacy",
+      "x0": 183.0,
+      "y0": 128.0,
+      "x1": 461.0,
+      "y1": 162.0,
+      "confidence": 0.9524
+    },
+    {
+      "text": "Reg.No.MHMC95335",
+      "x0": 746.0,
+      "y0": 139.0,
+      "x1": 926.0,
+      "y1": 165.0,
+      "confidence": 0.989
+    },
+    {
+      "text": "74,MGRoad,Pune-411004|Ph:9440474318",
+      "x0": 183.0,
+      "y0": 155.0,
+      "x1": 562.0,
+      "y1": 185.0,
+      "confidence": 0.9119
+    },
+    {
+      "text": "RECEIPT",
+      "x0": 460.0,
+      "y0": 211.0,
+      "x1": 562.0,
+      "y1": 242.0,
+      "confidence": 0.9901
+    },
+    {
+      "text": "No.1297",
+      "x0": 105.0,
+      "y0": 261.0,
+      "x1": 194.0,
+      "y1": 286.0,
+      "confidence": 0.9909
+    },
+    {
+      "text": "Date:06/03/2027",
+      "x0": 580.0,
+      "y0": 266.0,
+      "x1": 756.0,
+      "y1": 299.0,
+      "confidence": 0.9839
+    },
+    {
+      "text": "Name:Ananya Rao",
+      "x0": 104.0,
+      "y0": 304.0,
+      "x1": 300.0,
+      "y1": 335.0,
+      "confidence": 0.9713
+    },
+    {
+      "text": "Age/Sex:58/M",
+      "x0": 579.0,
+      "y0": 311.0,
+      "x1": 741.0,
+      "y1": 346.0,
+      "confidence": 0.9628
+    },
+    {
+      "text": "S.No",
+      "x0": 105.0,
+      "y0": 371.0,
+      "x1": 159.0,
+      "y1": 399.0,
+      "confidence": 0.9475
+    },
+    {
+      "text": "Particulars",
+      "x0": 173.0,
+      "y0": 372.0,
+      "x1": 285.0,
+      "y1": 400.0,
+      "confidence": 0.9822
+    },
+    {
+      "text": "Amount(Rs.)",
+      "x0": 752.0,
+      "y0": 385.0,
+      "x1": 885.0,
+      "y1": 415.0,
+      "confidence": 0.9765
+    },
+    {
+      "text": "Follow-up consultation",
+      "x0": 172.0,
+      "y0": 413.0,
+      "x1": 397.0,
+      "y1": 444.0,
+      "confidence": 0.9723
+    },
+    {
+      "text": "440",
+      "x0": 861.0,
+      "y0": 428.0,
+      "x1": 906.0,
+      "y1": 454.0,
+      "confidence": 0.999
+    },
+    {
+      "text": "TOTAL",
+      "x0": 653.0,
+      "y0": 639.0,
+      "x1": 730.0,
+      "y1": 670.0,
+      "confidence": 0.9879
+    },
+    {
+      "text": "440",
+      "x0": 854.0,
+      "y0": 646.0,
+      "x1": 902.0,
+      "y1": 672.0,
+      "confidence": 0.9993
+    },
+    {
+      "text": "Receivedwith thanksRupeesFour HundredForty only",
+      "x0": 92.0,
+      "y0": 686.0,
+      "x1": 580.0,
+      "y1": 726.0,
+      "confidence": 0.964
+    },
+    {
+      "text": "ama~",
+      "x0": 664.0,
+      "y0": 839.0,
+      "x1": 760.0,
+      "y1": 875.0,
+      "confidence": 0.966
+    },
+    {
+      "text": "Signature",
+      "x0": 692.0,
+      "y0": 879.0,
+      "x1": 779.0,
+      "y1": 906.0,
+      "confidence": 0.9853
+    },
+    {
+      "text": "Pleasebring thisbill onyournextvisit",
+      "x0": 348.0,
+      "y0": 986.0,
+      "x1": 643.0,
+      "y1": 1018.0,
+      "confidence": 0.955
+    }
+  ],
+  "width": 1000.0,
+  "height": 1090.0
+}

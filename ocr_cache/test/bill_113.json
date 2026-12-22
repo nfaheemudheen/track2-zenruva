@@ -1,0 +1,242 @@
+{
+  "text": "GREEN CROSS CHEMISTS\n103,Temple Street,Bengaluru\nPh:9732197047\nGSTIN:29LYFBN1796C1Z1\nDL No:KA-BLR-800429\nTAX INVOICE\nBil1:CS/31408 15.09.26\nTime:20:18\nPatient: Rohan Khan\nDr: SELF\nItem Qty Batch\nRate Amount\nFace wash 100g 1 N7629102/27\n256.15 256.00\nGross Amount\n（GST included: CGST+SGST) 256.00\nNET AMOUNT\n256.00\nItems:1 Paid by:CARD\nCheck expiry before use",
+  "confidence": 0.9744,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "GREEN CROSS CHEMISTS",
+      "x0": 173.0,
+      "y0": 63.0,
+      "x1": 542.0,
+      "y1": 110.0,
+      "confidence": 0.9806
+    },
+    {
+      "text": "103,Temple Street,Bengaluru",
+      "x0": 162.0,
+      "y0": 102.0,
+      "x1": 553.0,
+      "y1": 147.0,
+      "confidence": 0.9563
+    },
+    {
+      "text": "Ph:9732197047",
+      "x0": 258.0,
+      "y0": 138.0,
+      "x1": 451.0,
+      "y1": 173.0,
+      "confidence": 0.9791
+    },
+    {
+      "text": "GSTIN:29LYFBN1796C1Z1",
+      "x0": 207.0,
+      "y0": 169.0,
+      "x1": 504.0,
+      "y1": 207.0,
+      "confidence": 0.9908
+    },
+    {
+      "text": "DL No:KA-BLR-800429",
+      "x0": 217.0,
+      "y0": 201.0,
+      "x1": 489.0,
+      "y1": 238.0,
+      "confidence": 0.9511
+    },
+    {
+      "text": "TAX INVOICE",
+      "x0": 274.0,
+      "y0": 268.0,
+      "x1": 427.0,
+      "y1": 299.0,
+      "confidence": 0.9598
+    },
+    {
+      "text": "Bil1:CS/31408",
+      "x0": 51.0,
+      "y0": 318.0,
+      "x1": 242.0,
+      "y1": 354.0,
+      "confidence": 0.936
+    },
+    {
+      "text": "15.09.26",
+      "x0": 396.0,
+      "y0": 336.0,
+      "x1": 509.0,
+      "y1": 368.0,
+      "confidence": 0.9978
+    },
+    {
+      "text": "Time:20:18",
+      "x0": 50.0,
+      "y0": 350.0,
+      "x1": 203.0,
+      "y1": 383.0,
+      "confidence": 0.9751
+    },
+    {
+      "text": "Patient: Rohan Khan",
+      "x0": 49.0,
+      "y0": 381.0,
+      "x1": 310.0,
+      "y1": 420.0,
+      "confidence": 0.9688
+    },
+    {
+      "text": "Dr: SELF",
+      "x0": 49.0,
+      "y0": 414.0,
+      "x1": 162.0,
+      "y1": 443.0,
+      "confidence": 0.9283
+    },
+    {
+      "text": "Item",
+      "x0": 48.0,
+      "y0": 476.0,
+      "x1": 110.0,
+      "y1": 505.0,
+      "confidence": 0.9879
+    },
+    {
+      "text": "Qty",
+      "x0": 324.0,
+      "y0": 490.0,
+      "x1": 375.0,
+      "y1": 521.0,
+      "confidence": 0.9792
+    },
+    {
+      "text": "Batch",
+      "x0": 416.0,
+      "y0": 494.0,
+      "x1": 493.0,
+      "y1": 524.0,
+      "confidence": 0.9856
+    },
+    {
+      "text": "Rate",
+      "x0": 365.0,
+      "y0": 524.0,
+      "x1": 426.0,
+      "y1": 553.0,
+      "confidence": 0.9921
+    },
+    {
+      "text": "Amount",
+      "x0": 549.0,
+      "y0": 535.0,
+      "x1": 638.0,
+      "y1": 564.0,
+      "confidence": 0.9915
+    },
+    {
+      "text": "Face wash 100g",
+      "x0": 45.0,
+      "y0": 568.0,
+      "x1": 237.0,
+      "y1": 606.0,
+      "confidence": 0.971
+    },
+    {
+      "text": "1",
+      "x0": 352.0,
+      "y0": 589.0,
+      "x1": 368.0,
+      "y1": 609.0,
+      "confidence": 0.9952
+    },
+    {
+      "text": "N7629102/27",
+      "x0": 402.0,
+      "y0": 588.0,
+      "x1": 567.0,
+      "y1": 623.0,
+      "confidence": 0.9918
+    },
+    {
+      "text": "256.15",
+      "x0": 334.0,
+      "y0": 616.0,
+      "x1": 422.0,
+      "y1": 646.0,
+      "confidence": 0.9985
+    },
+    {
+      "text": "256.00",
+      "x0": 546.0,
+      "y0": 627.0,
+      "x1": 633.0,
+      "y1": 657.0,
+      "confidence": 0.9985
+    },
+    {
+      "text": "Gross Amount",
+      "x0": 46.0,
+      "y0": 664.0,
+      "x1": 208.0,
+      "y1": 695.0,
+      "confidence": 0.9622
+    },
+    {
+      "text": "（GST included: CGST+SGST)",
+      "x0": 46.0,
+      "y0": 693.0,
+      "x1": 376.0,
+      "y1": 737.0,
+      "confidence": 0.9142
+    },
+    {
+      "text": "256.00",
+      "x0": 544.0,
+      "y0": 691.0,
+      "x1": 630.0,
+      "y1": 720.0,
+      "confidence": 0.9988
+    },
+    {
+      "text": "NET AMOUNT",
+      "x0": 43.0,
+      "y0": 726.0,
+      "x1": 182.0,
+      "y1": 756.0,
+      "confidence": 0.9784
+    },
+    {
+      "text": "256.00",
+      "x0": 543.0,
+      "y0": 752.0,
+      "x1": 629.0,
+      "y1": 783.0,
+      "confidence": 0.9987
+    },
+    {
+      "text": "Items:1",
+      "x0": 41.0,
+      "y0": 788.0,
+      "x1": 154.0,
+      "y1": 817.0,
+      "confidence": 0.9827
+    },
+    {
+      "text": "Paid by:CARD",
+      "x0": 186.0,
+      "y0": 794.0,
+      "x1": 364.0,
+      "y1": 830.0,
+      "confidence": 0.949
+    },
+    {
+      "text": "Check expiry before use",
+      "x0": 183.0,
+      "y0": 825.0,
+      "x1": 491.0,
+      "y1": 870.0,
+      "confidence": 0.9589
+    }
+  ],
+  "width": 700.0,
+  "height": 1027.0
+}

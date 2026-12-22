@@ -1,0 +1,242 @@
+{
+  "text": "Kaveri Medical Centre Dr.N.Hegde\nOPD|Laboratory|Pharmacy MBBS,MD(Dermatology)\n24,NehruNagarMainRoad,Hyderabad-500016|Ph:9836165939 Reg.No.TSMC99073\nCASH BILL\nNo.OP-87090\nDate:16-11-2026\nName:FathimaSharma Age/Sex:50/M\nS.No Particulars\nSpecialist consultation Amount(Rs.)\n2 ORSsachetx4 1,150\n3 Metformin500mgTabx30 96\n74\nTOTAL 1,320\nReceivedwith thanksRupeesOneThousand Three Hundred Twenty only\nNoprescription\nPAID\nSignature\nTimings:9am-1pm,5pm-9pm（Sunday holiday)",
+  "confidence": 0.97,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "Kaveri Medical Centre",
+      "x0": 179.0,
+      "y0": 116.0,
+      "x1": 625.0,
+      "y1": 170.0,
+      "confidence": 0.9615
+    },
+    {
+      "text": "Dr.N.Hegde",
+      "x0": 756.0,
+      "y0": 130.0,
+      "x1": 895.0,
+      "y1": 163.0,
+      "confidence": 0.9891
+    },
+    {
+      "text": "OPD|Laboratory|Pharmacy",
+      "x0": 178.0,
+      "y0": 156.0,
+      "x1": 442.0,
+      "y1": 196.0,
+      "confidence": 0.9446
+    },
+    {
+      "text": "MBBS,MD(Dermatology)",
+      "x0": 692.0,
+      "y0": 152.0,
+      "x1": 896.0,
+      "y1": 187.0,
+      "confidence": 0.9405
+    },
+    {
+      "text": "24,NehruNagarMainRoad,Hyderabad-500016|Ph:9836165939",
+      "x0": 177.0,
+      "y0": 184.0,
+      "x1": 721.0,
+      "y1": 230.0,
+      "confidence": 0.9116
+    },
+    {
+      "text": "Reg.No.TSMC99073",
+      "x0": 727.0,
+      "y0": 178.0,
+      "x1": 897.0,
+      "y1": 206.0,
+      "confidence": 0.9867
+    },
+    {
+      "text": "CASH BILL",
+      "x0": 433.0,
+      "y0": 245.0,
+      "x1": 553.0,
+      "y1": 278.0,
+      "confidence": 0.9507
+    },
+    {
+      "text": "No.OP-87090",
+      "x0": 109.0,
+      "y0": 286.0,
+      "x1": 243.0,
+      "y1": 315.0,
+      "confidence": 0.9899
+    },
+    {
+      "text": "Date:16-11-2026",
+      "x0": 559.0,
+      "y0": 306.0,
+      "x1": 720.0,
+      "y1": 336.0,
+      "confidence": 0.9628
+    },
+    {
+      "text": "Name:FathimaSharma",
+      "x0": 109.0,
+      "y0": 331.0,
+      "x1": 335.0,
+      "y1": 364.0,
+      "confidence": 0.9907
+    },
+    {
+      "text": "Age/Sex:50/M",
+      "x0": 559.0,
+      "y0": 348.0,
+      "x1": 717.0,
+      "y1": 382.0,
+      "confidence": 0.9601
+    },
+    {
+      "text": "S.No",
+      "x0": 115.0,
+      "y0": 398.0,
+      "x1": 161.0,
+      "y1": 420.0,
+      "confidence": 0.9539
+    },
+    {
+      "text": "Particulars",
+      "x0": 174.0,
+      "y0": 398.0,
+      "x1": 283.0,
+      "y1": 427.0,
+      "confidence": 0.9781
+    },
+    {
+      "text": "Amount(Rs.)",
+      "x0": 727.0,
+      "y0": 420.0,
+      "x1": 860.0,
+      "y1": 456.0,
+      "confidence": 0.9758
+    },
+    {
+      "text": "Specialist consultation",
+      "x0": 176.0,
+      "y0": 438.0,
+      "x1": 385.0,
+      "y1": 471.0,
+      "confidence": 0.966
+    },
+    {
+      "text": "1,150",
+      "x0": 829.0,
+      "y0": 466.0,
+      "x1": 880.0,
+      "y1": 496.0,
+      "confidence": 0.9494
+    },
+    {
+      "text": "2",
+      "x0": 125.0,
+      "y0": 480.0,
+      "x1": 138.0,
+      "y1": 497.0,
+      "confidence": 0.9989
+    },
+    {
+      "text": "ORSsachetx4",
+      "x0": 177.0,
+      "y0": 478.0,
+      "x1": 314.0,
+      "y1": 509.0,
+      "confidence": 0.9673
+    },
+    {
+      "text": "3",
+      "x0": 124.0,
+      "y0": 520.0,
+      "x1": 140.0,
+      "y1": 540.0,
+      "confidence": 0.9982
+    },
+    {
+      "text": "Metformin500mgTabx30",
+      "x0": 176.0,
+      "y0": 519.0,
+      "x1": 424.0,
+      "y1": 558.0,
+      "confidence": 0.9739
+    },
+    {
+      "text": "96",
+      "x0": 849.0,
+      "y0": 513.0,
+      "x1": 879.0,
+      "y1": 538.0,
+      "confidence": 0.9985
+    },
+    {
+      "text": "74",
+      "x0": 849.0,
+      "y0": 556.0,
+      "x1": 879.0,
+      "y1": 580.0,
+      "confidence": 0.9985
+    },
+    {
+      "text": "TOTAL",
+      "x0": 636.0,
+      "y0": 671.0,
+      "x1": 710.0,
+      "y1": 703.0,
+      "confidence": 0.9896
+    },
+    {
+      "text": "1,320",
+      "x0": 819.0,
+      "y0": 682.0,
+      "x1": 878.0,
+      "y1": 711.0,
+      "confidence": 0.9746
+    },
+    {
+      "text": "Receivedwith thanksRupeesOneThousand Three Hundred Twenty only",
+      "x0": 109.0,
+      "y0": 698.0,
+      "x1": 731.0,
+      "y1": 762.0,
+      "confidence": 0.9618
+    },
+    {
+      "text": "Noprescription",
+      "x0": 109.0,
+      "y0": 745.0,
+      "x1": 243.0,
+      "y1": 781.0,
+      "confidence": 0.9887
+    },
+    {
+      "text": "PAID",
+      "x0": 453.0,
+      "y0": 827.0,
+      "x1": 521.0,
+      "y1": 877.0,
+      "confidence": 0.9876
+    },
+    {
+      "text": "Signature",
+      "x0": 676.0,
+      "y0": 903.0,
+      "x1": 760.0,
+      "y1": 933.0,
+      "confidence": 0.9454
+    },
+    {
+      "text": "Timings:9am-1pm,5pm-9pm（Sunday holiday)",
+      "x0": 299.0,
+      "y0": 987.0,
+      "x1": 687.0,
+      "y1": 1040.0,
+      "confidence": 0.934
+    }
+  ],
+  "width": 1000.0,
+  "height": 1149.0
+}

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>zenruva · OPD Bill Adjudicator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="splash" id="splash" aria-hidden="true">
+    <div class="splash-inner">
+      <div class="splash-logo">
+        <img src="{{ url_for('brand_logo') }}" alt="" />
+      </div>
+      <div class="splash-word">zenruva</div>
+      <div class="splash-line"><i></i></div>
+    </div>
+  </div>
+
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <span class="orb orb-c"></span>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <img src="{{ url_for('brand_logo') }}" alt="" />
+      </div>
+      <div>
+        <div class="brand-name">zenruva</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <!-- Hero / upload -->
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Read any OPD bill.<br /><span class="grad-text">Know what the policy pays.</span></h1>
+        <p class="lede">
+          Drop clinic receipts, pharmacy till rolls or lab invoices. Zenruva extracts the details,
+          checks every line against the policy and explains each decision in plain language.
+        </p>
+      </div>
+
+      <div class="upload-card glass">
+        <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Choose bill images from the test folder">
+          <div class="dz-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5" />
+              <path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" />
+            </svg>
+          </div>
+          <div class="dz-title">Click to choose bills from <code>bills/test</code></div>
+          <div class="dz-sub">or drag &amp; drop bill photos from your device · JPG, PNG, WEBP, BMP, TIFF</div>
+        </div>
+
+        <div class="queue" id="queue" hidden>
+          <div class="queue-head">
+            <span id="queueCount">0 bills ready</span>
+            <button class="text-btn" id="clearQueue" type="button">Clear all</button>
+          </div>
+          <div class="chips" id="queueChips"></div>
+        </div>
+
+        <div class="upload-actions">
+          <button class="btn btn-primary" id="analyzeBtn" type="button" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m13 2-3 7h5l-3 7"/><circle cx="12" cy="12" r="10" opacity=".25"/></svg>
+            <span id="analyzeBtnLabel">Analyze bills</span>
+          </button>
+          <button class="btn btn-ghost" id="browseTestBtn" type="button">Browse bills/test</button>
+        </div>
+
+        <div class="progress" id="progress" hidden>
+          <div class="progress-top">
+            <span class="spinner" aria-hidden="true"></span>
+            <span id="progressLabel">Reading bill…</span>
+            <span class="progress-pct" id="progressPct">0%</span>
+          </div>
+          <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+          <div class="progress-sub">On-device OCR usually takes 3–8 seconds per bill.</div>
+        </div>
+
+        <div class="alert" id="alert" hidden></div>
+      </div>
+    </section>
+
+    <!-- Summary -->
+    <section class="summary" id="summary" hidden>
+      <div class="summary-card glass">
+        <div class="summary-title">
+          <div>
+            <h2>Batch summary</h2>
+            <p id="summarySub">0 bills processed</p>
+          </div>
+          <div class="export-actions">
+            <button class="btn btn-ghost" id="exportCsv" type="button">Download CSV</button>
+            <button class="btn btn-dark" id="exportZip" type="button">Download JSON + CSV</button>
+          </div>
+        </div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section class="results" id="results"></section>
+
+    <!-- How it works + policy -->
+    <section class="info-grid">
+      <div class="how glass">
+        <h3>How a bill is adjudicated</h3>
+        <ol class="how-list">
+          <li>
+            <span class="step-no">01</span>
+            <div><b>Extract</b><small>Patient, provider, bill number, date, line items and totals are read from the page layout with on-device OCR.</small></div>
+          </li>
+          <li>
+            <span class="step-no">02</span>
+            <div><b>Classify &amp; apply policy</b><small>Each item is categorised as consultation, diagnostics, pharmacy or excluded, and checked against the supplied rules.</small></div>
+          </li>
+          <li>
+            <span class="step-no">03</span>
+            <div><b>Decide &amp; explain</b><small>Get approve, partial, reject or manual review with eligible payout, exact reasons and a downloadable audit trail.</small></div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="policy glass">
+        <h3>Policy Terms</h3>
+        <div class="policy-grid">
+          <div class="policy-item"><span class="dot d-indigo"></span><b>Policy period</b><span>1 Apr 2026 – 31 Mar 2027 (inclusive)</span></div>
+          <div class="policy-item"><span class="dot d-teal"></span><b>Consultations</b><span>Covered up to ₹1,000 per visit</span></div>
+          <div class="policy-item"><span class="dot d-blue"></span><b>Diagnostics &amp; labs</b><span>Covered in full</span></div>
+          <div class="policy-item"><span class="dot d-amber"></span><b>Medicines</b><span>Covered only with a prescription</span></div>
+          <div class="policy-item"><span class="dot d-rose"></span><b>Excluded</b><span>Supplements, cosmetics &amp; toiletries</span></div>
+          <div class="policy-item"><span class="dot d-slate"></span><b>Integrity</b><span>Total mismatch → manual review · duplicates → reject</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Zenruva</span>
+    <span>Model Built by Faheemudheen.N</span>
+  </footer>
+
+  <div class="library" id="library" hidden>
+    <div class="library-panel glass">
+      <div class="library-head">
+        <div>
+          <h2>Choose bills to analyze</h2>
+          <p>Showing images under <code>bills/test</code> · <span id="libraryTotal">0</span> bills</p>
+        </div>
+        <button class="icon-btn" id="libraryClose" type="button" aria-label="Close picker">×</button>
+      </div>
+      <div class="library-toolbar">
+        <button class="btn btn-ghost btn-sm" id="librarySelectAll" type="button">Select all</button>
+        <button class="btn btn-ghost btn-sm" id="libraryClear" type="button">Clear</button>
+        <span class="selection-count" id="librarySelection">0 selected</span>
+      </div>
+      <div class="library-grid" id="libraryGrid" aria-live="polite"></div>
+      <div class="library-foot">
+        <span class="library-hint">Click a bill to select it.</span>
+        <div class="library-actions">
+          <button class="btn btn-ghost" id="libraryCancel" type="button">Cancel</button>
+          <button class="btn btn-primary" id="libraryAnalyze" type="button" disabled>Analyze selected</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Image modal -->
+  <div class="modal" id="modal" hidden>
+    <button class="modal-close" id="modalClose" type="button" aria-label="Close">×</button>
+    <img id="modalImg" alt="Bill preview" />
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

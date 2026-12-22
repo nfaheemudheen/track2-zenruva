@@ -1,0 +1,250 @@
+{
+  "text": "RIVERSIDE MEDICALS\n16, Gandhi Bazaar, Pune\nPh:080-13491643\nGSTIN：27MCDTH6543B1Z5\nDL No:MH-PNQ-717927\nTAX INVOICE\nBi1l:CS/40149 2/1/2027\nTime: 11:14\nPatient: Farhan Rao\nDr:Dr.M. Qureshi\nRx No:3115\nQty Batch Exp\nItem Rate Amount\nC3134710/28\nAzithromycin 5oomg T 21.52 86.00\n86.00\nGross Amount\n(GST included:CGST+SGST) 86.00\nNET AMOUNT\nItems:1 Paid by: UPI\nCheck expiry before use",
+  "confidence": 0.834,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "RIVERSIDE MEDICALS",
+      "x0": 209.0,
+      "y0": 83.0,
+      "x1": 584.0,
+      "y1": 134.0,
+      "confidence": 0.9208
+    },
+    {
+      "text": "16, Gandhi Bazaar, Pune",
+      "x0": 220.0,
+      "y0": 126.0,
+      "x1": 578.0,
+      "y1": 174.0,
+      "confidence": 0.874
+    },
+    {
+      "text": "Ph:080-13491643",
+      "x0": 274.0,
+      "y0": 166.0,
+      "x1": 522.0,
+      "y1": 207.0,
+      "confidence": 0.8853
+    },
+    {
+      "text": "GSTIN：27MCDTH6543B1Z5",
+      "x0": 229.0,
+      "y0": 200.0,
+      "x1": 566.0,
+      "y1": 245.0,
+      "confidence": 0.9206
+    },
+    {
+      "text": "DL No:MH-PNQ-717927",
+      "x0": 244.0,
+      "y0": 237.0,
+      "x1": 553.0,
+      "y1": 281.0,
+      "confidence": 0.887
+    },
+    {
+      "text": "TAX INVOICE",
+      "x0": 314.0,
+      "y0": 313.0,
+      "x1": 487.0,
+      "y1": 350.0,
+      "confidence": 0.8361
+    },
+    {
+      "text": "2/1/2027",
+      "x0": 454.0,
+      "y0": 377.0,
+      "x1": 584.0,
+      "y1": 416.0,
+      "confidence": 0.8878
+    },
+    {
+      "text": "Bi1l:CS/40149",
+      "x0": 56.0,
+      "y0": 397.0,
+      "x1": 277.0,
+      "y1": 436.0,
+      "confidence": 0.818
+    },
+    {
+      "text": "Time: 11:14",
+      "x0": 58.0,
+      "y0": 436.0,
+      "x1": 233.0,
+      "y1": 473.0,
+      "confidence": 0.833
+    },
+    {
+      "text": "Patient: Farhan Rao",
+      "x0": 57.0,
+      "y0": 466.0,
+      "x1": 354.0,
+      "y1": 509.0,
+      "confidence": 0.8628
+    },
+    {
+      "text": "Dr:Dr.M. Qureshi",
+      "x0": 56.0,
+      "y0": 502.0,
+      "x1": 338.0,
+      "y1": 547.0,
+      "confidence": 0.8259
+    },
+    {
+      "text": "Rx No:3115",
+      "x0": 56.0,
+      "y0": 544.0,
+      "x1": 233.0,
+      "y1": 583.0,
+      "confidence": 0.8327
+    },
+    {
+      "text": "Batch",
+      "x0": 485.0,
+      "y0": 595.0,
+      "x1": 573.0,
+      "y1": 631.0,
+      "confidence": 0.8312
+    },
+    {
+      "text": "Exp",
+      "x0": 609.0,
+      "y0": 592.0,
+      "x1": 663.0,
+      "y1": 626.0,
+      "confidence": 0.7324
+    },
+    {
+      "text": "Qty",
+      "x0": 380.0,
+      "y0": 607.0,
+      "x1": 435.0,
+      "y1": 639.0,
+      "confidence": 0.6709
+    },
+    {
+      "text": "Item",
+      "x0": 57.0,
+      "y0": 625.0,
+      "x1": 129.0,
+      "y1": 657.0,
+      "confidence": 0.7928
+    },
+    {
+      "text": "Amount",
+      "x0": 639.0,
+      "y0": 623.0,
+      "x1": 738.0,
+      "y1": 657.0,
+      "confidence": 0.7671
+    },
+    {
+      "text": "Rate",
+      "x0": 426.0,
+      "y0": 638.0,
+      "x1": 495.0,
+      "y1": 670.0,
+      "confidence": 0.791
+    },
+    {
+      "text": "C3134710/28",
+      "x0": 474.0,
+      "y0": 700.0,
+      "x1": 663.0,
+      "y1": 739.0,
+      "confidence": 0.8824
+    },
+    {
+      "text": "Azithromycin 5oomg T",
+      "x0": 59.0,
+      "y0": 719.0,
+      "x1": 375.0,
+      "y1": 766.0,
+      "confidence": 0.8071
+    },
+    {
+      "text": "86.00",
+      "x0": 655.0,
+      "y0": 730.0,
+      "x1": 739.0,
+      "y1": 765.0,
+      "confidence": 0.8312
+    },
+    {
+      "text": "21.52",
+      "x0": 410.0,
+      "y0": 745.0,
+      "x1": 498.0,
+      "y1": 781.0,
+      "confidence": 0.7497
+    },
+    {
+      "text": "86.00",
+      "x0": 655.0,
+      "y0": 801.0,
+      "x1": 740.0,
+      "y1": 837.0,
+      "confidence": 0.8306
+    },
+    {
+      "text": "Gross Amount",
+      "x0": 59.0,
+      "y0": 835.0,
+      "x1": 250.0,
+      "y1": 874.0,
+      "confidence": 0.8485
+    },
+    {
+      "text": "(GST included:CGST+SGST)",
+      "x0": 61.0,
+      "y0": 857.0,
+      "x1": 447.0,
+      "y1": 911.0,
+      "confidence": 0.8761
+    },
+    {
+      "text": "86.00",
+      "x0": 656.0,
+      "y0": 874.0,
+      "x1": 740.0,
+      "y1": 907.0,
+      "confidence": 0.8249
+    },
+    {
+      "text": "NET AMOUNT",
+      "x0": 58.0,
+      "y0": 909.0,
+      "x1": 219.0,
+      "y1": 948.0,
+      "confidence": 0.8497
+    },
+    {
+      "text": "Paid by: UPI",
+      "x0": 230.0,
+      "y0": 967.0,
+      "x1": 421.0,
+      "y1": 1012.0,
+      "confidence": 0.7998
+    },
+    {
+      "text": "Items:1",
+      "x0": 59.0,
+      "y0": 985.0,
+      "x1": 192.0,
+      "y1": 1021.0,
+      "confidence": 0.8601
+    },
+    {
+      "text": "Check expiry before use",
+      "x0": 227.0,
+      "y0": 995.0,
+      "x1": 586.0,
+      "y1": 1047.0,
+      "confidence": 0.8899
+    }
+  ],
+  "width": 800.0,
+  "height": 1245.0
+}

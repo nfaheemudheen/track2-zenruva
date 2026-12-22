@@ -1,0 +1,290 @@
+{
+  "text": "90,TempleStreet,Kochi\nSilverline Labs Ph:9722043395\nGSTIN:32FTBNW3629G1Z2\nPathology&Imaging\nINVOICE\nInvoice No :INV/26-27104807 Invoice Date ：27-12-2026\nPatient :FathimaPatel Age/Gender :44/M\nReferred by :Self Sample ID :S304916\nCode Test/Service Amount (Rs.)\nT968 Lipid profile 490.00\nGrossamount 490.00\nDiscount 0.00\nNetpayable 490.00\nAmountinwords:RupeesFourHundredNinetyonly\nPayment:UP1|Reports:onlinewithin24hours\nkhan~\nAuthorisedsignatory\nThisisacomputer-generatedinvoice.",
+  "confidence": 0.9663,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "90,TempleStreet,Kochi",
+      "x0": 859.0,
+      "y0": 109.0,
+      "x1": 1077.0,
+      "y1": 140.0,
+      "confidence": 0.9494
+    },
+    {
+      "text": "Silverline Labs",
+      "x0": 132.0,
+      "y0": 131.0,
+      "x1": 466.0,
+      "y1": 179.0,
+      "confidence": 0.9497
+    },
+    {
+      "text": "Ph:9722043395",
+      "x0": 926.0,
+      "y0": 136.0,
+      "x1": 1077.0,
+      "y1": 164.0,
+      "confidence": 0.9728
+    },
+    {
+      "text": "GSTIN:32FTBNW3629G1Z2",
+      "x0": 819.0,
+      "y0": 164.0,
+      "x1": 1077.0,
+      "y1": 193.0,
+      "confidence": 0.9844
+    },
+    {
+      "text": "Pathology&Imaging",
+      "x0": 131.0,
+      "y0": 180.0,
+      "x1": 347.0,
+      "y1": 213.0,
+      "confidence": 0.9721
+    },
+    {
+      "text": "INVOICE",
+      "x0": 127.0,
+      "y0": 261.0,
+      "x1": 251.0,
+      "y1": 295.0,
+      "confidence": 0.9936
+    },
+    {
+      "text": "Invoice Date",
+      "x0": 606.0,
+      "y0": 297.0,
+      "x1": 731.0,
+      "y1": 327.0,
+      "confidence": 0.9541
+    },
+    {
+      "text": "：27-12-2026",
+      "x0": 770.0,
+      "y0": 295.0,
+      "x1": 897.0,
+      "y1": 323.0,
+      "confidence": 0.9596
+    },
+    {
+      "text": "Invoice No",
+      "x0": 128.0,
+      "y0": 309.0,
+      "x1": 228.0,
+      "y1": 336.0,
+      "confidence": 0.9485
+    },
+    {
+      "text": ":INV/26-27104807",
+      "x0": 284.0,
+      "y0": 304.0,
+      "x1": 455.0,
+      "y1": 332.0,
+      "confidence": 0.9391
+    },
+    {
+      "text": "Age/Gender",
+      "x0": 606.0,
+      "y0": 335.0,
+      "x1": 738.0,
+      "y1": 366.0,
+      "confidence": 0.9906
+    },
+    {
+      "text": ":44/M",
+      "x0": 768.0,
+      "y0": 332.0,
+      "x1": 850.0,
+      "y1": 361.0,
+      "confidence": 0.9028
+    },
+    {
+      "text": "Patient",
+      "x0": 128.0,
+      "y0": 347.0,
+      "x1": 196.0,
+      "y1": 371.0,
+      "confidence": 0.974
+    },
+    {
+      "text": ":FathimaPatel",
+      "x0": 284.0,
+      "y0": 341.0,
+      "x1": 434.0,
+      "y1": 368.0,
+      "confidence": 0.9674
+    },
+    {
+      "text": ":Self",
+      "x0": 283.0,
+      "y0": 379.0,
+      "x1": 342.0,
+      "y1": 403.0,
+      "confidence": 0.9515
+    },
+    {
+      "text": "Sample ID",
+      "x0": 607.0,
+      "y0": 372.0,
+      "x1": 710.0,
+      "y1": 399.0,
+      "confidence": 0.9404
+    },
+    {
+      "text": ":S304916",
+      "x0": 770.0,
+      "y0": 369.0,
+      "x1": 874.0,
+      "y1": 395.0,
+      "confidence": 0.9361
+    },
+    {
+      "text": "Referred by",
+      "x0": 128.0,
+      "y0": 382.0,
+      "x1": 237.0,
+      "y1": 406.0,
+      "confidence": 0.9567
+    },
+    {
+      "text": "Amount (Rs.)",
+      "x0": 929.0,
+      "y0": 441.0,
+      "x1": 1067.0,
+      "y1": 467.0,
+      "confidence": 0.9452
+    },
+    {
+      "text": "Code",
+      "x0": 136.0,
+      "y0": 452.0,
+      "x1": 192.0,
+      "y1": 476.0,
+      "confidence": 0.9873
+    },
+    {
+      "text": "Test/Service",
+      "x0": 261.0,
+      "y0": 451.0,
+      "x1": 394.0,
+      "y1": 474.0,
+      "confidence": 0.9923
+    },
+    {
+      "text": "Lipid profile",
+      "x0": 257.0,
+      "y0": 492.0,
+      "x1": 368.0,
+      "y1": 521.0,
+      "confidence": 0.8902
+    },
+    {
+      "text": "490.00",
+      "x0": 997.0,
+      "y0": 485.0,
+      "x1": 1068.0,
+      "y1": 510.0,
+      "confidence": 0.999
+    },
+    {
+      "text": "T968",
+      "x0": 134.0,
+      "y0": 495.0,
+      "x1": 187.0,
+      "y1": 520.0,
+      "confidence": 0.9949
+    },
+    {
+      "text": "Grossamount",
+      "x0": 674.0,
+      "y0": 540.0,
+      "x1": 820.0,
+      "y1": 564.0,
+      "confidence": 0.9964
+    },
+    {
+      "text": "490.00",
+      "x0": 992.0,
+      "y0": 538.0,
+      "x1": 1068.0,
+      "y1": 561.0,
+      "confidence": 0.9991
+    },
+    {
+      "text": "Discount",
+      "x0": 725.0,
+      "y0": 575.0,
+      "x1": 821.0,
+      "y1": 602.0,
+      "confidence": 0.9933
+    },
+    {
+      "text": "0.00",
+      "x0": 1015.0,
+      "y0": 574.0,
+      "x1": 1068.0,
+      "y1": 600.0,
+      "confidence": 0.9986
+    },
+    {
+      "text": "Netpayable",
+      "x0": 685.0,
+      "y0": 609.0,
+      "x1": 819.0,
+      "y1": 641.0,
+      "confidence": 0.9919
+    },
+    {
+      "text": "490.00",
+      "x0": 992.0,
+      "y0": 612.0,
+      "x1": 1068.0,
+      "y1": 635.0,
+      "confidence": 0.9992
+    },
+    {
+      "text": "Amountinwords:RupeesFourHundredNinetyonly",
+      "x0": 125.0,
+      "y0": 667.0,
+      "x1": 575.0,
+      "y1": 693.0,
+      "confidence": 0.9907
+    },
+    {
+      "text": "Payment:UP1|Reports:onlinewithin24hours",
+      "x0": 126.0,
+      "y0": 701.0,
+      "x1": 534.0,
+      "y1": 723.0,
+      "confidence": 0.946
+    },
+    {
+      "text": "khan~",
+      "x0": 838.0,
+      "y0": 824.0,
+      "x1": 969.0,
+      "y1": 867.0,
+      "confidence": 0.871
+    },
+    {
+      "text": "Authorisedsignatory",
+      "x0": 882.0,
+      "y0": 885.0,
+      "x1": 1067.0,
+      "y1": 917.0,
+      "confidence": 0.9881
+    },
+    {
+      "text": "Thisisacomputer-generatedinvoice.",
+      "x0": 443.0,
+      "y0": 950.0,
+      "x1": 733.0,
+      "y1": 977.0,
+      "confidence": 0.9931
+    }
+  ],
+  "width": 1200.0,
+  "height": 1075.0
+}

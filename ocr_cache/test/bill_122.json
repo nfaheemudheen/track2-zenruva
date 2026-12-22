@@ -1,0 +1,298 @@
+{
+  "text": "TOWN HALL MEDICALS\n189,Nehru Nagar Main Road,Kochi\nPh:9032180823\nGSTIN:32KALAB9336F1Z6\nDLNo:KL-EKM-157997\nTAX INVOICE\nBil1:38376 11/7/2026\nTime:13:22\nPatient:Deepa Fernandes\nDr:Dr.P.George\nRx No:6716\nItem Qty Batch Exp\nRate Amount\nHair serum 100ml 1 K15616 11/28\n433.35 433.00\nFace wash 100g 1 C2120104/27\n265.74 266.00\nGross Amount 699.00\n（GST included:CGST+SGST)\nNET AMOUNT 00.669\nItems:2 Paid by: CASH\nCheck expiry before use",
+  "confidence": 0.9731,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "TOWN HALL MEDICALS",
+      "x0": 177.0,
+      "y0": 70.0,
+      "x1": 508.0,
+      "y1": 109.0,
+      "confidence": 0.9484
+    },
+    {
+      "text": "189,Nehru Nagar Main Road,Kochi",
+      "x0": 123.0,
+      "y0": 107.0,
+      "x1": 565.0,
+      "y1": 147.0,
+      "confidence": 0.9411
+    },
+    {
+      "text": "Ph:9032180823",
+      "x0": 248.0,
+      "y0": 145.0,
+      "x1": 438.0,
+      "y1": 173.0,
+      "confidence": 0.9809
+    },
+    {
+      "text": "GSTIN:32KALAB9336F1Z6",
+      "x0": 197.0,
+      "y0": 176.0,
+      "x1": 491.0,
+      "y1": 206.0,
+      "confidence": 0.9921
+    },
+    {
+      "text": "DLNo:KL-EKM-157997",
+      "x0": 208.0,
+      "y0": 208.0,
+      "x1": 478.0,
+      "y1": 238.0,
+      "confidence": 0.9688
+    },
+    {
+      "text": "TAX INVOICE",
+      "x0": 267.0,
+      "y0": 274.0,
+      "x1": 420.0,
+      "y1": 300.0,
+      "confidence": 0.9575
+    },
+    {
+      "text": "Bil1:38376",
+      "x0": 46.0,
+      "y0": 342.0,
+      "x1": 198.0,
+      "y1": 370.0,
+      "confidence": 0.9431
+    },
+    {
+      "text": "11/7/2026",
+      "x0": 378.0,
+      "y0": 335.0,
+      "x1": 503.0,
+      "y1": 363.0,
+      "confidence": 0.9955
+    },
+    {
+      "text": "Time:13:22",
+      "x0": 46.0,
+      "y0": 375.0,
+      "x1": 198.0,
+      "y1": 403.0,
+      "confidence": 0.974
+    },
+    {
+      "text": "Patient:Deepa Fernandes",
+      "x0": 46.0,
+      "y0": 402.0,
+      "x1": 369.0,
+      "y1": 435.0,
+      "confidence": 0.9788
+    },
+    {
+      "text": "Dr:Dr.P.George",
+      "x0": 47.0,
+      "y0": 438.0,
+      "x1": 277.0,
+      "y1": 465.0,
+      "confidence": 0.9775
+    },
+    {
+      "text": "Rx No:6716",
+      "x0": 47.0,
+      "y0": 471.0,
+      "x1": 198.0,
+      "y1": 497.0,
+      "confidence": 0.9498
+    },
+    {
+      "text": "Qty",
+      "x0": 323.0,
+      "y0": 532.0,
+      "x1": 373.0,
+      "y1": 559.0,
+      "confidence": 0.9771
+    },
+    {
+      "text": "Batch",
+      "x0": 415.0,
+      "y0": 528.0,
+      "x1": 493.0,
+      "y1": 555.0,
+      "confidence": 0.9889
+    },
+    {
+      "text": "Exp",
+      "x0": 525.0,
+      "y0": 527.0,
+      "x1": 574.0,
+      "y1": 556.0,
+      "confidence": 0.9721
+    },
+    {
+      "text": "Item",
+      "x0": 49.0,
+      "y0": 539.0,
+      "x1": 108.0,
+      "y1": 562.0,
+      "confidence": 0.9939
+    },
+    {
+      "text": "Rate",
+      "x0": 366.0,
+      "y0": 564.0,
+      "x1": 425.0,
+      "y1": 588.0,
+      "confidence": 0.9928
+    },
+    {
+      "text": "Amount",
+      "x0": 553.0,
+      "y0": 560.0,
+      "x1": 640.0,
+      "y1": 585.0,
+      "confidence": 0.9899
+    },
+    {
+      "text": "Hair serum 100ml",
+      "x0": 47.0,
+      "y0": 629.0,
+      "x1": 264.0,
+      "y1": 659.0,
+      "confidence": 0.9691
+    },
+    {
+      "text": "1",
+      "x0": 354.0,
+      "y0": 631.0,
+      "x1": 371.0,
+      "y1": 650.0,
+      "confidence": 0.9973
+    },
+    {
+      "text": "K15616 11/28",
+      "x0": 404.0,
+      "y0": 625.0,
+      "x1": 572.0,
+      "y1": 652.0,
+      "confidence": 0.9683
+    },
+    {
+      "text": "433.35",
+      "x0": 340.0,
+      "y0": 661.0,
+      "x1": 424.0,
+      "y1": 684.0,
+      "confidence": 0.9981
+    },
+    {
+      "text": "433.00",
+      "x0": 553.0,
+      "y0": 656.0,
+      "x1": 640.0,
+      "y1": 682.0,
+      "confidence": 0.9987
+    },
+    {
+      "text": "Face wash 100g",
+      "x0": 49.0,
+      "y0": 698.0,
+      "x1": 237.0,
+      "y1": 720.0,
+      "confidence": 0.9303
+    },
+    {
+      "text": "1",
+      "x0": 353.0,
+      "y0": 695.0,
+      "x1": 372.0,
+      "y1": 717.0,
+      "confidence": 0.9945
+    },
+    {
+      "text": "C2120104/27",
+      "x0": 407.0,
+      "y0": 691.0,
+      "x1": 572.0,
+      "y1": 716.0,
+      "confidence": 0.9957
+    },
+    {
+      "text": "265.74",
+      "x0": 340.0,
+      "y0": 726.0,
+      "x1": 425.0,
+      "y1": 749.0,
+      "confidence": 0.998
+    },
+    {
+      "text": "266.00",
+      "x0": 554.0,
+      "y0": 723.0,
+      "x1": 641.0,
+      "y1": 748.0,
+      "confidence": 0.9987
+    },
+    {
+      "text": "Gross Amount",
+      "x0": 49.0,
+      "y0": 793.0,
+      "x1": 211.0,
+      "y1": 818.0,
+      "confidence": 0.9828
+    },
+    {
+      "text": "699.00",
+      "x0": 555.0,
+      "y0": 788.0,
+      "x1": 641.0,
+      "y1": 811.0,
+      "confidence": 0.9992
+    },
+    {
+      "text": "（GST included:CGST+SGST)",
+      "x0": 49.0,
+      "y0": 820.0,
+      "x1": 382.0,
+      "y1": 851.0,
+      "confidence": 0.9249
+    },
+    {
+      "text": "NET AMOUNT",
+      "x0": 49.0,
+      "y0": 858.0,
+      "x1": 185.0,
+      "y1": 881.0,
+      "confidence": 0.9708
+    },
+    {
+      "text": "00.669",
+      "x0": 556.0,
+      "y0": 852.0,
+      "x1": 641.0,
+      "y1": 878.0,
+      "confidence": 0.9033
+    },
+    {
+      "text": "Items:2",
+      "x0": 49.0,
+      "y0": 923.0,
+      "x1": 159.0,
+      "y1": 945.0,
+      "confidence": 0.9781
+    },
+    {
+      "text": "Paid by: CASH",
+      "x0": 194.0,
+      "y0": 921.0,
+      "x1": 373.0,
+      "y1": 946.0,
+      "confidence": 0.9379
+    },
+    {
+      "text": "Check expiry before use",
+      "x0": 192.0,
+      "y0": 954.0,
+      "x1": 504.0,
+      "y1": 978.0,
+      "confidence": 0.9641
+    }
+  ],
+  "width": 700.0,
+  "height": 1144.0
+}

@@ -1,0 +1,218 @@
+{
+  "text": "Neem Tree Polyclinic Dr.M.Qureshi\nMBBS,DM(Endocrinology)\nPolyclinic&Day Care Reg.No.TNMC87555\n52,MGRoad,Chennai-600017Ph:9480426836\nCASHBILL\nNo.OP-14196 Date:22.11.26\nName:FarhanReddy Age/Sex:54/F\nS.No Particulars Amount (Rs.)\nSpecialist consultation 1400/-\nCetirizine 10mg Tab x10 33/-\nTOTAL 1433/-\nReceivedwiththanks:RupeesOneThousandFourHundred ThirtyThree only\nMedicinesasperprescription(attached)\nPAID Qureshi\nSignature\nTimings:9am-1pm,5pm-9pm(Sundayholiday)",
+  "confidence": 0.8617,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "Neem Tree Polyclinic",
+      "x0": 193.0,
+      "y0": 113.0,
+      "x1": 638.0,
+      "y1": 158.0,
+      "confidence": 0.8641
+    },
+    {
+      "text": "Dr.M.Qureshi",
+      "x0": 829.0,
+      "y0": 111.0,
+      "x1": 993.0,
+      "y1": 140.0,
+      "confidence": 0.8807
+    },
+    {
+      "text": "MBBS,DM(Endocrinology)",
+      "x0": 776.0,
+      "y0": 140.0,
+      "x1": 992.0,
+      "y1": 165.0,
+      "confidence": 0.9259
+    },
+    {
+      "text": "Polyclinic&Day Care",
+      "x0": 198.0,
+      "y0": 164.0,
+      "x1": 398.0,
+      "y1": 191.0,
+      "confidence": 0.9042
+    },
+    {
+      "text": "Reg.No.TNMC87555",
+      "x0": 814.0,
+      "y0": 166.0,
+      "x1": 992.0,
+      "y1": 186.0,
+      "confidence": 0.8998
+    },
+    {
+      "text": "52,MGRoad,Chennai-600017Ph:9480426836",
+      "x0": 198.0,
+      "y0": 196.0,
+      "x1": 620.0,
+      "y1": 216.0,
+      "confidence": 0.8911
+    },
+    {
+      "text": "CASHBILL",
+      "x0": 484.0,
+      "y0": 253.0,
+      "x1": 619.0,
+      "y1": 277.0,
+      "confidence": 0.8816
+    },
+    {
+      "text": "No.OP-14196",
+      "x0": 118.0,
+      "y0": 308.0,
+      "x1": 262.0,
+      "y1": 332.0,
+      "confidence": 0.8762
+    },
+    {
+      "text": "Date:22.11.26",
+      "x0": 626.0,
+      "y0": 310.0,
+      "x1": 769.0,
+      "y1": 334.0,
+      "confidence": 0.8999
+    },
+    {
+      "text": "Name:FarhanReddy",
+      "x0": 118.0,
+      "y0": 357.0,
+      "x1": 325.0,
+      "y1": 383.0,
+      "confidence": 0.8473
+    },
+    {
+      "text": "Age/Sex:54/F",
+      "x0": 626.0,
+      "y0": 359.0,
+      "x1": 777.0,
+      "y1": 383.0,
+      "confidence": 0.8682
+    },
+    {
+      "text": "S.No",
+      "x0": 125.0,
+      "y0": 428.0,
+      "x1": 177.0,
+      "y1": 454.0,
+      "confidence": 0.7911
+    },
+    {
+      "text": "Particulars",
+      "x0": 196.0,
+      "y0": 429.0,
+      "x1": 301.0,
+      "y1": 453.0,
+      "confidence": 0.8552
+    },
+    {
+      "text": "Amount (Rs.)",
+      "x0": 807.0,
+      "y0": 427.0,
+      "x1": 932.0,
+      "y1": 454.0,
+      "confidence": 0.8696
+    },
+    {
+      "text": "Specialist consultation",
+      "x0": 196.0,
+      "y0": 469.0,
+      "x1": 402.0,
+      "y1": 497.0,
+      "confidence": 0.8614
+    },
+    {
+      "text": "1400/-",
+      "x0": 902.0,
+      "y0": 471.0,
+      "x1": 962.0,
+      "y1": 496.0,
+      "confidence": 0.8341
+    },
+    {
+      "text": "Cetirizine 10mg Tab x10",
+      "x0": 198.0,
+      "y0": 517.0,
+      "x1": 423.0,
+      "y1": 540.0,
+      "confidence": 0.8631
+    },
+    {
+      "text": "33/-",
+      "x0": 921.0,
+      "y0": 514.0,
+      "x1": 962.0,
+      "y1": 540.0,
+      "confidence": 0.7788
+    },
+    {
+      "text": "TOTAL",
+      "x0": 704.0,
+      "y0": 693.0,
+      "x1": 776.0,
+      "y1": 719.0,
+      "confidence": 0.751
+    },
+    {
+      "text": "1433/-",
+      "x0": 891.0,
+      "y0": 693.0,
+      "x1": 956.0,
+      "y1": 718.0,
+      "confidence": 0.7828
+    },
+    {
+      "text": "Receivedwiththanks:RupeesOneThousandFourHundred ThirtyThree only",
+      "x0": 125.0,
+      "y0": 756.0,
+      "x1": 790.0,
+      "y1": 776.0,
+      "confidence": 0.8984
+    },
+    {
+      "text": "Medicinesasperprescription(attached)",
+      "x0": 126.0,
+      "y0": 808.0,
+      "x1": 452.0,
+      "y1": 828.0,
+      "confidence": 0.9532
+    },
+    {
+      "text": "PAID",
+      "x0": 481.0,
+      "y0": 877.0,
+      "x1": 557.0,
+      "y1": 928.0,
+      "confidence": 0.7685
+    },
+    {
+      "text": "Qureshi",
+      "x0": 687.0,
+      "y0": 888.0,
+      "x1": 816.0,
+      "y1": 919.0,
+      "confidence": 0.8369
+    },
+    {
+      "text": "Signature",
+      "x0": 747.0,
+      "y0": 932.0,
+      "x1": 823.0,
+      "y1": 953.0,
+      "confidence": 0.8927
+    },
+    {
+      "text": "Timings:9am-1pm,5pm-9pm(Sundayholiday)",
+      "x0": 360.0,
+      "y0": 1045.0,
+      "x1": 725.0,
+      "y1": 1067.0,
+      "confidence": 0.9281
+    }
+  ],
+  "width": 1100.0,
+  "height": 1161.0
+}

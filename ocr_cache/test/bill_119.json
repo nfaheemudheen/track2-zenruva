@@ -1,0 +1,314 @@
+{
+  "text": "101,MGRoad,Hyderabad\nGreenLeaf Diagnostics Ph:044-80842961\nBlood tests|X-ray|ECG GSTIN:36LBRTT3487B1Z2\nINVOICE\nInvoice No ：INV/26-27/05609 InvoiceDate ：6/9/2026\nPatient :Meeralyer Age/Gender ：34/F\nReferredby ：Dr.A.Kulkarni SampleID :S651806\nCode Test/ Service Amount(Rs.)\n170.00\nT562 Urineroutine\n330.00\nT175 Complete blood count(CBC)\nGrossamount 500.00\nDiscount 0.00\nNet payable 500.00\nAmountinwords:RupeesFiveHundredonly\nPayment:Card |Reports:online within 24hours\no~\nAuthorised signatory\nThisis a computer-generated invoice.",
+  "confidence": 0.9625,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "101,MGRoad,Hyderabad",
+      "x0": 791.0,
+      "y0": 79.0,
+      "x1": 1014.0,
+      "y1": 105.0,
+      "confidence": 0.8481
+    },
+    {
+      "text": "GreenLeaf Diagnostics",
+      "x0": 94.0,
+      "y0": 88.0,
+      "x1": 618.0,
+      "y1": 150.0,
+      "confidence": 0.9641
+    },
+    {
+      "text": "Ph:044-80842961",
+      "x0": 857.0,
+      "y0": 104.0,
+      "x1": 1014.0,
+      "y1": 132.0,
+      "confidence": 0.9838
+    },
+    {
+      "text": "GSTIN:36LBRTT3487B1Z2",
+      "x0": 781.0,
+      "y0": 133.0,
+      "x1": 1014.0,
+      "y1": 162.0,
+      "confidence": 0.977
+    },
+    {
+      "text": "Blood tests|X-ray|ECG",
+      "x0": 94.0,
+      "y0": 145.0,
+      "x1": 343.0,
+      "y1": 180.0,
+      "confidence": 0.9382
+    },
+    {
+      "text": "INVOICE",
+      "x0": 95.0,
+      "y0": 234.0,
+      "x1": 220.0,
+      "y1": 266.0,
+      "confidence": 0.9914
+    },
+    {
+      "text": "InvoiceDate",
+      "x0": 570.0,
+      "y0": 273.0,
+      "x1": 689.0,
+      "y1": 303.0,
+      "confidence": 0.9872
+    },
+    {
+      "text": "：6/9/2026",
+      "x0": 726.0,
+      "y0": 271.0,
+      "x1": 824.0,
+      "y1": 297.0,
+      "confidence": 0.9584
+    },
+    {
+      "text": "Invoice No",
+      "x0": 98.0,
+      "y0": 285.0,
+      "x1": 199.0,
+      "y1": 311.0,
+      "confidence": 0.9448
+    },
+    {
+      "text": "：INV/26-27/05609",
+      "x0": 253.0,
+      "y0": 278.0,
+      "x1": 425.0,
+      "y1": 309.0,
+      "confidence": 0.957
+    },
+    {
+      "text": ":Meeralyer",
+      "x0": 256.0,
+      "y0": 319.0,
+      "x1": 374.0,
+      "y1": 346.0,
+      "confidence": 0.9549
+    },
+    {
+      "text": "Age/Gender",
+      "x0": 572.0,
+      "y0": 310.0,
+      "x1": 698.0,
+      "y1": 340.0,
+      "confidence": 0.994
+    },
+    {
+      "text": "：34/F",
+      "x0": 726.0,
+      "y0": 308.0,
+      "x1": 799.0,
+      "y1": 335.0,
+      "confidence": 0.838
+    },
+    {
+      "text": "Patient",
+      "x0": 99.0,
+      "y0": 324.0,
+      "x1": 169.0,
+      "y1": 349.0,
+      "confidence": 0.9358
+    },
+    {
+      "text": "：Dr.A.Kulkarni",
+      "x0": 257.0,
+      "y0": 355.0,
+      "x1": 413.0,
+      "y1": 383.0,
+      "confidence": 0.9411
+    },
+    {
+      "text": "SampleID",
+      "x0": 572.0,
+      "y0": 348.0,
+      "x1": 672.0,
+      "y1": 379.0,
+      "confidence": 0.987
+    },
+    {
+      "text": ":S651806",
+      "x0": 726.0,
+      "y0": 346.0,
+      "x1": 825.0,
+      "y1": 373.0,
+      "confidence": 0.9524
+    },
+    {
+      "text": "Referredby",
+      "x0": 100.0,
+      "y0": 358.0,
+      "x1": 209.0,
+      "y1": 387.0,
+      "confidence": 0.99
+    },
+    {
+      "text": "Amount(Rs.)",
+      "x0": 877.0,
+      "y0": 417.0,
+      "x1": 1003.0,
+      "y1": 443.0,
+      "confidence": 0.9774
+    },
+    {
+      "text": "Code",
+      "x0": 113.0,
+      "y0": 436.0,
+      "x1": 169.0,
+      "y1": 461.0,
+      "confidence": 0.9899
+    },
+    {
+      "text": "Test/ Service",
+      "x0": 235.0,
+      "y0": 430.0,
+      "x1": 368.0,
+      "y1": 458.0,
+      "confidence": 0.9535
+    },
+    {
+      "text": "170.00",
+      "x0": 939.0,
+      "y0": 461.0,
+      "x1": 1006.0,
+      "y1": 486.0,
+      "confidence": 0.9993
+    },
+    {
+      "text": "T562",
+      "x0": 113.0,
+      "y0": 481.0,
+      "x1": 165.0,
+      "y1": 505.0,
+      "confidence": 0.9964
+    },
+    {
+      "text": "Urineroutine",
+      "x0": 236.0,
+      "y0": 477.0,
+      "x1": 357.0,
+      "y1": 503.0,
+      "confidence": 0.9939
+    },
+    {
+      "text": "330.00",
+      "x0": 939.0,
+      "y0": 505.0,
+      "x1": 1006.0,
+      "y1": 532.0,
+      "confidence": 0.9983
+    },
+    {
+      "text": "T175",
+      "x0": 114.0,
+      "y0": 527.0,
+      "x1": 168.0,
+      "y1": 552.0,
+      "confidence": 0.998
+    },
+    {
+      "text": "Complete blood count(CBC)",
+      "x0": 240.0,
+      "y0": 518.0,
+      "x1": 495.0,
+      "y1": 550.0,
+      "confidence": 0.9539
+    },
+    {
+      "text": "Grossamount",
+      "x0": 639.0,
+      "y0": 562.0,
+      "x1": 780.0,
+      "y1": 592.0,
+      "confidence": 0.9961
+    },
+    {
+      "text": "500.00",
+      "x0": 935.0,
+      "y0": 559.0,
+      "x1": 1005.0,
+      "y1": 583.0,
+      "confidence": 0.9978
+    },
+    {
+      "text": "Discount",
+      "x0": 690.0,
+      "y0": 600.0,
+      "x1": 780.0,
+      "y1": 627.0,
+      "confidence": 0.9945
+    },
+    {
+      "text": "0.00",
+      "x0": 956.0,
+      "y0": 594.0,
+      "x1": 1006.0,
+      "y1": 620.0,
+      "confidence": 0.9993
+    },
+    {
+      "text": "Net payable",
+      "x0": 652.0,
+      "y0": 633.0,
+      "x1": 779.0,
+      "y1": 667.0,
+      "confidence": 0.9579
+    },
+    {
+      "text": "500.00",
+      "x0": 935.0,
+      "y0": 632.0,
+      "x1": 1005.0,
+      "y1": 656.0,
+      "confidence": 0.9988
+    },
+    {
+      "text": "Amountinwords:RupeesFiveHundredonly",
+      "x0": 115.0,
+      "y0": 695.0,
+      "x1": 490.0,
+      "y1": 729.0,
+      "confidence": 0.9915
+    },
+    {
+      "text": "Payment:Card |Reports:online within 24hours",
+      "x0": 115.0,
+      "y0": 727.0,
+      "x1": 522.0,
+      "y1": 763.0,
+      "confidence": 0.9468
+    },
+    {
+      "text": "o~",
+      "x0": 845.0,
+      "y0": 855.0,
+      "x1": 898.0,
+      "y1": 882.0,
+      "confidence": 0.7411
+    },
+    {
+      "text": "Authorised signatory",
+      "x0": 837.0,
+      "y0": 901.0,
+      "x1": 1003.0,
+      "y1": 929.0,
+      "confidence": 0.9782
+    },
+    {
+      "text": "Thisis a computer-generated invoice.",
+      "x0": 434.0,
+      "y0": 972.0,
+      "x1": 704.0,
+      "y1": 1002.0,
+      "confidence": 0.9694
+    }
+  ],
+  "width": 1100.0,
+  "height": 1072.0
+}

@@ -1,0 +1,298 @@
+{
+  "text": "29,Nehru NagarMain Road,Hyderabad\nsilverlineLabs Ph:9433689834\nPathology&Imaging GSTIN:36ZDMZT6923J1Z1\nINVOICE\nInvoice No :INV/26-27/09319 InvoiceDate : 21-02-2027\nPatient : Meera Fernandes Age/ Gender :39/M\nReferred by : Self Sample ID : S784389\nCode TestIService Amount(Rs.)\nT108 VitaminD (25-OH) 1,120.00\nGross amount 1,120.00\nDiscount 0.00\nNet payable 2,120.00\nAmount in words:Rupees Two Thousand One HundredTwenty only\nPayment:Cash 1Reports:onlinewithin24hours\nPAID R.Rao\nAuthorised signatory\nThis isa computer-generated invoice.",
+  "confidence": 0.8453,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "29,Nehru NagarMain Road,Hyderabad",
+      "x0": 656.0,
+      "y0": 81.0,
+      "x1": 985.0,
+      "y1": 110.0,
+      "confidence": 0.8875
+    },
+    {
+      "text": "silverlineLabs",
+      "x0": 94.0,
+      "y0": 94.0,
+      "x1": 414.0,
+      "y1": 141.0,
+      "confidence": 0.8732
+    },
+    {
+      "text": "Ph:9433689834",
+      "x0": 849.0,
+      "y0": 111.0,
+      "x1": 985.0,
+      "y1": 131.0,
+      "confidence": 0.9113
+    },
+    {
+      "text": "Pathology&Imaging",
+      "x0": 97.0,
+      "y0": 147.0,
+      "x1": 301.0,
+      "y1": 174.0,
+      "confidence": 0.8787
+    },
+    {
+      "text": "GSTIN:36ZDMZT6923J1Z1",
+      "x0": 756.0,
+      "y0": 135.0,
+      "x1": 985.0,
+      "y1": 159.0,
+      "confidence": 0.9322
+    },
+    {
+      "text": "INVOICE",
+      "x0": 99.0,
+      "y0": 226.0,
+      "x1": 216.0,
+      "y1": 257.0,
+      "confidence": 0.8675
+    },
+    {
+      "text": "InvoiceDate",
+      "x0": 555.0,
+      "y0": 270.0,
+      "x1": 669.0,
+      "y1": 293.0,
+      "confidence": 0.8897
+    },
+    {
+      "text": ":INV/26-27/09319",
+      "x0": 251.0,
+      "y0": 270.0,
+      "x1": 414.0,
+      "y1": 297.0,
+      "confidence": 0.8751
+    },
+    {
+      "text": "Invoice No",
+      "x0": 102.0,
+      "y0": 275.0,
+      "x1": 196.0,
+      "y1": 299.0,
+      "confidence": 0.8593
+    },
+    {
+      "text": ": 21-02-2027",
+      "x0": 706.0,
+      "y0": 264.0,
+      "x1": 823.0,
+      "y1": 292.0,
+      "confidence": 0.8358
+    },
+    {
+      "text": "Age/ Gender",
+      "x0": 557.0,
+      "y0": 303.0,
+      "x1": 677.0,
+      "y1": 331.0,
+      "confidence": 0.8615
+    },
+    {
+      "text": ": Meera Fernandes",
+      "x0": 253.0,
+      "y0": 308.0,
+      "x1": 427.0,
+      "y1": 333.0,
+      "confidence": 0.7832
+    },
+    {
+      "text": "Patient",
+      "x0": 102.0,
+      "y0": 311.0,
+      "x1": 170.0,
+      "y1": 335.0,
+      "confidence": 0.8352
+    },
+    {
+      "text": ":39/M",
+      "x0": 706.0,
+      "y0": 302.0,
+      "x1": 781.0,
+      "y1": 326.0,
+      "confidence": 0.8217
+    },
+    {
+      "text": "Sample ID",
+      "x0": 558.0,
+      "y0": 340.0,
+      "x1": 654.0,
+      "y1": 367.0,
+      "confidence": 0.7512
+    },
+    {
+      "text": ": Self",
+      "x0": 253.0,
+      "y0": 345.0,
+      "x1": 310.0,
+      "y1": 370.0,
+      "confidence": 0.7875
+    },
+    {
+      "text": "Referred by",
+      "x0": 105.0,
+      "y0": 347.0,
+      "x1": 208.0,
+      "y1": 371.0,
+      "confidence": 0.8774
+    },
+    {
+      "text": ": S784389",
+      "x0": 709.0,
+      "y0": 337.0,
+      "x1": 805.0,
+      "y1": 364.0,
+      "confidence": 0.8652
+    },
+    {
+      "text": "Code",
+      "x0": 115.0,
+      "y0": 414.0,
+      "x1": 171.0,
+      "y1": 442.0,
+      "confidence": 0.7873
+    },
+    {
+      "text": "TestIService",
+      "x0": 238.0,
+      "y0": 418.0,
+      "x1": 361.0,
+      "y1": 438.0,
+      "confidence": 0.8475
+    },
+    {
+      "text": "Amount(Rs.)",
+      "x0": 859.0,
+      "y0": 410.0,
+      "x1": 984.0,
+      "y1": 434.0,
+      "confidence": 0.8414
+    },
+    {
+      "text": "VitaminD (25-OH)",
+      "x0": 238.0,
+      "y0": 459.0,
+      "x1": 396.0,
+      "y1": 483.0,
+      "confidence": 0.8715
+    },
+    {
+      "text": "T108",
+      "x0": 117.0,
+      "y0": 461.0,
+      "x1": 168.0,
+      "y1": 483.0,
+      "confidence": 0.7929
+    },
+    {
+      "text": "1,120.00",
+      "x0": 906.0,
+      "y0": 453.0,
+      "x1": 988.0,
+      "y1": 477.0,
+      "confidence": 0.8478
+    },
+    {
+      "text": "Gross amount",
+      "x0": 627.0,
+      "y0": 506.0,
+      "x1": 763.0,
+      "y1": 529.0,
+      "confidence": 0.8535
+    },
+    {
+      "text": "1,120.00",
+      "x0": 901.0,
+      "y0": 501.0,
+      "x1": 990.0,
+      "y1": 528.0,
+      "confidence": 0.7856
+    },
+    {
+      "text": "Discount",
+      "x0": 677.0,
+      "y0": 541.0,
+      "x1": 765.0,
+      "y1": 565.0,
+      "confidence": 0.8105
+    },
+    {
+      "text": "0.00",
+      "x0": 942.0,
+      "y0": 538.0,
+      "x1": 990.0,
+      "y1": 563.0,
+      "confidence": 0.7979
+    },
+    {
+      "text": "Net payable",
+      "x0": 642.0,
+      "y0": 576.0,
+      "x1": 764.0,
+      "y1": 603.0,
+      "confidence": 0.8896
+    },
+    {
+      "text": "2,120.00",
+      "x0": 903.0,
+      "y0": 573.0,
+      "x1": 991.0,
+      "y1": 600.0,
+      "confidence": 0.7587
+    },
+    {
+      "text": "Amount in words:Rupees Two Thousand One HundredTwenty only",
+      "x0": 119.0,
+      "y0": 628.0,
+      "x1": 669.0,
+      "y1": 654.0,
+      "confidence": 0.8841
+    },
+    {
+      "text": "Payment:Cash 1Reports:onlinewithin24hours",
+      "x0": 120.0,
+      "y0": 661.0,
+      "x1": 518.0,
+      "y1": 686.0,
+      "confidence": 0.8957
+    },
+    {
+      "text": "R.Rao",
+      "x0": 791.0,
+      "y0": 783.0,
+      "x1": 890.0,
+      "y1": 818.0,
+      "confidence": 0.8286
+    },
+    {
+      "text": "PAID",
+      "x0": 575.0,
+      "y0": 788.0,
+      "x1": 644.0,
+      "y1": 821.0,
+      "confidence": 0.7764
+    },
+    {
+      "text": "Authorised signatory",
+      "x0": 832.0,
+      "y0": 841.0,
+      "x1": 998.0,
+      "y1": 868.0,
+      "confidence": 0.8868
+    },
+    {
+      "text": "This isa computer-generated invoice.",
+      "x0": 432.0,
+      "y0": 907.0,
+      "x1": 700.0,
+      "y1": 928.0,
+      "confidence": 0.8834
+    }
+  ],
+  "width": 1100.0,
+  "height": 994.0
+}

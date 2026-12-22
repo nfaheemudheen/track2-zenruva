@@ -1,0 +1,186 @@
+{
+  "text": "Dr.A.Kulkarni\nKaveri Medical Centre MBBS,DNB (FamilyMedicine)\nOPD|Laboratory|Pharmacy Reg.No.KAMC45549\n112,TempleStreet,Bengaluru-560038Ph:9437628313\nOPDBILL\nNo.3832 Date:6/10/2026\nName:Suresh Rao Age/Sex: 46 / F\nS.No Particulars Amount(Rs.)\nConsultation fee 840/-\nTOTAL -/0h8\nReceived with thanks: Rupees Eight Hundred Forty only\nKulkarni\nSignature\nPleasebringthisbill onyournextvisit",
+  "confidence": 0.8422,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "Dr.A.Kulkarni",
+      "x0": 728.0,
+      "y0": 110.0,
+      "x1": 874.0,
+      "y1": 135.0,
+      "confidence": 0.8677
+    },
+    {
+      "text": "Kaveri Medical Centre",
+      "x0": 183.0,
+      "y0": 120.0,
+      "x1": 583.0,
+      "y1": 161.0,
+      "confidence": 0.8525
+    },
+    {
+      "text": "MBBS,DNB (FamilyMedicine)",
+      "x0": 662.0,
+      "y0": 136.0,
+      "x1": 874.0,
+      "y1": 159.0,
+      "confidence": 0.891
+    },
+    {
+      "text": "Reg.No.KAMC45549",
+      "x0": 716.0,
+      "y0": 156.0,
+      "x1": 876.0,
+      "y1": 180.0,
+      "confidence": 0.9142
+    },
+    {
+      "text": "OPD|Laboratory|Pharmacy",
+      "x0": 185.0,
+      "y0": 169.0,
+      "x1": 416.0,
+      "y1": 192.0,
+      "confidence": 0.87
+    },
+    {
+      "text": "112,TempleStreet,Bengaluru-560038Ph:9437628313",
+      "x0": 184.0,
+      "y0": 189.0,
+      "x1": 601.0,
+      "y1": 217.0,
+      "confidence": 0.8983
+    },
+    {
+      "text": "OPDBILL",
+      "x0": 438.0,
+      "y0": 240.0,
+      "x1": 545.0,
+      "y1": 267.0,
+      "confidence": 0.8186
+    },
+    {
+      "text": "No.3832",
+      "x0": 117.0,
+      "y0": 294.0,
+      "x1": 222.0,
+      "y1": 323.0,
+      "confidence": 0.7853
+    },
+    {
+      "text": "Date:6/10/2026",
+      "x0": 557.0,
+      "y0": 286.0,
+      "x1": 723.0,
+      "y1": 315.0,
+      "confidence": 0.8752
+    },
+    {
+      "text": "Name:Suresh Rao",
+      "x0": 119.0,
+      "y0": 337.0,
+      "x1": 298.0,
+      "y1": 363.0,
+      "confidence": 0.8835
+    },
+    {
+      "text": "Age/Sex: 46 / F",
+      "x0": 558.0,
+      "y0": 329.0,
+      "x1": 721.0,
+      "y1": 358.0,
+      "confidence": 0.802
+    },
+    {
+      "text": "S.No",
+      "x0": 126.0,
+      "y0": 403.0,
+      "x1": 171.0,
+      "y1": 425.0,
+      "confidence": 0.7068
+    },
+    {
+      "text": "Particulars",
+      "x0": 189.0,
+      "y0": 403.0,
+      "x1": 279.0,
+      "y1": 423.0,
+      "confidence": 0.8749
+    },
+    {
+      "text": "Amount(Rs.)",
+      "x0": 724.0,
+      "y0": 394.0,
+      "x1": 837.0,
+      "y1": 417.0,
+      "confidence": 0.891
+    },
+    {
+      "text": "Consultation fee",
+      "x0": 189.0,
+      "y0": 435.0,
+      "x1": 352.0,
+      "y1": 465.0,
+      "confidence": 0.9075
+    },
+    {
+      "text": "840/-",
+      "x0": 802.0,
+      "y0": 429.0,
+      "x1": 866.0,
+      "y1": 457.0,
+      "confidence": 0.7429
+    },
+    {
+      "text": "TOTAL",
+      "x0": 639.0,
+      "y0": 635.0,
+      "x1": 709.0,
+      "y1": 659.0,
+      "confidence": 0.7853
+    },
+    {
+      "text": "-/0h8",
+      "x0": 796.0,
+      "y0": 631.0,
+      "x1": 869.0,
+      "y1": 662.0,
+      "confidence": 0.6735
+    },
+    {
+      "text": "Received with thanks: Rupees Eight Hundred Forty only",
+      "x0": 128.0,
+      "y0": 694.0,
+      "x1": 593.0,
+      "y1": 721.0,
+      "confidence": 0.897
+    },
+    {
+      "text": "Kulkarni",
+      "x0": 631.0,
+      "y0": 816.0,
+      "x1": 761.0,
+      "y1": 846.0,
+      "confidence": 0.7969
+    },
+    {
+      "text": "Signature",
+      "x0": 690.0,
+      "y0": 858.0,
+      "x1": 760.0,
+      "y1": 878.0,
+      "confidence": 0.8876
+    },
+    {
+      "text": "Pleasebringthisbill onyournextvisit",
+      "x0": 389.0,
+      "y0": 967.0,
+      "x1": 631.0,
+      "y1": 984.0,
+      "confidence": 0.9061
+    }
+  ],
+  "width": 1000.0,
+  "height": 1082.0
+}

@@ -1,0 +1,194 @@
+{
+  "text": "Dr.A.Kulkarni\nNeem TreePolyclinic MBBS,DNB(FamilyMedicine)\nPolyclinic&DayCare Reg.No.KAMC81983\n62,AnnaSalai,Bengaluru-560038|Ph:9412965113\nCASH BILL\nNo.OP-81921 Date:22.10.26\nName:Vikram Thomas Age/Sex:36/F\nS.No Particulars Amount (Rs.)\n1 Specialist consultation 1,470\nTOTAL 1,470\nReceived with thanks:Rupees One Thousand Four Hundred Seventy only\nKulkarni\nSignature\nTimings:9am-1pm,5pm-9pm(Sundayholiday)",
+  "confidence": 0.9772,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "Neem TreePolyclinic",
+      "x0": 203.0,
+      "y0": 125.0,
+      "x1": 678.0,
+      "y1": 167.0,
+      "confidence": 0.9709
+    },
+    {
+      "text": "Dr.A.Kulkarni",
+      "x0": 895.0,
+      "y0": 117.0,
+      "x1": 1084.0,
+      "y1": 143.0,
+      "confidence": 0.9823
+    },
+    {
+      "text": "MBBS,DNB(FamilyMedicine)",
+      "x0": 809.0,
+      "y0": 150.0,
+      "x1": 1084.0,
+      "y1": 173.0,
+      "confidence": 0.957
+    },
+    {
+      "text": "Polyclinic&DayCare",
+      "x0": 205.0,
+      "y0": 179.0,
+      "x1": 419.0,
+      "y1": 205.0,
+      "confidence": 0.964
+    },
+    {
+      "text": "Reg.No.KAMC81983",
+      "x0": 878.0,
+      "y0": 177.0,
+      "x1": 1086.0,
+      "y1": 200.0,
+      "confidence": 0.9892
+    },
+    {
+      "text": "62,AnnaSalai,Bengaluru-560038|Ph:9412965113",
+      "x0": 201.0,
+      "y0": 209.0,
+      "x1": 687.0,
+      "y1": 235.0,
+      "confidence": 0.9469
+    },
+    {
+      "text": "CASH BILL",
+      "x0": 508.0,
+      "y0": 274.0,
+      "x1": 661.0,
+      "y1": 306.0,
+      "confidence": 0.9418
+    },
+    {
+      "text": "No.OP-81921",
+      "x0": 118.0,
+      "y0": 336.0,
+      "x1": 268.0,
+      "y1": 360.0,
+      "confidence": 0.986
+    },
+    {
+      "text": "Date:22.10.26",
+      "x0": 668.0,
+      "y0": 339.0,
+      "x1": 834.0,
+      "y1": 368.0,
+      "confidence": 0.9916
+    },
+    {
+      "text": "Name:Vikram Thomas",
+      "x0": 116.0,
+      "y0": 387.0,
+      "x1": 352.0,
+      "y1": 418.0,
+      "confidence": 0.9795
+    },
+    {
+      "text": "Age/Sex:36/F",
+      "x0": 671.0,
+      "y0": 396.0,
+      "x1": 841.0,
+      "y1": 422.0,
+      "confidence": 0.9867
+    },
+    {
+      "text": "S.No",
+      "x0": 123.0,
+      "y0": 467.0,
+      "x1": 179.0,
+      "y1": 493.0,
+      "confidence": 0.9753
+    },
+    {
+      "text": "Particulars",
+      "x0": 196.0,
+      "y0": 467.0,
+      "x1": 312.0,
+      "y1": 496.0,
+      "confidence": 0.9882
+    },
+    {
+      "text": "Amount (Rs.)",
+      "x0": 877.0,
+      "y0": 478.0,
+      "x1": 1028.0,
+      "y1": 511.0,
+      "confidence": 0.963
+    },
+    {
+      "text": "1",
+      "x0": 136.0,
+      "y0": 519.0,
+      "x1": 149.0,
+      "y1": 536.0,
+      "confidence": 0.9959
+    },
+    {
+      "text": "Specialist consultation",
+      "x0": 199.0,
+      "y0": 516.0,
+      "x1": 420.0,
+      "y1": 544.0,
+      "confidence": 0.9763
+    },
+    {
+      "text": "1,470",
+      "x0": 999.0,
+      "y0": 530.0,
+      "x1": 1066.0,
+      "y1": 559.0,
+      "confidence": 0.9912
+    },
+    {
+      "text": "TOTAL",
+      "x0": 761.0,
+      "y0": 786.0,
+      "x1": 853.0,
+      "y1": 820.0,
+      "confidence": 0.9901
+    },
+    {
+      "text": "1,470",
+      "x0": 995.0,
+      "y0": 797.0,
+      "x1": 1066.0,
+      "y1": 826.0,
+      "confidence": 0.9931
+    },
+    {
+      "text": "Received with thanks:Rupees One Thousand Four Hundred Seventy only",
+      "x0": 116.0,
+      "y0": 832.0,
+      "x1": 833.0,
+      "y1": 893.0,
+      "confidence": 0.9756
+    },
+    {
+      "text": "Kulkarni",
+      "x0": 748.0,
+      "y0": 1017.0,
+      "x1": 922.0,
+      "y1": 1076.0,
+      "confidence": 0.9836
+    },
+    {
+      "text": "Signature",
+      "x0": 821.0,
+      "y0": 1077.0,
+      "x1": 914.0,
+      "y1": 1108.0,
+      "confidence": 0.9867
+    },
+    {
+      "text": "Timings:9am-1pm,5pm-9pm(Sundayholiday)",
+      "x0": 374.0,
+      "y0": 1191.0,
+      "x1": 799.0,
+      "y1": 1243.0,
+      "confidence": 0.9601
+    }
+  ],
+  "width": 1200.0,
+  "height": 1361.0
+}

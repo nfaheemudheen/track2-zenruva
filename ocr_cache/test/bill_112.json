@@ -1,0 +1,338 @@
+{
+  "text": "Silverline Labs\nPathology&Imaging 176.MGRoad,Kochi\nPh:9826879783\nGSTIN:32AJGPB4493A1Z2\nINVOICE\nInvoiceNo :INV/26-27/09933\nPatient :DivyaThomas InvoiceDate ：27/8/2026\nReferredby :Dr.P.George Age/Gender :48/M\nSampleID ：S949760\nCode Test/Service\nT672 X-raychestPAview Amount(Rs.)\nT431 ECG 430.00\nT981 Thyroidprofile（T3,T4,TSH) 210.00\n800.00\nGrossamount 1,440.00\nDiscount 0.00\nAmount inwords:RupeesOneThousandFourHundredForty only Netpayable 1,440.00\nPayment:Cash|Reports:online within24hours\nPAID\nAuthorisedsignatory\nThis isa computer-generated invoice.",
+  "confidence": 0.9742,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "Silverline Labs",
+      "x0": 136.0,
+      "y0": 88.0,
+      "x1": 419.0,
+      "y1": 152.0,
+      "confidence": 0.9509
+    },
+    {
+      "text": "Pathology&Imaging",
+      "x0": 134.0,
+      "y0": 129.0,
+      "x1": 318.0,
+      "y1": 173.0,
+      "confidence": 0.9633
+    },
+    {
+      "text": "176.MGRoad,Kochi",
+      "x0": 749.0,
+      "y0": 136.0,
+      "x1": 901.0,
+      "y1": 172.0,
+      "confidence": 0.8928
+    },
+    {
+      "text": "Ph:9826879783",
+      "x0": 780.0,
+      "y0": 162.0,
+      "x1": 899.0,
+      "y1": 195.0,
+      "confidence": 0.9691
+    },
+    {
+      "text": "GSTIN:32AJGPB4493A1Z2",
+      "x0": 701.0,
+      "y0": 180.0,
+      "x1": 896.0,
+      "y1": 216.0,
+      "confidence": 0.9808
+    },
+    {
+      "text": "INVOICE",
+      "x0": 129.0,
+      "y0": 201.0,
+      "x1": 236.0,
+      "y1": 237.0,
+      "confidence": 0.9966
+    },
+    {
+      "text": "InvoiceNo",
+      "x0": 127.0,
+      "y0": 242.0,
+      "x1": 216.0,
+      "y1": 272.0,
+      "confidence": 0.9832
+    },
+    {
+      "text": ":INV/26-27/09933",
+      "x0": 257.0,
+      "y0": 252.0,
+      "x1": 404.0,
+      "y1": 287.0,
+      "confidence": 0.9617
+    },
+    {
+      "text": "Patient",
+      "x0": 126.0,
+      "y0": 274.0,
+      "x1": 188.0,
+      "y1": 303.0,
+      "confidence": 0.9878
+    },
+    {
+      "text": ":DivyaThomas",
+      "x0": 255.0,
+      "y0": 282.0,
+      "x1": 389.0,
+      "y1": 320.0,
+      "confidence": 0.9608
+    },
+    {
+      "text": "InvoiceDate",
+      "x0": 521.0,
+      "y0": 274.0,
+      "x1": 622.0,
+      "y1": 305.0,
+      "confidence": 0.9888
+    },
+    {
+      "text": "：27/8/2026",
+      "x0": 647.0,
+      "y0": 284.0,
+      "x1": 742.0,
+      "y1": 315.0,
+      "confidence": 0.9577
+    },
+    {
+      "text": "Referredby",
+      "x0": 124.0,
+      "y0": 305.0,
+      "x1": 219.0,
+      "y1": 336.0,
+      "confidence": 0.9863
+    },
+    {
+      "text": ":Dr.P.George",
+      "x0": 254.0,
+      "y0": 314.0,
+      "x1": 376.0,
+      "y1": 350.0,
+      "confidence": 0.9291
+    },
+    {
+      "text": "Age/Gender",
+      "x0": 519.0,
+      "y0": 305.0,
+      "x1": 626.0,
+      "y1": 337.0,
+      "confidence": 0.9897
+    },
+    {
+      "text": ":48/M",
+      "x0": 644.0,
+      "y0": 315.0,
+      "x1": 713.0,
+      "y1": 345.0,
+      "confidence": 0.8832
+    },
+    {
+      "text": "SampleID",
+      "x0": 517.0,
+      "y0": 336.0,
+      "x1": 601.0,
+      "y1": 367.0,
+      "confidence": 0.9862
+    },
+    {
+      "text": "：S949760",
+      "x0": 643.0,
+      "y0": 347.0,
+      "x1": 729.0,
+      "y1": 376.0,
+      "confidence": 0.9373
+    },
+    {
+      "text": "Code",
+      "x0": 130.0,
+      "y0": 368.0,
+      "x1": 180.0,
+      "y1": 393.0,
+      "confidence": 0.9947
+    },
+    {
+      "text": "Test/Service",
+      "x0": 233.0,
+      "y0": 375.0,
+      "x1": 347.0,
+      "y1": 407.0,
+      "confidence": 0.9934
+    },
+    {
+      "text": "T672",
+      "x0": 127.0,
+      "y0": 404.0,
+      "x1": 174.0,
+      "y1": 430.0,
+      "confidence": 0.9965
+    },
+    {
+      "text": "X-raychestPAview",
+      "x0": 229.0,
+      "y0": 411.0,
+      "x1": 384.0,
+      "y1": 449.0,
+      "confidence": 0.9852
+    },
+    {
+      "text": "Amount(Rs.)",
+      "x0": 761.0,
+      "y0": 416.0,
+      "x1": 872.0,
+      "y1": 450.0,
+      "confidence": 0.9796
+    },
+    {
+      "text": "T431",
+      "x0": 125.0,
+      "y0": 442.0,
+      "x1": 171.0,
+      "y1": 469.0,
+      "confidence": 0.9958
+    },
+    {
+      "text": "ECG",
+      "x0": 226.0,
+      "y0": 449.0,
+      "x1": 274.0,
+      "y1": 478.0,
+      "confidence": 0.9957
+    },
+    {
+      "text": "430.00",
+      "x0": 811.0,
+      "y0": 458.0,
+      "x1": 870.0,
+      "y1": 485.0,
+      "confidence": 0.9969
+    },
+    {
+      "text": "T981",
+      "x0": 123.0,
+      "y0": 480.0,
+      "x1": 169.0,
+      "y1": 507.0,
+      "confidence": 0.9937
+    },
+    {
+      "text": "Thyroidprofile（T3,T4,TSH)",
+      "x0": 228.0,
+      "y0": 487.0,
+      "x1": 441.0,
+      "y1": 529.0,
+      "confidence": 0.939
+    },
+    {
+      "text": "210.00",
+      "x0": 809.0,
+      "y0": 496.0,
+      "x1": 867.0,
+      "y1": 522.0,
+      "confidence": 0.9982
+    },
+    {
+      "text": "800.00",
+      "x0": 805.0,
+      "y0": 532.0,
+      "x1": 865.0,
+      "y1": 560.0,
+      "confidence": 0.999
+    },
+    {
+      "text": "Grossamount",
+      "x0": 556.0,
+      "y0": 556.0,
+      "x1": 675.0,
+      "y1": 589.0,
+      "confidence": 0.9963
+    },
+    {
+      "text": "1,440.00",
+      "x0": 784.0,
+      "y0": 573.0,
+      "x1": 860.0,
+      "y1": 602.0,
+      "confidence": 0.991
+    },
+    {
+      "text": "Discount",
+      "x0": 594.0,
+      "y0": 589.0,
+      "x1": 673.0,
+      "y1": 619.0,
+      "confidence": 0.9943
+    },
+    {
+      "text": "0.00",
+      "x0": 815.0,
+      "y0": 606.0,
+      "x1": 858.0,
+      "y1": 633.0,
+      "confidence": 0.9982
+    },
+    {
+      "text": "Amount inwords:RupeesOneThousandFourHundredForty only",
+      "x0": 110.0,
+      "y0": 626.0,
+      "x1": 575.0,
+      "y1": 684.0,
+      "confidence": 0.9698
+    },
+    {
+      "text": "Netpayable",
+      "x0": 562.0,
+      "y0": 618.0,
+      "x1": 669.0,
+      "y1": 648.0,
+      "confidence": 0.9929
+    },
+    {
+      "text": "1,440.00",
+      "x0": 779.0,
+      "y0": 634.0,
+      "x1": 856.0,
+      "y1": 662.0,
+      "confidence": 0.9911
+    },
+    {
+      "text": "Payment:Cash|Reports:online within24hours",
+      "x0": 109.0,
+      "y0": 655.0,
+      "x1": 453.0,
+      "y1": 703.0,
+      "confidence": 0.9606
+    },
+    {
+      "text": "PAID",
+      "x0": 485.0,
+      "y0": 789.0,
+      "x1": 551.0,
+      "y1": 831.0,
+      "confidence": 0.9892
+    },
+    {
+      "text": "Authorisedsignatory",
+      "x0": 696.0,
+      "y0": 854.0,
+      "x1": 837.0,
+      "y1": 889.0,
+      "confidence": 0.952
+    },
+    {
+      "text": "This isa computer-generated invoice.",
+      "x0": 357.0,
+      "y0": 884.0,
+      "x1": 583.0,
+      "y1": 922.0,
+      "confidence": 0.9325
+    }
+  ],
+  "width": 1000.0,
+  "height": 1016.0
+}

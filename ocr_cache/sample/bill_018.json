@@ -1,0 +1,290 @@
+{
+  "text": "Pulse Diagnostics 88,StationRoad,Hyderabad\nHealthcheck-ups&labtests Ph:9439828709\nGSTIN:36JCUTW4625H1Z5\nINVOICE\nInvoice No :INV/26-27/05049 Invoice Date : 05.02.27\nPatient : Priya Das Age/Gender : 58/F\nReferred by :Dr.A.Kulkarni SampleID :S444257\nCode Test/Service Amount(Rs.)\nT879 X-ray chest PA view 400.00\nGross amount 400.00\nDiscount 0.00\nNet payable 400.00\nAmount in words:Rupees Four Hundred only\nPayment: UPI 1 Reports: online within 24 hours\nJ.Joshi\nAuthorised signatory\nThis is a computer-generated invoice.",
+  "confidence": 0.847,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "Pulse Diagnostics",
+      "x0": 97.0,
+      "y0": 68.0,
+      "x1": 518.0,
+      "y1": 129.0,
+      "confidence": 0.8205
+    },
+    {
+      "text": "88,StationRoad,Hyderabad",
+      "x0": 782.0,
+      "y0": 87.0,
+      "x1": 1018.0,
+      "y1": 113.0,
+      "confidence": 0.9023
+    },
+    {
+      "text": "Healthcheck-ups&labtests",
+      "x0": 98.0,
+      "y0": 120.0,
+      "x1": 399.0,
+      "y1": 154.0,
+      "confidence": 0.9244
+    },
+    {
+      "text": "Ph:9439828709",
+      "x0": 882.0,
+      "y0": 114.0,
+      "x1": 1018.0,
+      "y1": 139.0,
+      "confidence": 0.8977
+    },
+    {
+      "text": "GSTIN:36JCUTW4625H1Z5",
+      "x0": 782.0,
+      "y0": 137.0,
+      "x1": 1018.0,
+      "y1": 164.0,
+      "confidence": 0.9172
+    },
+    {
+      "text": "INVOICE",
+      "x0": 96.0,
+      "y0": 199.0,
+      "x1": 221.0,
+      "y1": 231.0,
+      "confidence": 0.867
+    },
+    {
+      "text": "Invoice No",
+      "x0": 95.0,
+      "y0": 245.0,
+      "x1": 196.0,
+      "y1": 272.0,
+      "confidence": 0.8365
+    },
+    {
+      "text": ":INV/26-27/05049",
+      "x0": 257.0,
+      "y0": 248.0,
+      "x1": 427.0,
+      "y1": 276.0,
+      "confidence": 0.817
+    },
+    {
+      "text": "Invoice Date",
+      "x0": 575.0,
+      "y0": 254.0,
+      "x1": 693.0,
+      "y1": 282.0,
+      "confidence": 0.8408
+    },
+    {
+      "text": ": 05.02.27",
+      "x0": 733.0,
+      "y0": 261.0,
+      "x1": 826.0,
+      "y1": 282.0,
+      "confidence": 0.8686
+    },
+    {
+      "text": "Patient",
+      "x0": 94.0,
+      "y0": 280.0,
+      "x1": 165.0,
+      "y1": 308.0,
+      "confidence": 0.8347
+    },
+    {
+      "text": ": Priya Das",
+      "x0": 254.0,
+      "y0": 283.0,
+      "x1": 367.0,
+      "y1": 314.0,
+      "confidence": 0.8595
+    },
+    {
+      "text": "Age/Gender",
+      "x0": 577.0,
+      "y0": 292.0,
+      "x1": 700.0,
+      "y1": 316.0,
+      "confidence": 0.7912
+    },
+    {
+      "text": ": 58/F",
+      "x0": 727.0,
+      "y0": 293.0,
+      "x1": 801.0,
+      "y1": 320.0,
+      "confidence": 0.7611
+    },
+    {
+      "text": "Referred by",
+      "x0": 94.0,
+      "y0": 316.0,
+      "x1": 206.0,
+      "y1": 346.0,
+      "confidence": 0.8943
+    },
+    {
+      "text": ":Dr.A.Kulkarni",
+      "x0": 256.0,
+      "y0": 321.0,
+      "x1": 411.0,
+      "y1": 346.0,
+      "confidence": 0.866
+    },
+    {
+      "text": "SampleID",
+      "x0": 576.0,
+      "y0": 327.0,
+      "x1": 672.0,
+      "y1": 351.0,
+      "confidence": 0.8412
+    },
+    {
+      "text": ":S444257",
+      "x0": 732.0,
+      "y0": 331.0,
+      "x1": 826.0,
+      "y1": 352.0,
+      "confidence": 0.8041
+    },
+    {
+      "text": "Code",
+      "x0": 101.0,
+      "y0": 387.0,
+      "x1": 160.0,
+      "y1": 414.0,
+      "confidence": 0.7891
+    },
+    {
+      "text": "Test/Service",
+      "x0": 229.0,
+      "y0": 391.0,
+      "x1": 363.0,
+      "y1": 416.0,
+      "confidence": 0.8652
+    },
+    {
+      "text": "Amount(Rs.)",
+      "x0": 878.0,
+      "y0": 399.0,
+      "x1": 1003.0,
+      "y1": 427.0,
+      "confidence": 0.8423
+    },
+    {
+      "text": "T879",
+      "x0": 100.0,
+      "y0": 431.0,
+      "x1": 153.0,
+      "y1": 456.0,
+      "confidence": 0.7799
+    },
+    {
+      "text": "X-ray chest PA view",
+      "x0": 228.0,
+      "y0": 433.0,
+      "x1": 412.0,
+      "y1": 460.0,
+      "confidence": 0.8834
+    },
+    {
+      "text": "400.00",
+      "x0": 939.0,
+      "y0": 442.0,
+      "x1": 1006.0,
+      "y1": 469.0,
+      "confidence": 0.7937
+    },
+    {
+      "text": "Gross amount",
+      "x0": 637.0,
+      "y0": 487.0,
+      "x1": 776.0,
+      "y1": 513.0,
+      "confidence": 0.8729
+    },
+    {
+      "text": "400.00",
+      "x0": 934.0,
+      "y0": 491.0,
+      "x1": 1005.0,
+      "y1": 518.0,
+      "confidence": 0.8227
+    },
+    {
+      "text": "Discount",
+      "x0": 686.0,
+      "y0": 524.0,
+      "x1": 775.0,
+      "y1": 548.0,
+      "confidence": 0.8872
+    },
+    {
+      "text": "0.00",
+      "x0": 955.0,
+      "y0": 526.0,
+      "x1": 1004.0,
+      "y1": 551.0,
+      "confidence": 0.7966
+    },
+    {
+      "text": "Net payable",
+      "x0": 647.0,
+      "y0": 557.0,
+      "x1": 774.0,
+      "y1": 586.0,
+      "confidence": 0.8792
+    },
+    {
+      "text": "400.00",
+      "x0": 933.0,
+      "y0": 562.0,
+      "x1": 1003.0,
+      "y1": 586.0,
+      "confidence": 0.7837
+    },
+    {
+      "text": "Amount in words:Rupees Four Hundred only",
+      "x0": 90.0,
+      "y0": 603.0,
+      "x1": 481.0,
+      "y1": 631.0,
+      "confidence": 0.8649
+    },
+    {
+      "text": "Payment: UPI 1 Reports: online within 24 hours",
+      "x0": 89.0,
+      "y0": 635.0,
+      "x1": 498.0,
+      "y1": 663.0,
+      "confidence": 0.8636
+    },
+    {
+      "text": "J.Joshi",
+      "x0": 790.0,
+      "y0": 763.0,
+      "x1": 910.0,
+      "y1": 798.0,
+      "confidence": 0.8128
+    },
+    {
+      "text": "Authorised signatory",
+      "x0": 828.0,
+      "y0": 820.0,
+      "x1": 996.0,
+      "y1": 845.0,
+      "confidence": 0.8848
+    },
+    {
+      "text": "This is a computer-generated invoice.",
+      "x0": 409.0,
+      "y0": 882.0,
+      "x1": 688.0,
+      "y1": 904.0,
+      "confidence": 0.8803
+    }
+  ],
+  "width": 1100.0,
+  "height": 958.0
+}

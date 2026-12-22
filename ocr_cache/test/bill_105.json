@@ -1,0 +1,242 @@
+{
+  "text": "Sri Sai Clinic\nDiabetes&ThyroidCare Dr.S.Raman\n147,1st Cross,Indiranagar,Hyderabad-500016|Ph:044-66737591 MBBS,MD(Gen.Medicine) Reg.No.TSMC54265\nOPDBILL\nNo.2567\nName: Divyalyer Date:05.04.26\nAge/Sex:26/M\nS.No Particulars\nSpecialistconsultation Amount (Rs.)\n2 Lipid profile 1420/-\n3 Fasting blood sugar 720/-\n90/-\nTOTAL 31301-\nPAID aman\nSignature\nTimings:9am-1pm,5pm-9pm(Sunday holiday)",
+  "confidence": 0.9599,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "Sri Sai Clinic",
+      "x0": 200.0,
+      "y0": 111.0,
+      "x1": 431.0,
+      "y1": 168.0,
+      "confidence": 0.9695
+    },
+    {
+      "text": "Diabetes&ThyroidCare",
+      "x0": 202.0,
+      "y0": 157.0,
+      "x1": 394.0,
+      "y1": 197.0,
+      "confidence": 0.9927
+    },
+    {
+      "text": "Dr.S.Raman",
+      "x0": 774.0,
+      "y0": 155.0,
+      "x1": 897.0,
+      "y1": 193.0,
+      "confidence": 0.9848
+    },
+    {
+      "text": "147,1st Cross,Indiranagar,Hyderabad-500016|Ph:044-66737591",
+      "x0": 201.0,
+      "y0": 184.0,
+      "x1": 653.0,
+      "y1": 243.0,
+      "confidence": 0.906
+    },
+    {
+      "text": "MBBS,MD(Gen.Medicine)",
+      "x0": 716.0,
+      "y0": 177.0,
+      "x1": 895.0,
+      "y1": 214.0,
+      "confidence": 0.9513
+    },
+    {
+      "text": "Reg.No.TSMC54265",
+      "x0": 752.0,
+      "y0": 202.0,
+      "x1": 894.0,
+      "y1": 234.0,
+      "confidence": 0.9896
+    },
+    {
+      "text": "OPDBILL",
+      "x0": 458.0,
+      "y0": 259.0,
+      "x1": 568.0,
+      "y1": 292.0,
+      "confidence": 0.9977
+    },
+    {
+      "text": "No.2567",
+      "x0": 125.0,
+      "y0": 282.0,
+      "x1": 229.0,
+      "y1": 315.0,
+      "confidence": 0.9897
+    },
+    {
+      "text": "Date:05.04.26",
+      "x0": 573.0,
+      "y0": 314.0,
+      "x1": 727.0,
+      "y1": 353.0,
+      "confidence": 0.9761
+    },
+    {
+      "text": "Name:",
+      "x0": 124.0,
+      "y0": 330.0,
+      "x1": 197.0,
+      "y1": 360.0,
+      "confidence": 0.9661
+    },
+    {
+      "text": "Divyalyer",
+      "x0": 184.0,
+      "y0": 329.0,
+      "x1": 317.0,
+      "y1": 373.0,
+      "confidence": 0.9845
+    },
+    {
+      "text": "Age/Sex:26/M",
+      "x0": 573.0,
+      "y0": 358.0,
+      "x1": 734.0,
+      "y1": 398.0,
+      "confidence": 0.978
+    },
+    {
+      "text": "S.No",
+      "x0": 129.0,
+      "y0": 397.0,
+      "x1": 175.0,
+      "y1": 422.0,
+      "confidence": 0.9836
+    },
+    {
+      "text": "Particulars",
+      "x0": 191.0,
+      "y0": 400.0,
+      "x1": 285.0,
+      "y1": 431.0,
+      "confidence": 0.9558
+    },
+    {
+      "text": "Specialistconsultation",
+      "x0": 193.0,
+      "y0": 436.0,
+      "x1": 474.0,
+      "y1": 483.0,
+      "confidence": 0.9913
+    },
+    {
+      "text": "Amount (Rs.)",
+      "x0": 730.0,
+      "y0": 437.0,
+      "x1": 833.0,
+      "y1": 469.0,
+      "confidence": 0.9493
+    },
+    {
+      "text": "2",
+      "x0": 137.0,
+      "y0": 477.0,
+      "x1": 158.0,
+      "y1": 500.0,
+      "confidence": 0.9933
+    },
+    {
+      "text": "Lipid profile",
+      "x0": 191.0,
+      "y0": 474.0,
+      "x1": 347.0,
+      "y1": 517.0,
+      "confidence": 0.9556
+    },
+    {
+      "text": "1420/-",
+      "x0": 788.0,
+      "y0": 474.0,
+      "x1": 869.0,
+      "y1": 512.0,
+      "confidence": 0.9167
+    },
+    {
+      "text": "3",
+      "x0": 136.0,
+      "y0": 518.0,
+      "x1": 153.0,
+      "y1": 539.0,
+      "confidence": 0.9913
+    },
+    {
+      "text": "Fasting blood sugar",
+      "x0": 189.0,
+      "y0": 516.0,
+      "x1": 424.0,
+      "y1": 566.0,
+      "confidence": 0.9529
+    },
+    {
+      "text": "720/-",
+      "x0": 797.0,
+      "y0": 516.0,
+      "x1": 867.0,
+      "y1": 552.0,
+      "confidence": 0.8884
+    },
+    {
+      "text": "90/-",
+      "x0": 807.0,
+      "y0": 558.0,
+      "x1": 865.0,
+      "y1": 591.0,
+      "confidence": 0.7839
+    },
+    {
+      "text": "TOTAL",
+      "x0": 633.0,
+      "y0": 674.0,
+      "x1": 704.0,
+      "y1": 701.0,
+      "confidence": 0.996
+    },
+    {
+      "text": "31301-",
+      "x0": 777.0,
+      "y0": 672.0,
+      "x1": 860.0,
+      "y1": 716.0,
+      "confidence": 0.9234
+    },
+    {
+      "text": "PAID",
+      "x0": 472.0,
+      "y0": 844.0,
+      "x1": 533.0,
+      "y1": 879.0,
+      "confidence": 0.9894
+    },
+    {
+      "text": "aman",
+      "x0": 634.0,
+      "y0": 857.0,
+      "x1": 733.0,
+      "y1": 896.0,
+      "confidence": 0.9909
+    },
+    {
+      "text": "Signature",
+      "x0": 673.0,
+      "y0": 896.0,
+      "x1": 738.0,
+      "y1": 920.0,
+      "confidence": 0.9401
+    },
+    {
+      "text": "Timings:9am-1pm,5pm-9pm(Sunday holiday)",
+      "x0": 337.0,
+      "y0": 987.0,
+      "x1": 640.0,
+      "y1": 1021.0,
+      "confidence": 0.9481
+    }
+  ],
+  "width": 1000.0,
+  "height": 1124.0
+}

@@ -1,0 +1,250 @@
+{
+  "text": "GREEN CROSS CHEMISTS\n104,Anna Salai,Hyderabad\nPh:9468256435\nGSTIN:36ZVJSY7004G1Z2\nDL No:TS-HYD-960963\nTAX INVOICE\nBill:CS/64633 05.09.26\nTime: 21:02\nPatient: Nisha Khan\nDr: SELF\nItem Qty Batch Exp\nRate Amount\nAmoxicillin 50omg Ca 10 E2290401/28\n13.15 132.00\nGross Amount 132.00\n(GST included: CGST+SGST)\n132.00\nNET AMOUNT\nItems:1 Paid by: CARD\nThank you! Visit again",
+  "confidence": 0.8217,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "GREEN CROSS CHEMISTS",
+      "x0": 179.0,
+      "y0": 65.0,
+      "x1": 571.0,
+      "y1": 96.0,
+      "confidence": 0.8252
+    },
+    {
+      "text": "104,Anna Salai,Hyderabad",
+      "x0": 190.0,
+      "y0": 105.0,
+      "x1": 567.0,
+      "y1": 134.0,
+      "confidence": 0.8501
+    },
+    {
+      "text": "Ph:9468256435",
+      "x0": 278.0,
+      "y0": 138.0,
+      "x1": 483.0,
+      "y1": 164.0,
+      "confidence": 0.8047
+    },
+    {
+      "text": "GSTIN:36ZVJSY7004G1Z2",
+      "x0": 224.0,
+      "y0": 174.0,
+      "x1": 541.0,
+      "y1": 197.0,
+      "confidence": 0.8938
+    },
+    {
+      "text": "DL No:TS-HYD-960963",
+      "x0": 238.0,
+      "y0": 206.0,
+      "x1": 531.0,
+      "y1": 232.0,
+      "confidence": 0.8927
+    },
+    {
+      "text": "TAX INVOICE",
+      "x0": 307.0,
+      "y0": 271.0,
+      "x1": 473.0,
+      "y1": 299.0,
+      "confidence": 0.8697
+    },
+    {
+      "text": "Bill:CS/64633",
+      "x0": 65.0,
+      "y0": 340.0,
+      "x1": 277.0,
+      "y1": 369.0,
+      "confidence": 0.8389
+    },
+    {
+      "text": "05.09.26",
+      "x0": 447.0,
+      "y0": 336.0,
+      "x1": 566.0,
+      "y1": 366.0,
+      "confidence": 0.8203
+    },
+    {
+      "text": "Time: 21:02",
+      "x0": 68.0,
+      "y0": 374.0,
+      "x1": 236.0,
+      "y1": 403.0,
+      "confidence": 0.7976
+    },
+    {
+      "text": "Patient: Nisha Khan",
+      "x0": 70.0,
+      "y0": 406.0,
+      "x1": 355.0,
+      "y1": 438.0,
+      "confidence": 0.8826
+    },
+    {
+      "text": "Dr: SELF",
+      "x0": 70.0,
+      "y0": 442.0,
+      "x1": 196.0,
+      "y1": 474.0,
+      "confidence": 0.8115
+    },
+    {
+      "text": "Qty",
+      "x0": 383.0,
+      "y0": 505.0,
+      "x1": 435.0,
+      "y1": 539.0,
+      "confidence": 0.7465
+    },
+    {
+      "text": "Batch",
+      "x0": 485.0,
+      "y0": 502.0,
+      "x1": 564.0,
+      "y1": 533.0,
+      "confidence": 0.8316
+    },
+    {
+      "text": "Exp",
+      "x0": 598.0,
+      "y0": 501.0,
+      "x1": 650.0,
+      "y1": 534.0,
+      "confidence": 0.7001
+    },
+    {
+      "text": "Item",
+      "x0": 74.0,
+      "y0": 512.0,
+      "x1": 142.0,
+      "y1": 540.0,
+      "confidence": 0.7965
+    },
+    {
+      "text": "Rate",
+      "x0": 429.0,
+      "y0": 539.0,
+      "x1": 495.0,
+      "y1": 568.0,
+      "confidence": 0.7972
+    },
+    {
+      "text": "Amount",
+      "x0": 630.0,
+      "y0": 533.0,
+      "x1": 721.0,
+      "y1": 563.0,
+      "confidence": 0.8452
+    },
+    {
+      "text": "10",
+      "x0": 405.0,
+      "y0": 607.0,
+      "x1": 442.0,
+      "y1": 635.0,
+      "confidence": 0.6604
+    },
+    {
+      "text": "Amoxicillin 50omg Ca",
+      "x0": 82.0,
+      "y0": 607.0,
+      "x1": 385.0,
+      "y1": 644.0,
+      "confidence": 0.8525
+    },
+    {
+      "text": "E2290401/28",
+      "x0": 478.0,
+      "y0": 601.0,
+      "x1": 655.0,
+      "y1": 632.0,
+      "confidence": 0.8613
+    },
+    {
+      "text": "13.15",
+      "x0": 421.0,
+      "y0": 637.0,
+      "x1": 501.0,
+      "y1": 669.0,
+      "confidence": 0.8275
+    },
+    {
+      "text": "132.00",
+      "x0": 637.0,
+      "y0": 630.0,
+      "x1": 727.0,
+      "y1": 663.0,
+      "confidence": 0.6966
+    },
+    {
+      "text": "132.00",
+      "x0": 641.0,
+      "y0": 697.0,
+      "x1": 731.0,
+      "y1": 729.0,
+      "confidence": 0.7719
+    },
+    {
+      "text": "Gross Amount",
+      "x0": 88.0,
+      "y0": 713.0,
+      "x1": 271.0,
+      "y1": 747.0,
+      "confidence": 0.8813
+    },
+    {
+      "text": "(GST included: CGST+SGST)",
+      "x0": 93.0,
+      "y0": 740.0,
+      "x1": 458.0,
+      "y1": 781.0,
+      "confidence": 0.8633
+    },
+    {
+      "text": "132.00",
+      "x0": 644.0,
+      "y0": 764.0,
+      "x1": 736.0,
+      "y1": 795.0,
+      "confidence": 0.7805
+    },
+    {
+      "text": "NET AMOUNT",
+      "x0": 90.0,
+      "y0": 782.0,
+      "x1": 246.0,
+      "y1": 816.0,
+      "confidence": 0.8623
+    },
+    {
+      "text": "Items:1",
+      "x0": 95.0,
+      "y0": 852.0,
+      "x1": 222.0,
+      "y1": 885.0,
+      "confidence": 0.8548
+    },
+    {
+      "text": "Paid by: CARD",
+      "x0": 260.0,
+      "y0": 841.0,
+      "x1": 455.0,
+      "y1": 880.0,
+      "confidence": 0.8309
+    },
+    {
+      "text": "Thank you! Visit again",
+      "x0": 264.0,
+      "y0": 870.0,
+      "x1": 587.0,
+      "y1": 914.0,
+      "confidence": 0.9035
+    }
+  ],
+  "width": 800.0,
+  "height": 1089.0
+}

@@ -1,0 +1,306 @@
+{
+  "text": "TOWN HALL MEDICALS\n7,1st Cross,Indiranagar,Bengaluru\nPh:9077908410\nGSTIN:29RKALC1467C1Z4\nDL No:KA-BLR-780599\nTAX INVOICE\nBi11:CS/96706 13.01.27\nTime:21:03\nPatient:Deepa Joshi\nDr:Dr.P.George\nRx No:4739\nItem Qty Batch Exp\nRate Amount\nAzithromycin 5o0mg T 3 B370312/29\n27.91 84.00\nAmoxicillin 5o0mg Ca 10 C494706/29\n12.04 120.00\nGross Amount 204.00\n（GST included:CGST+SGST)\nNET AMOUNT 204.00\nItems:2 Paid by: CASH\nCheck expiry before use",
+  "confidence": 0.9751,
+  "source": "local_rapidocr",
+  "warnings": [],
+  "tokens": [
+    {
+      "text": "TOWN HALL MEDICALS",
+      "x0": 182.0,
+      "y0": 79.0,
+      "x1": 495.0,
+      "y1": 112.0,
+      "confidence": 0.9665
+    },
+    {
+      "text": "7,1st Cross,Indiranagar,Bengaluru",
+      "x0": 113.0,
+      "y0": 115.0,
+      "x1": 573.0,
+      "y1": 146.0,
+      "confidence": 0.9616
+    },
+    {
+      "text": "Ph:9077908410",
+      "x0": 248.0,
+      "y0": 148.0,
+      "x1": 430.0,
+      "y1": 172.0,
+      "confidence": 0.9826
+    },
+    {
+      "text": "GSTIN:29RKALC1467C1Z4",
+      "x0": 202.0,
+      "y0": 178.0,
+      "x1": 481.0,
+      "y1": 203.0,
+      "confidence": 0.9887
+    },
+    {
+      "text": "DL No:KA-BLR-780599",
+      "x0": 213.0,
+      "y0": 208.0,
+      "x1": 469.0,
+      "y1": 232.0,
+      "confidence": 0.9542
+    },
+    {
+      "text": "TAX",
+      "x0": 271.0,
+      "y0": 271.0,
+      "x1": 316.0,
+      "y1": 291.0,
+      "confidence": 0.9921
+    },
+    {
+      "text": "INVOICE",
+      "x0": 320.0,
+      "y0": 270.0,
+      "x1": 414.0,
+      "y1": 292.0,
+      "confidence": 0.9939
+    },
+    {
+      "text": "Bi11:CS/96706",
+      "x0": 65.0,
+      "y0": 329.0,
+      "x1": 242.0,
+      "y1": 354.0,
+      "confidence": 0.9409
+    },
+    {
+      "text": "13.01.27",
+      "x0": 388.0,
+      "y0": 329.0,
+      "x1": 493.0,
+      "y1": 351.0,
+      "confidence": 0.9981
+    },
+    {
+      "text": "Time:21:03",
+      "x0": 66.0,
+      "y0": 361.0,
+      "x1": 205.0,
+      "y1": 383.0,
+      "confidence": 0.9824
+    },
+    {
+      "text": "Patient:Deepa Joshi",
+      "x0": 65.0,
+      "y0": 387.0,
+      "x1": 318.0,
+      "y1": 416.0,
+      "confidence": 0.9708
+    },
+    {
+      "text": "Dr:Dr.P.George",
+      "x0": 65.0,
+      "y0": 416.0,
+      "x1": 283.0,
+      "y1": 445.0,
+      "confidence": 0.9599
+    },
+    {
+      "text": "Rx No:4739",
+      "x0": 67.0,
+      "y0": 449.0,
+      "x1": 206.0,
+      "y1": 471.0,
+      "confidence": 0.9329
+    },
+    {
+      "text": "Item",
+      "x0": 66.0,
+      "y0": 506.0,
+      "x1": 126.0,
+      "y1": 533.0,
+      "confidence": 0.995
+    },
+    {
+      "text": "Qty",
+      "x0": 327.0,
+      "y0": 509.0,
+      "x1": 373.0,
+      "y1": 534.0,
+      "confidence": 0.9592
+    },
+    {
+      "text": "Batch",
+      "x0": 415.0,
+      "y0": 509.0,
+      "x1": 485.0,
+      "y1": 531.0,
+      "confidence": 0.9209
+    },
+    {
+      "text": "Exp",
+      "x0": 516.0,
+      "y0": 511.0,
+      "x1": 562.0,
+      "y1": 536.0,
+      "confidence": 0.9797
+    },
+    {
+      "text": "Rate",
+      "x0": 364.0,
+      "y0": 538.0,
+      "x1": 424.0,
+      "y1": 564.0,
+      "confidence": 0.9917
+    },
+    {
+      "text": "Amount",
+      "x0": 543.0,
+      "y0": 540.0,
+      "x1": 625.0,
+      "y1": 566.0,
+      "confidence": 0.9933
+    },
+    {
+      "text": "Azithromycin 5o0mg T",
+      "x0": 70.0,
+      "y0": 595.0,
+      "x1": 324.0,
+      "y1": 622.0,
+      "confidence": 0.954
+    },
+    {
+      "text": "3",
+      "x0": 355.0,
+      "y0": 601.0,
+      "x1": 371.0,
+      "y1": 622.0,
+      "confidence": 0.999
+    },
+    {
+      "text": "B370312/29",
+      "x0": 416.0,
+      "y0": 600.0,
+      "x1": 560.0,
+      "y1": 624.0,
+      "confidence": 0.9952
+    },
+    {
+      "text": "27.91",
+      "x0": 353.0,
+      "y0": 628.0,
+      "x1": 421.0,
+      "y1": 651.0,
+      "confidence": 0.9984
+    },
+    {
+      "text": "84.00",
+      "x0": 557.0,
+      "y0": 632.0,
+      "x1": 627.0,
+      "y1": 655.0,
+      "confidence": 0.9988
+    },
+    {
+      "text": "Amoxicillin 5o0mg Ca",
+      "x0": 72.0,
+      "y0": 654.0,
+      "x1": 324.0,
+      "y1": 681.0,
+      "confidence": 0.9437
+    },
+    {
+      "text": "10",
+      "x0": 342.0,
+      "y0": 660.0,
+      "x1": 373.0,
+      "y1": 682.0,
+      "confidence": 0.9982
+    },
+    {
+      "text": "C494706/29",
+      "x0": 417.0,
+      "y0": 659.0,
+      "x1": 562.0,
+      "y1": 686.0,
+      "confidence": 0.995
+    },
+    {
+      "text": "12.04",
+      "x0": 356.0,
+      "y0": 689.0,
+      "x1": 424.0,
+      "y1": 712.0,
+      "confidence": 0.9978
+    },
+    {
+      "text": "120.00",
+      "x0": 546.0,
+      "y0": 692.0,
+      "x1": 628.0,
+      "y1": 715.0,
+      "confidence": 0.9988
+    },
+    {
+      "text": "Gross Amount",
+      "x0": 73.0,
+      "y0": 743.0,
+      "x1": 225.0,
+      "y1": 769.0,
+      "confidence": 0.9604
+    },
+    {
+      "text": "204.00",
+      "x0": 545.0,
+      "y0": 751.0,
+      "x1": 629.0,
+      "y1": 776.0,
+      "confidence": 0.9988
+    },
+    {
+      "text": "（GST included:CGST+SGST)",
+      "x0": 75.0,
+      "y0": 770.0,
+      "x1": 384.0,
+      "y1": 801.0,
+      "confidence": 0.921
+    },
+    {
+      "text": "NET AMOUNT",
+      "x0": 72.0,
+      "y0": 802.0,
+      "x1": 203.0,
+      "y1": 827.0,
+      "confidence": 0.9597
+    },
+    {
+      "text": "204.00",
+      "x0": 548.0,
+      "y0": 813.0,
+      "x1": 629.0,
+      "y1": 836.0,
+      "confidence": 0.9992
+    },
+    {
+      "text": "Items:2",
+      "x0": 75.0,
+      "y0": 861.0,
+      "x1": 179.0,
+      "y1": 887.0,
+      "confidence": 0.9766
+    },
+    {
+      "text": "Paid by: CASH",
+      "x0": 209.0,
+      "y0": 863.0,
+      "x1": 379.0,
+      "y1": 892.0,
+      "confidence": 0.9433
+    },
+    {
+      "text": "Check expiry before use",
+      "x0": 207.0,
+      "y0": 891.0,
+      "x1": 502.0,
+      "y1": 927.0,
+      "confidence": 0.9771
+    }
+  ],
+  "width": 700.0,
+  "height": 1097.0
+}
