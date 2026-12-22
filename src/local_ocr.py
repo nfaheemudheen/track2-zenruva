@@ -7,6 +7,19 @@ from pathlib import Path
 from .layout import OCRDocument, OCRToken
 
 
+
+
+def _get_model_dir() -> Path:
+    """Resolve the local PP-OCRv6 model directory."""
+    import os
+
+    configured = os.getenv("OXOCR_MODEL_DIR")
+    if configured:
+        return Path(configured).expanduser().resolve()
+
+    return Path(__file__).resolve().parent.parent / "models"
+
+
 def _load_image(image_path: Path):
     from PIL import Image, ImageOps
     import numpy as np
@@ -51,7 +64,8 @@ def run_local_ocr(
     try:
         result = oxocr.ocr(
             image,
-            model="ppocrv6_small"
+            model="ppocrv6_small",
+            model_dir=_get_model_dir(),
         )
     except Exception as exc:
         raise RuntimeError(
@@ -147,6 +161,7 @@ def run_table_crop_ocr(
             result = oxocr.ocr(
                 rotated,
                 model="ppocrv6_small",
+            model_dir=_get_model_dir(),
             )
 
             tokens: list[OCRToken] = []

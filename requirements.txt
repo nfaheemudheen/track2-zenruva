@@ -1,7 +1,5 @@
-Pillow>=10.0
 Flask>=3.0
+Pillow>=10.0
 onnxruntime>=1.17
 numpy>=1.26
-opencv-python>=4.9
-pytest>=8.0
-oxocr
+oxocr==0.1.3

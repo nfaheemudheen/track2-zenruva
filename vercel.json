@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "app.py": {
+      "maxDuration": 300,
+      "includeFiles": "{models/**,model/**,templates/**,static/**,zenruva-challenge-track2-kit/zenruva-challenge-track2-kit/bills/**}",
+      "excludeFiles": "{tests/**,.venv/**,__pycache__/**,**/__pycache__/**,.pytest_cache/**,ocr_cache/**,output/**,.qodo/**,.vscode/**}"
+    }
+  }
+}
