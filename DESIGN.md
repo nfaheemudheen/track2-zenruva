@@ -9,7 +9,7 @@ what the policy pays with reasons a human can verify.
 Our approach is a hybrid **OCR → layout-aware extraction → sample-trained configuration
 → deterministic policy engine**, wrapped in a reviewer-facing web app:
 
-* **On-device RapidOCR (PP-OCR ONNX)** is the OCR engine. It returns full text plus
+* **On-device OxOCR (PP-OCR ONNX)** is the OCR engine. It returns full text plus
   word-level bounding boxes and confidences, which is what makes multi-column receipts
   readable, and it runs locally without any cloud account, API key or credentials.
 * The same token/box structure feeds the layout-aware extractor for both cached sample
@@ -27,14 +27,14 @@ Our approach is a hybrid **OCR → layout-aware extraction → sample-trained co
 ### 2.1 OCR layer (`src/ocr_engine.py`, `src/local_ocr.py`, `src/layout.py`)
 
 Images are EXIF-rotated, converted to RGB, upscaled when the short edge is under
-650 px, and capped at 2400 px on the long edge. RapidOCR (PP-OCR ONNX models) runs
+650 px, and capped at 2400 px on the long edge. OxOCR (PP-OCR ONNX models) runs
 on-device and returns full text, word boxes and average confidence. Word boxes are
 normalised into `OCRToken` objects (`text, x0, y0, x1, y1, confidence`), grouped into
 visual lines with a tight tolerance (0.55 × median box height), and kept alongside
 the raw text.
 
 `auto` mode reuses the cached raw OCR of the supplied **sample** bills and runs
-on-device OCR for any new upload; `local` mode always runs RapidOCR and `cache` mode
+on-device OCR for any new upload; `local` mode always runs OxOCR and `cache` mode
 reads only the sample cache. User uploads are never matched against the sample cache.
 
 ### 2.2 Layout-aware extraction (`src/extractor.py`)
@@ -81,7 +81,7 @@ provider and gives the test suite a fast path for synthetic inputs.
   average confidence falls below the configured floor (0.45), the claim is routed to
   `manual_review` with the exact missing fields named rather than guessing.
 * **Handwritten bills**: handwritten clinic receipts are the hardest case. We rely on
-  RapidOCR's word boxes plus layout constraints (labels beside values, amounts in the
+  OxOCR's word boxes plus layout constraints (labels beside values, amounts in the
   right column) and amount-in-words recovery for the total. When handwriting defeats
   OCR (e.g. the total is unreadable and no words backup exists, or a line item cannot
   be read), the bill is not silently approved: missing fields or a total/line-item
@@ -149,7 +149,7 @@ Precedence is deliberate so results are explainable:
 
 ## 7. Cost and operations
 
-* On-device RapidOCR: free, ~3–8 s per bill on CPU, with no cloud account, API key
+* On-device OxOCR: free, ~3–8 s per bill on CPU, with no cloud account, API key
   or service credentials required.
 * Everything runs locally with Flask; no bill data leaves the machine.
 

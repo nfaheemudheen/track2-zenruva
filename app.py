@@ -1,7 +1,7 @@
 """Zenruva OPD Claims - web frontend backend.
 
 Flask app that lets a reviewer pick bill photos from ``bills/test/`` (or drag
-photos in), runs OCR with the on-device RapidOCR engine, extracts the bill,
+photos in), runs OCR with the on-device OxOCR engine, extracts the bill,
 applies the policy and returns a full explanation for every decision.
 
 Run:
@@ -43,7 +43,7 @@ _BATCHES_LOCK = threading.Lock()
 
 
 def _get_client() -> OCRClient:
-    # On-device RapidOCR for every bill (sample files, test files and uploads).
+    # On-device OxOCR for every bill (sample files, test files and uploads).
     return OCRClient(cache_dir=CACHE_DIR, mode="local")
 
 
@@ -70,6 +70,7 @@ def _analyze_path(
         ocr.tokens,
         ocr.width,
         ocr.height,
+        image_path=str(image_path),
     )
     bill.warnings.extend(ocr.warnings)
     key = duplicate_key(bill)

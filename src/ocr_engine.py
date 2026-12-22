@@ -1,6 +1,6 @@
-"""OCR client: on-device RapidOCR with optional sample OCR cache.
+"""OCR client: on-device OxOCR with optional sample OCR cache.
 
-* ``local`` mode runs RapidOCR (PP-OCR ONNX models) on-device, returning word
+* ``local`` mode runs OxOCR (PP-OCR ONNX models) on-device, returning word
   and bounding-box tokens for the layout-aware extractor.
 * ``cache`` is used for fast, reproducible sample validation from cached OCR
   results.
@@ -117,12 +117,12 @@ class OCRClient:
 
     # ------------------------------------------------------------------ engine
     def has_local_ocr(self) -> bool:
-        return importlib.util.find_spec("rapidocr_onnxruntime") is not None
+        return importlib.util.find_spec("oxocr") is not None
 
     def engine_status(self) -> dict:
         if self.has_local_ocr():
-            engine = "local_rapidocr"
-            label = "On-device RapidOCR"
+            engine = "local_oxocr"
+            label = "On-device OxOCR"
         else:
             engine = "cache_only"
             label = "Sample OCR cache only"
@@ -140,7 +140,7 @@ class OCRClient:
         return OCRResult(
             text=text,
             confidence=confidence,
-            source="local_rapidocr",
+            source="local_oxocr",
             tokens=tokens,
             width=width,
             height=height,

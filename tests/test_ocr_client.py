@@ -26,7 +26,7 @@ def test_cache_roundtrip_with_tokens(tmp_path):
     client = OCRClient(cache_dir=cache, mode="cache")
     assert client.read_cache(img) is None
     tokens = [OCRToken("TOTAL", 10, 20, 60, 34, 0.9), OCRToken("454/-", 500, 20, 560, 34, 0.95)]
-    client.write_cache(img, OCRResult(text="TOTAL 454/-", confidence=0.9, source="local_rapidocr", tokens=tokens, width=800, height=1000))
+    client.write_cache(img, OCRResult(text="TOTAL 454/-", confidence=0.9, source="local_oxocr", tokens=tokens, width=800, height=1000))
     got = client.read_cache(img)
     assert got is not None
     assert got.text == "TOTAL 454/-"
@@ -60,10 +60,10 @@ def test_auto_uses_local_ocr_for_new_images(tmp_path, monkeypatch):
     tokens = [OCRToken("Sri Sai Clinic", 10, 10, 200, 30, 0.9)]
     monkeypatch.setattr(
         client, "call_local",
-        lambda path: OCRResult(text="Sri Sai Clinic", confidence=0.91, source="local_rapidocr", tokens=tokens, width=800, height=1000),
+        lambda path: OCRResult(text="Sri Sai Clinic", confidence=0.91, source="local_oxocr", tokens=tokens, width=800, height=1000),
     )
     result = client.extract_text(img)
-    assert result.source == "local_rapidocr"
+    assert result.source == "local_oxocr"
     assert result.tokens[0].text == "Sri Sai Clinic"
 
 

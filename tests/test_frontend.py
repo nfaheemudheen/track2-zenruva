@@ -96,7 +96,7 @@ def test_status_reports_model_and_engine(client):
     res = client.get("/api/status")
     assert res.status_code == 200
     data = res.get_json()
-    assert data["engine"] in {"local_rapidocr", "cache_only"}
+    assert data["engine"] in {"local_oxocr", "cache_only"}
     assert data["model"]["trained_on"].startswith("25 labelled sample bills")
     assert data["policy"]["consultation_cap"] == 1000.0
     assert len(data["samples"]) == 25

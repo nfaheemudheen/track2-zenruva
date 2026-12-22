@@ -159,18 +159,43 @@ def _smart_name(value: str, model: ClaimsModel | None = None) -> str:
     value = re.sub(r"\s+", " ", value or "").strip(" :;,-")
     if not value:
         return ""
-    # CamelCase OCR concatenation: "JosephThomas" -> "Joseph Thomas".
+
     value = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", value)
     value = re.sub(r"(?<=[A-Z])(?=[A-Z][a-z])", " ", value)
     value = re.sub(r"\s+", " ", value).strip()
-    if " " not in value and len(value) >= 10 and value.isalpha():
-        words = (model.name_words if model else set())
-        if words:
+
+    words = model.name_words if model else set()
+
+    if words:
+        corrected = []
+
+        for word in value.split():
+            key = word.lower()
+
+            if key in words:
+                corrected.append(key.capitalize())
+                continue
+
+            candidates = [
+                candidate for candidate in words
+                if len(candidate) >= 3
+                and len(candidate) == len(key)
+                and sum(a != b for a, b in zip(candidate, key)) == 1
+            ]
+
+            if len(candidates) == 1:
+                corrected.append(candidates[0].capitalize())
+            else:
+                corrected.append(word)
+
+        value = " ".join(corrected)
+
+        if " " not in value and len(value) >= 10 and value.isalpha():
             segmented = _segment_lexicon(value.lower(), words)
             if segmented:
-                return " ".join(w.capitalize() for w in segmented)
-    return value
+                value = " ".join(w.capitalize() for w in segmented)
 
+    return value
 
 def _segment_lexicon(text: str, words: set[str]) -> list[str] | None:
     n = len(text)
@@ -1275,6 +1300,7 @@ def extract_bill(
     tokens: list[OCRToken] | None = None,
     width: float = 0.0,
     height: float = 0.0,
+    image_path: str | None = None,
 ) -> ExtractedBill:
     model = get_model()
     if tokens:
@@ -1297,6 +1323,49 @@ def extract_bill(
     bill.doctor_name, raw_dr = _find_doctor(doc, bill.bill_type)
 
     rx_number = _find_rx_number(doc)
+
+    # Secondary OCR recovery for pharmacy prescription details.
+    if (
+        bill.bill_type == "pharmacy"
+        and image_path
+        and (bill.doctor_name is None or rx_number is None)
+    ):
+        try:
+            from .local_ocr import run_table_crop_ocr
+
+            header_docs = run_table_crop_ocr(
+                image_path,
+                0,
+                int(height * 0.45),
+            )
+
+            for header_doc in header_docs:
+                recovered_doctor, recovered_raw = _find_doctor(
+                    header_doc,
+                    bill.bill_type,
+                )
+                recovered_rx = _find_rx_number(header_doc)
+
+                if bill.doctor_name is None and recovered_doctor:
+                    bill.doctor_name = recovered_doctor
+                    raw_dr = recovered_raw
+
+                if rx_number is None and recovered_rx:
+                    rx_number = recovered_rx
+
+                if bill.doctor_name and rx_number:
+                    break
+
+            if bill.doctor_name and rx_number:
+                bill.warnings.append(
+                    "prescription details recovered using secondary OCR"
+                )
+
+        except Exception as exc:
+            bill.warnings.append(
+                f"secondary prescription OCR unavailable: {exc}"
+            )
+
     rx_seen = "rxseen" in doc.compact_text or "rxattached" in doc.compact_text
     if bill.bill_type == "pharmacy":
         if bill.doctor_name is None:
@@ -1320,12 +1389,111 @@ def extract_bill(
         elif not items:
             items = _parse_pharmacy_items_lines(lines)
 
-    for item in items:
-        item.category = classify_item(item.description, bill.bill_type, model)
-
     bill.line_items = items
     item_sum = round(sum(i.amount for i in items), 2) if items else None
     bill.printed_total = _find_total(doc, line_sum=item_sum)
+
+    # Secondary OCR recovery for incomplete pharmacy tables.
+    if (
+        bill.bill_type == "pharmacy"
+        and image_path
+        and bill.printed_total is not None
+        and use_spatial
+    ):
+        region = _spatial_table_region(
+            doc,
+            lambda t: _compact(t.text) in {
+                "item", "items", "qty", "quantity", "batch",
+                "exp", "expiry", "rate", "amount"
+            },
+            lambda t: _compact(t.text).startswith(
+                ("grossamount", "netamount", "netpayable", "subtotal", "total")
+            ),
+        )
+
+        if region:
+            start_y, end_y = region
+            med_h = doc.median_height
+
+            header_tokens = [
+                t for t in doc.tokens
+                if _compact(t.text) in {
+                    "item", "items", "qty", "quantity", "batch",
+                    "exp", "expiry", "rate", "amount"
+                }
+            ]
+            summary_tokens = [
+                t for t in doc.tokens
+                if t.yc > start_y
+                and _compact(t.text).startswith(
+                    ("grossamount", "netamount", "netpayable", "subtotal", "total")
+                )
+            ]
+
+            if header_tokens and summary_tokens:
+                crop_top = max(
+                    0,
+                    int(min(t.y0 for t in header_tokens) - 2 * med_h)
+                )
+                crop_bottom = min(
+                    int(height),
+                    int(max(t.y1 for t in summary_tokens) + 3 * med_h)
+                )
+
+                try:
+                    from .local_ocr import run_table_crop_ocr
+
+                    secondary_docs = run_table_crop_ocr(
+                        image_path,
+                        crop_top,
+                        crop_bottom,
+                    )
+
+                    best_items = None
+                    best_error = None
+
+                    for secondary_doc in secondary_docs:
+                        recovered = _parse_pharmacy_items_spatial(secondary_doc)
+                        recovered = [
+                            item for item in recovered
+                            if item.description.strip() and item.amount > 0
+                        ]
+
+                        if not recovered:
+                            continue
+
+                        recovered_sum = round(
+                            sum(item.amount for item in recovered), 2
+                        )
+                        error = abs(recovered_sum - bill.printed_total)
+
+                        if error > model.policy.total_tolerance:
+                            continue
+
+                        if best_items is None or (
+                            len(recovered) > len(best_items)
+                            or (
+                                len(recovered) == len(best_items)
+                                and error < best_error
+                            )
+                        ):
+                            best_items = recovered
+                            best_error = error
+
+                    if best_items is not None and len(best_items) > len(items):
+                        bill.line_items = best_items
+                        bill.warnings.append(
+                            "incomplete pharmacy items recovered using secondary OCR"
+                        )
+
+                except Exception as exc:
+                    bill.warnings.append(
+                        f"secondary pharmacy OCR unavailable: {exc}"
+                    )
+
+    for item in bill.line_items:
+        item.category = classify_item(item.description, bill.bill_type, model)
+
     if _repair_amounts(bill.line_items, bill.printed_total, tolerance=model.policy.total_tolerance):
         bill.warnings.append("one or more OCR-read line amounts were reconciled to the printed total")
 

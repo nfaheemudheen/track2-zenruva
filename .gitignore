@@ -1,0 +1,6 @@
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+ocr_cache/

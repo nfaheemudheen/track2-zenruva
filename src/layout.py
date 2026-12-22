@@ -1,6 +1,6 @@
 """Spatial OCR primitives shared by the local OCR engine and extractor.
 
-RapidOCR returns word/phrase boxes. Keeping those boxes lets the extractor read
+OxOCR returns word/phrase boxes. Keeping those boxes lets the extractor read
 multi-column receipts
 correctly: amounts line up in a right-hand column, descriptions in a left-hand
 column, and header labels sit beside their values even when OCR reading order

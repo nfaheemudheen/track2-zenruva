@@ -1,7 +1,7 @@
 # Zenruva Claims — Track 2
 
 Zenruva is an offline medical-bill reader and claim adjudicator. It combines
-on-device RapidOCR, layout-aware extraction, and deterministic policy rules in a
+on-device OxOCR, layout-aware extraction, and deterministic policy rules in a
 Flask review dashboard and command-line pipeline.
 
 ## What it does
@@ -97,7 +97,7 @@ warnings, progress, and export controls.
 
 | Mode | Behaviour |
 |---|---|
-| `local` | Runs RapidOCR on-device and returns text plus word boxes. |
+| `local` | Runs OxOCR on-device and returns text plus word boxes. |
 | `auto` | Uses an existing cache entry when available; otherwise runs local OCR. |
 | `cache` | Requires an existing OCR cache entry; useful for reproducible tests. |
 
@@ -123,7 +123,7 @@ app.py                      Flask API and dashboard backend
 templates/index.html        Dashboard markup
 static/app.js               Dashboard interactions and rendering
 static/style.css            Responsive dashboard styles
-src/local_ocr.py            RapidOCR runner
+src/local_ocr.py            OxOCR runner
 src/ocr_engine.py           OCR cache and local-engine interface
 src/layout.py               OCR tokens and row grouping
 src/extractor.py            Layout-aware field and line-item extraction

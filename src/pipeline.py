@@ -3,11 +3,11 @@
 Examples
 --------
 On-device OCR (uses the bundled sample OCR cache for the sample bills when
-present, and runs RapidOCR for any new image):
+present, and runs OxOCR for any new image):
     python -m src.pipeline --dataset .../bills/sample --ocr-mode auto \
         --output output/sample_predictions.json --csv output/sample_predictions.csv
 
-Re-run OCR with RapidOCR on every image:
+Re-run OCR with OxOCR on every image:
     python -m src.pipeline --dataset <folder> --ocr-mode local \
         --output predictions.json --csv predictions.csv --audit output/audit.json
 """
@@ -136,6 +136,7 @@ def process_dataset(
             ocr.tokens,
             ocr.width,
             ocr.height,
+            image_path=str(image_path),
         )
         bill.warnings.extend(ocr.warnings)
         key = duplicate_key(bill)
